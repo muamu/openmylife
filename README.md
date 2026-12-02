@@ -12,9 +12,9 @@
 
 > 每日推荐 —— 宁缺毋滥，努力日更。
 
-- **2026-11-26** · [个人助理 V6 洞察：会办事之后，难的是分寸](https://openmylife.xyz/articles/agent/personal-agent-v6-judgment.html) —— 小豆公测证明存量上下文有多值钱，MiuLifeBench 证明操作层已经饱和：23 道题、236 个 Agent 友好接口，没有一个模型因命令写错丢分，丢分都出在判断。该不该做、该不该问、该说多少，成了新的分水岭。
-- **2026-11-11** · [罗永浩与交个朋友：七年成长史与招牌股东](https://openmylife.xyz/articles/finance/luoyonghao-jiaogepengyou-01450.html) —— 从「真还传」到「去罗永浩化」：一个不持股的创始人、一家在港交所挂牌的公司，以及 2026 年规模、品控与股价的同时转向。
-- **2026-11-08** · [个人助理 V3 洞察：从抢入口到抢上下文](https://openmylife.xyz/articles/agent/personal-agent-v3-context.html) —— V3 真正新增的不是五个产品，而是三种生产、保管与定价个人上下文的方式。能力已变成供应链，下一阶段看授权深度、分成率与可携带性，不看 DAU。
+- **2026-12-02** · [12 月 2 日，阅读分享](https://openmylife.xyz/articles/reading/2026-12-02-reading-digest.html) —— 11 篇分 7 组：TRAE 宝与 Persom 的产品设计、iLands 与沙洲的 Agent 生态、千问办公 + TapNow 与 LibTV 的视频工具、大厂 AI 办公的生意、OpenAI/Anthropic 前研究员揭秘、InsightPro 科研知识库，以及 geohot 与《拥抱黑天鹅》的风险讨论。每篇一句结论加几条要点，原文标题与链接都保留。
+- **2026-11-22** · [张涛北大分享：Manus 的诞生与 AI 时代的产品创新](https://openmylife.xyz/articles/agent/manus-zhangtao-pku-talk.html) —— Manus CPO 张涛的北大分享整理：从浏览器插件 Monica、被砍掉的 AI 浏览器，到 Manus 的立项与发布；后半段是四个产品创新关键、三条创业建议，以及通用 Agent 空间、Personal Agent 终局与 To B 落地的圆桌问答。
+- **2026-10-24** · [Seedance 2.5 4K 之后，特效行业真正的分水岭不是裁员](https://openmylife.xyz/articles/ai/seedance-4k-vfx-industry.html) —— 需求会涨、五毛特效有活路、大规模失业没发生，这三条只对了一半：单价崩得比需求快，「不裁员」是把全职换成了外包。
 
 ## 我是谁
 
@@ -69,6 +69,7 @@ OpenMyLife 是一套「把自己当成长期维护的开源项目」的方法与
 2. 写作方法：[AI 味拆三层](./notes/insights/2026-10-30-ai-flavor-three-layers.md) —— 把 AI 味拆成词、句、结构三层，附七种可数句式、三份自检清单与存疑口径。站点版：[openmylife.xyz/articles/ai/ai-flavor-three-layers.html](https://openmylife.xyz/articles/ai/ai-flavor-three-layers.html)
 3. 洞察：[大模型的壁垒](./notes/insights/2026-10-21-llm-barriers.html) —— 技术收敛之后，壁垒转移到算力、数据、资本与分发渠道。站点版：`https://openmylife.xyz/articles/ai/llm-barriers.html`（部署后生效）。
 4. 每日阅读速览：[notes/reading](./notes/reading) —— 从 2026-11 起，一天读到的多篇按主题归组，每篇一句结论加几条要点。
+5. 工程实践：[把 AI Studio 的 Max Mode 复刻成 skill](./critiques/ai-industry/2026-11-AI-Studio-Max-Mode技能复刻/index.html) —— 六个阶段、六道门禁，让 Agent 交活前真的打开页面走一遍。站点版：[openmylife.xyz/articles/ai/aistudio-max-mode-skill.html](https://openmylife.xyz/articles/ai/aistudio-max-mode-skill.html)
 
 ## 怎么用这个仓库
 

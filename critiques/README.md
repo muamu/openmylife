@@ -60,6 +60,7 @@ tags: []
 - `critiques/ai-aesthetics/2026-10-AI审美三层结构/` —— `kind: report`（HTML 报告，link-only）
 - `critiques/creative-industry/2026-10-推理模型与游戏工业重估/` —— `kind: report`（HTML 报告，link-only）
 - `critiques/creative-industry/2026-11-Suno音乐创作入门指南/` —— `kind: report`（HTML 指南，平台规则为 2026-11 快照，额度与商用条款以官网为准）
+- `critiques/ai-industry/2026-11-AI-Studio-Max-Mode技能复刻/` —— `kind: report`（HTML 文章，复刻 AI Studio Max Mode 的 Agent skill：六阶段、六道门禁，早期版本尚未实测）
 - `critiques/dating/2027-01-dating-product-advice.md` —— `kind: advice`
 
 ## 与 `notes/insights/` 的分工
