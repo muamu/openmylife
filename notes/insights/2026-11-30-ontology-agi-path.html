@@ -1,0 +1,245 @@
+<!--
+date: 2026-11-30
+tags: [AI, 本体论, 符号主义, AGI]
+visibility: public
+note: 独立单页 HTML 源文件；站点发布版见 https://openmylife.xyz/articles/ai/ontology-agi-path.html
+-->
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>想法 001 · 本体论才是通向 AGI 的正确路径？</title>
+<style>
+  :root{
+    --bg:#fdfcf9; --card:#ffffff; --ink:#26241f; --muted:#6f6a5e;
+    --line:#e8e3d8; --soft:#f6f3ec;
+    --blue:#4a58c9; --blue-bg:#eef0fc;
+    --slate:#4d6e8a; --slate-bg:#edf2f7;
+    --amber:#b45309; --amber-bg:#fdf3e8;
+    --green:#3f7d5a;
+  }
+  *{box-sizing:border-box}
+  body{
+    margin:0; background:var(--bg); color:var(--ink);
+    font:16px/1.85 system-ui,-apple-system,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;
+    -webkit-text-size-adjust:100%;
+  }
+  .wrap{max-width:760px;margin:0 auto;padding:32px 20px 72px}
+  header.top{padding:8px 0 4px}
+  .kicker{
+    display:inline-block;font-size:12px;font-weight:700;letter-spacing:1.5px;
+    color:var(--amber);background:var(--amber-bg);border-radius:999px;
+    padding:2px 12px;margin-bottom:14px;
+  }
+  h1{font-size:28px;line-height:1.42;margin:0 0 10px;letter-spacing:-.2px}
+  .sub{color:var(--muted);font-size:14.5px;margin:0}
+  .meta{color:#9b9488;font-size:13px;margin-top:14px;padding-top:14px;border-top:1px solid var(--line)}
+  h2{font-size:19px;line-height:1.5;margin:44px 0 12px;padding-bottom:8px;border-bottom:1px solid var(--line)}
+  h2 .num{color:var(--blue);font-weight:800;margin-right:8px;font-variant-numeric:tabular-nums}
+  p{margin:14px 0}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px 20px;margin:18px 0}
+  .card h3{font-size:15.5px;margin:0 0 8px}
+  ul,ol{margin:10px 0;padding-left:22px}
+  li{margin:8px 0}
+  li b{color:#1f1d19}
+  .fig{background:#fff;border:1px solid var(--line);border-radius:16px;padding:10px 8px 4px;margin:20px 0}
+  .fig svg{display:block;width:100%;height:auto}
+  .figcap{font-size:12.5px;color:var(--muted);text-align:center;padding:6px 10px 6px}
+  /* 时间线 */
+  .timeline{display:flex;gap:0;flex-wrap:wrap;margin:20px 0 6px}
+  .tl-item{flex:1 1 150px;min-width:140px;position:relative;padding:26px 8px 0}
+  .tl-item::before{content:"";position:absolute;top:8px;left:0;right:0;height:2px;background:var(--line)}
+  .tl-item::after{content:"";position:absolute;top:3px;left:8px;width:12px;height:12px;border-radius:50%;background:#fff;border:3px solid var(--slate)}
+  .tl-item:nth-child(2)::after{border-color:var(--blue)}
+  .tl-item:nth-child(3)::after{border-color:var(--amber)}
+  .tl-year{font-size:12px;font-weight:700;color:var(--muted);letter-spacing:.5px}
+  .tl-text{font-size:13.5px;line-height:1.6;margin-top:2px}
+  .note{font-size:13px;color:var(--muted);background:#faf8f3;border:1px dashed var(--line);border-radius:12px;padding:12px 14px;margin:18px 0}
+  .note b{color:var(--amber)}
+  .src{font-size:13px;color:var(--muted)}
+  .src li{margin:6px 0;word-break:break-all}
+  .src a{color:var(--blue);text-decoration:none}
+  .src a:hover{text-decoration:underline}
+  footer{margin-top:56px;padding-top:18px;border-top:1px solid var(--line);font-size:12.5px;color:#9b9488;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+  @media (max-width:560px){
+    .wrap{padding:22px 16px 56px}
+    h1{font-size:23px}
+    h2{font-size:17.5px;margin-top:34px}
+    body{font-size:15.5px}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header class="top">
+    <span class="kicker">想法 · 001</span>
+    <h1>本体论才是通向 AGI 的正确路径？</h1>
+    <p class="sub">一条 Palantir 的视频，第二天早上把这个念头翻了出来。</p>
+    <div class="meta">2026-11-30 · 想法第一篇</div>
+  </header>
+
+  <h2><span class="num">01</span>起因：一条视频触发的「自我考古」</h2>
+
+  <p>前一天，B 站给我推了一条讲 Palantir 的视频。这家公司我之前了解不多，看完才明白他们做事的底层逻辑，重度依赖<b>本体论（Ontology）</b>：先把业务世界里有哪些实体、概念，以及它们之间如何连接定义清楚，再让机器顺着这张确定性的网往下推演。</p>
+
+  <p>第二天早上醒来，脑子里突然冒出一个问题：我当年那份 AI 设计，走的不就是本体论这条路吗？它和现在大语言模型（LLM）靠海量语料硬堆出来的向量，到底哪个才是通向 AGI 的正确路径？</p>
+
+  <p>带着这份好奇，我顺手把「确定性树形推演 vs 统计向量」这个问题丢给了 AI，搜了一圈前沿论文和全球技术社区的讨论。</p>
+
+  <p>那条视频就像往脑子里扔进了一个<b>噪音随机数</b>。在睡梦和清醒的缝隙里晃过几步之后，一些平时沉在水底的关联自己浮了上来——当年我构思那套 AI 架构，就是其中之一。</p>
+
+  <p>那还是 2012 年前后的事。和今天大家熟知的向量嵌入完全不同，我当时构思的并不是一个靠海量语料硬训出来的黑盒，而是一个<b>像咿咿呀呀的婴儿一样、持续学习与自我成长的 AI 系统</b>。它的起点不是冰冷的数据集，而是「明白自己」与对世界的好奇——从「我」「你」「爱」这些最基础的根概念出发，沿着确定性的关系树一步步向外延伸学习；遇到不会的新东西，它就自己去网络上检索学习，再由人来确认校准。</p>
+
+  <div class="timeline">
+    <div class="tl-item"><div class="tl-year">2012 前后</div><div class="tl-text">构思一套会自己长大的树形 AI，从根概念往外长</div></div>
+    <div class="tl-item"><div class="tl-year">2026-01</div><div class="tl-text">自我考古，重写几天后转向 Agent 框架与记忆系统</div></div>
+    <div class="tl-item"><div class="tl-year">2026-11</div><div class="tl-text">一条 Palantir 视频，把这根旧线翻了出来</div></div>
+  </div>
+
+  <p>有意思的是，今年 1 月，新一代模型和 Coding Agent 的能力刚跨过一个门槛时，我还专门做过一次「自我考古」。我没有去翻十四年前的旧源码，而是凭着记忆延续当年的思路重新开发了几天。写到一半时，AI 提醒我，如今 LLM 的智能指数已经足够高，从零开始做底层意义不大，不如直接基于现有模型去搭 Agent 框架。我觉得很有道理，立刻调转了方向，开始设计 Agent 框架的运行流程和记忆系统；结果刚顺着这个思路开发了几天，就撞上了 OpenClaw 爆火（那会它还叫 Clawd，后来一路改名 Clawdbot → Molt → OpenClaw）。</p>
+
+  <h2><span class="num">02</span>两条路线的对撞：概率黑盒 vs 确定性树形</h2>
+
+  <p>把学术界和开发者社区的讨论扒拉一遍后会发现，我十四年前的直觉，其实正好踩在人工智能最核心的路线之争上——联结主义（Connectionism）与符号主义（Symbolism）的百年对决。</p>
+
+  <p>如今主流的 LLM 走的是联结主义，学术上叫<b>亚符号统计学习</b>。它的本质是<b>概率论</b>：把海量非结构化文字塞进神经网络里「炼丹」，压成高维空间里的稠密向量。这套机制极其擅长做「模糊近邻搜索」——比如它知道「取消订阅」和「结束会员」在语义空间里离得很近。</p>
+
+  <p>但全球技术社区这两年越来越清醒地意识到一个事实：<b>向量相似度不等于逻辑推理。</b></p>
+
+  <ul>
+    <li><b>概率的代价是幻觉与「感染」：</b>稠密向量不会真正地计数，也分不清严格因果。一旦遇到训练分布之外（Out-of-Distribution）的长链条推理，模型就会开始一本正经地编造。更麻烦的是，在自回归生成里，前面一旦冒出一个微小的错误或噪音，就会像<b>感染</b>一样顺着上下文传染下去，导致整条推理链彻底崩坏。</li>
+    <li><b>确定性的回归：</b>而我当年构思的「从『我、你、爱』等根概念出发、确定性地向外生长与推演」，在学界对应的正是<b>形式化本体论（Formal Ontology）</b>、<b>树形演绎推理</b>，以及这两年重新升温的<b>向量符号代数（VSA）</b>与<b>忠实本体嵌入（Faithful Ontology Embedding）</b>。这类路线不靠海量语料硬训，而是先立公理与根节点，用可逆的代数或逻辑规则在结构里推演。每一步怎么来的，全白盒、100% 确定、可溯源。</li>
+  </ul>
+
+  <div class="fig">
+    <svg viewBox="0 0 720 350" xmlns="http://www.w3.org/2000/svg" font-family="system-ui,-apple-system,'PingFang SC',sans-serif" role="img" aria-label="左边是树形确定性推演，右边是向量空间里的散点与距离">
+      <!-- 左：树 -->
+      <rect x="6" y="6" width="340" height="338" rx="14" fill="#ffffff" stroke="#e8e3d8"/>
+      <text x="24" y="34" font-size="13" font-weight="700" fill="#26241f">树：从根往下推</text>
+      <text x="24" y="53" font-size="11.5" fill="#6f6a5e">每一步都要说得出凭什么</text>
+
+      <!-- 普通连线 -->
+      <g stroke="#ddd7c8" stroke-width="1.6" fill="none">
+        <path d="M176 296 L236 242"/>
+        <path d="M116 242 L82 188"/>
+        <path d="M236 242 L202 188"/>
+        <path d="M236 242 L270 188"/>
+      </g>
+      <!-- 高亮路径 -->
+      <g stroke="#4a58c9" stroke-width="2.6" fill="none" stroke-linecap="round">
+        <path d="M176 296 L116 242"/>
+        <path d="M116 242 L150 188"/>
+      </g>
+      <!-- 节点 -->
+      <g fill="#fff" stroke="#c9c2b1" stroke-width="1.6">
+        <circle cx="236" cy="242" r="6"/>
+        <circle cx="82" cy="188" r="6"/>
+        <circle cx="202" cy="188" r="6"/>
+        <circle cx="270" cy="188" r="6"/>
+      </g>
+      <g fill="#4a58c9">
+        <circle cx="116" cy="242" r="7"/>
+        <circle cx="150" cy="188" r="7"/>
+        <circle cx="176" cy="296" r="8"/>
+      </g>
+      <!-- 标注 -->
+      <text x="192" y="301" font-size="11.5" fill="#4d6e8a" font-weight="600">根</text>
+      <text x="128" y="248" font-size="11.5" fill="#6f6a5e">枝</text>
+      <text x="160" y="180" font-size="11.5" fill="#6f6a5e">叶</text>
+      <text x="24" y="322" font-size="12" fill="#4a58c9" font-weight="600">同样输入，只有一条路</text>
+
+      <!-- 右：云 -->
+      <rect x="374" y="6" width="340" height="338" rx="14" fill="#ffffff" stroke="#e8e3d8"/>
+      <text x="392" y="34" font-size="13" font-weight="700" fill="#26241f">云：从数据里堆</text>
+      <text x="392" y="53" font-size="11.5" fill="#6f6a5e">靠“离得近”来猜</text>
+
+      <!-- 散点 -->
+      <g fill="#4d6e8a" opacity="0.55">
+        <circle cx="418" cy="92" r="3.4"/><circle cx="447" cy="80" r="2.6"/>
+        <circle cx="476" cy="98" r="3.8"/><circle cx="505" cy="84" r="2.8"/>
+        <circle cx="534" cy="104" r="3.4"/><circle cx="563" cy="90" r="2.6"/>
+        <circle cx="592" cy="112" r="3.2"/><circle cx="621" cy="96" r="2.8"/>
+        <circle cx="650" cy="118" r="3.6"/><circle cx="679" cy="102" r="2.6"/>
+        <circle cx="430" cy="132" r="2.8"/><circle cx="459" cy="120" r="3.4"/>
+        <circle cx="488" cy="140" r="2.6"/><circle cx="517" cy="126" r="3.8"/>
+        <circle cx="546" cy="146" r="2.8"/><circle cx="575" cy="132" r="3.4"/>
+        <circle cx="604" cy="154" r="2.6"/><circle cx="633" cy="138" r="3.2"/>
+        <circle cx="662" cy="160" r="2.8"/><circle cx="691" cy="144" r="3.4"/>
+        <circle cx="424" cy="174" r="3.2"/><circle cx="453" cy="162" r="2.6"/>
+        <circle cx="482" cy="182" r="3.6"/><circle cx="511" cy="168" r="2.8"/>
+        <circle cx="540" cy="188" r="3.4"/><circle cx="569" cy="174" r="2.6"/>
+        <circle cx="598" cy="196" r="3.8"/><circle cx="627" cy="180" r="2.8"/>
+        <circle cx="656" cy="202" r="3.2"/><circle cx="685" cy="186" r="2.6"/>
+        <circle cx="442" cy="214" r="2.6"/><circle cx="471" cy="204" r="3.4"/>
+        <circle cx="500" cy="224" r="2.8"/><circle cx="529" cy="210" r="3.6"/>
+        <circle cx="558" cy="230" r="2.6"/><circle cx="587" cy="216" r="3.4"/>
+        <circle cx="616" cy="238" r="2.8"/><circle cx="645" cy="222" r="3.2"/>
+        <circle cx="674" cy="244" r="2.6"/><circle cx="463" cy="252" r="3.2"/>
+        <circle cx="492" cy="264" r="2.6"/><circle cx="521" cy="250" r="3.4"/>
+        <circle cx="550" cy="272" r="2.8"/><circle cx="579" cy="258" r="3.2"/>
+        <circle cx="608" cy="280" r="2.6"/><circle cx="637" cy="266" r="3.4"/>
+      </g>
+      <!-- 圈出的“近邻” -->
+      <ellipse cx="560" cy="162" rx="64" ry="46" fill="none" stroke="#b45309" stroke-width="1.4" stroke-dasharray="5 4"/>
+      <g fill="#b45309">
+        <circle cx="540" cy="150" r="4.2"/><circle cx="584" cy="176" r="4.2"/>
+      </g>
+      <path d="M546 154 L578 172" stroke="#b45309" stroke-width="1.4" stroke-dasharray="3 3"/>
+      <text x="590" y="150" font-size="11" fill="#b45309">“离得近”</text>
+      <text x="392" y="322" font-size="12" fill="#b45309" font-weight="600">方向大致对，没有保证</text>
+    </svg>
+    <div class="figcap">左边这条路径能一步步复盘。右边只表示两个点离得近，而离得近不等于对。</div>
+  </div>
+
+  <p>也难怪随着 Palantir 这类靠本体论架构在企业级战场杀出重围，技术圈开始频繁提起「本体论革命（Ontology Revolution）」——大家被概率模型的黑盒幻觉折磨太久了，终于回头重新审视「先立契约与结构，再做推理」的价值。</p>
+
+  <h2><span class="num">03</span>既然这么好，为什么当年输给了深度学习？</h2>
+
+  <p>不过，把老一辈 AI 开发者（尤其是经历过上世纪八十年代专家系统和 Cyc 本体论项目的人）的复盘翻出来看，我也瞬间理解了为什么当年这条路没能跑赢深度学习——它有两个极其致命的工程死穴：</p>
+
+  <div class="card">
+    <ol>
+      <li><b>知识获取瓶颈（Knowledge Acquisition Bottleneck）：</b>纯自上而下的树形本体，前提是得有人先把世界的根节点、属性和分支规则一条条定义清楚。但真实世界不是实验室，充满了模糊地带、例外情况和只可意会的常识。靠人类专家手工去穷举规则，脑力与维护成本是个无底洞。</li>
+      <li><b>系统脆弱性（Brittleness）：</b>确定性是一把双刃剑。在纯逻辑树里，推理链条严丝合缝，但也意味着零容错——只要现实世界冒出一个「树里没建模」的新概念或边缘表达，整套系统就会直接卡死或返回空值。</li>
+    </ol>
+  </div>
+
+  <p>当年我设想让系统像婴儿一样「自己上网学 + 人来确认」，本质上就是想绕开纯手工建树的瓶颈；但在没有现代大模型的年代，机器根本读不懂互联网上杂乱的非结构化文本，这棵「概念树」也就很难真正自己长起来。</p>
+
+  <p>回头看今年 1 月那次「刹车」，其实也是出于同样的现实考量。当时硬着头皮写到一半，AI 给了我一个很直接的建议：当下的 LLM 底座智能指数已经足够高了，再从「婴儿期」从零开始去造一套底层引擎，工程意义并不大。我想了想，确实如此——与其从头硬啃，不如直接基于现有的 LLM 去构建 <b>Agent 框架</b>，把核心精力放在设计<b>运行流程</b>和<b>记忆系统</b>上。</p>
+
+  <h2><span class="num">04</span>兜了一圈的答案：概率做感官，本体做骨架</h2>
+
+  <p>回到最初那个问题：本体论才是通向 AGI 的正确路径吗？</p>
+
+  <p>翻完这一圈资料，我的答案很明确：<b>单靠本体论，走不到 AGI；但没有本体论的纯概率模型，同样跨不过可控与真实的门槛。</b></p>
+
+  <p>目前学术界最前沿的<b>神经符号 AI（Neuro-Symbolic AI）</b>，以及一线工程界正在摸索的 Agent 架构，其实都在往同一个交汇点走——不是二选一，而是「概率做感官，本体做骨架」：</p>
+
+  <ul>
+    <li><b>让 LLM 做感官：</b>利用大模型的统计泛化能力去吞吐混沌——把充满噪音的自然语言、模糊的用户意图、非结构化的现实信息吸收进来，翻译、对齐成结构化的候选信号。</li>
+    <li><b>让本体论做骨架：</b>用树形层级、图谱关系和确定性规则守住秩序——把核心概念、因果边界和业务公理锁死在骨架里，让推演有据可查，把幻觉关进笼子里。</li>
+  </ul>
+
+  <p>十四年前构思的那棵从「我、你、爱」发芽、靠探索与确认不断生长的概念树，当年受限于技术条件没能从零长出来；兜了一圈，在 2026 年的 Agent 浪潮里，它其实正换了一种形态——长进了我们给大模型设计的<b>记忆系统</b>与<b>运行流程</b>之中，成了现代 AI 系统的底层骨架。</p>
+
+  <p>有些念头大概就是这样，像一颗埋在脑子里的种子，平时看不见，只需要外部世界扔进来一点随机噪音，它就会在某个清晨自己破土。</p>
+
+  <h3 style="font-size:15px;margin:34px 0 6px">参考（未核验，仅作索引）</h3>
+  <ul class="src">
+    <li>Graphwise · What is Neuro-Symbolic AI — graphwise.ai/fundamentals/what-is-neuro-symbolic-ai/</li>
+    <li>Vector symbolic algebras for the Abstraction and Reasoning Corpus — nature.com/articles/s44335-026-00100-5</li>
+    <li>Ontology Embedding: A Survey of Methods, Applications and Resources — arxiv.org/html/2406.10964v1</li>
+    <li>Chiri AI · Knowledge Graph vs Vector Database vs Ontology — chiri.ai/blog/knowledge-graph-vs-vector-database-vs-ontology</li>
+  </ul>
+
+  <footer>
+    <span>2026-11-30 · 想法 001</span>
+    <span>© 2026 openmylife · 文字 CC BY 4.0</span>
+  </footer>
+
+</div>
+</body>
+</html>
