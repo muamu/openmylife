@@ -13,8 +13,8 @@
 > 每日推荐 —— 宁缺毋滥，努力日更。
 
 - **2026-12-04** · [本体论才是通向 AGI 的正确路径？](https://openmylife.xyz/articles/ai/ontology-agi-path.html) —— 十四年前我想做 AI 加推荐系统，画成一棵从根往下推的树。一条 Palantir 视频把它翻出来之后，我去搜了本体论与符号主义的现状，最后的答案是一半骨架、一半感官。
-- **2026-11-26** · [个人助理 V6 洞察：会办事之后，难的是分寸](https://openmylife.xyz/articles/agent/personal-agent-v6-judgment.html) —— 小豆公测证明存量上下文有多值钱，MiuLifeBench 证明操作层已经饱和：23 道题、236 个 Agent 友好接口，没有一个模型因命令写错丢分，丢分都出在判断。该不该做、该不该问、该说多少，成了新的分水岭。
-- **2026-11-13** · [奇绩的 2026：第一次有了「退出」这一栏](https://openmylife.xyz/articles/ai/miracleplus-2026-review.html) —— 三个 IPO 节点、S26 的赛道换挡、十余个项目的颗粒度与 10 月制裁：账面第一次好看，但兑现的是六年前的旧账。
+- **2026-11-30** · [认知投降自评：你还保留多少认知主权？](https://openmylife.xyz/articles/ai/cognitive-sovereignty-check.html) —— 15 道题分五个维度——意图主权、验证纪律、暗箱洞察、终极问责、断电韧性。按「像不像过去 30 天的你」作答，折算成 0–100 的保留分，给出五档判定、五维雷达和本周可做的一件事；答案只存在本地。
+- **2026-11-26** · [国内外生活助理类 AI Agent 清单（v6）](https://openmylife.xyz/articles/agent/personal-agent.html) —— 国际 27 个、国内 23 个、开源 6 个、手机厂商自带 5 家、硬件 5 个 + 边界样本 1 个，附三份实测榜、基础设施、形态速查与九条判断。v6 新增小豆 / Akasi / Linger / AirJelly / Cola / STEPX Neo、「办公与工作台」「开源类」分类、MiuLifeBench 与「旧手机加底座」形态。
 
 ## 我是谁
 
