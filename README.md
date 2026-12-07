@@ -12,9 +12,9 @@
 
 > 每日推荐 —— 宁缺毋滥，努力日更。
 
-- **2026-12-04** · [本体论才是通向 AGI 的正确路径？](https://openmylife.xyz/articles/ai/ontology-agi-path.html) —— 十四年前我想做 AI 加推荐系统，画成一棵从根往下推的树。一条 Palantir 视频把它翻出来之后，我去搜了本体论与符号主义的现状，最后的答案是一半骨架、一半感官。
-- **2026-11-30** · [认知投降自评：你还保留多少认知主权？](https://openmylife.xyz/articles/ai/cognitive-sovereignty-check.html) —— 15 道题分五个维度——意图主权、验证纪律、暗箱洞察、终极问责、断电韧性。按「像不像过去 30 天的你」作答，折算成 0–100 的保留分，给出五档判定、五维雷达和本周可做的一件事；答案只存在本地。
-- **2026-11-26** · [国内外生活助理类 AI Agent 清单（v6）](https://openmylife.xyz/articles/agent/personal-agent.html) —— 国际 27 个、国内 23 个、开源 6 个、手机厂商自带 5 家、硬件 5 个 + 边界样本 1 个，附三份实测榜、基础设施、形态速查与九条判断。v6 新增小豆 / Akasi / Linger / AirJelly / Cola / STEPX Neo、「办公与工作台」「开源类」分类、MiuLifeBench 与「旧手机加底座」形态。
+- **2026-12-07** · [12 月 7 日，阅读分享](https://openmylife.xyz/articles/reading/2026-12-07-reading-digest.html) —— 6 篇分 4 组：苹果下架潮后的 AI 陪伴赛道重开、齐俊元与张涛聊个人助理怎么做、张祥雨讲 Coding 作为物理世界的表征、奥特曼谈奇点前夜，以及把找对象外包给 AI 的良配。
+- **2026-12-02** · [12 月 2 日，阅读分享](https://openmylife.xyz/articles/reading/2026-12-02-reading-digest.html) —— 11 篇分 7 组：TRAE 宝与 Persom 的产品设计、iLands 与沙洲的 Agent 生态、千问办公 + TapNow 与 LibTV 的视频工具、大厂 AI 办公的生意、OpenAI/Anthropic 前研究员揭秘、InsightPro 科研知识库，以及 geohot 与《拥抱黑天鹅》的风险讨论。每篇一句结论加几条要点，原文标题与链接都保留。
+- **2026-11-28** · [11 月 28 日，阅读分享](https://openmylife.xyz/articles/reading/2026-11-28-reading-digest.html) —— 13 篇，按 6 个主题归组：Claude Code 核心四人被 OpenAI 三周挖走、Thariq 推翻自己的 Vibe Coding 做法、Lauren 用 lint rule 管 Agent、Opus 5.6 用代码做 PPT、Muse 的 20 个视频仓库、Liblib 陈冕复盘三次生死、QQ 音乐把决策延迟打到 25ms、Anthropic 的资本手法、国内大厂的四步蒸馏循环、Theo 判开源死刑、谷歌的私人电视台专利与 Gmail 接口收费、57 年日记变成自传、支付宝买 ChatGPT 美区礼品卡。每篇一句结论加几条要点，原文标题与链接都保留。
 
 ## 我是谁
 
