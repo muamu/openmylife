@@ -1,0 +1,457 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>47-个人助理 12 月上洞察：四扇门开了，收银台还在别人手里</title>
+<meta name="description" content="12 月上半月，Meta、OpenAI、京东、蚂蚁几乎同时把个人助理推到用户面前。热闹在入口，难处留在最后一公里：谁授权、谁扣款、出了争议谁擦屁股。">
+<meta name="theme-color" content="#f6f3ec">
+<style>
+
+.pa-insight{
+  --paper:#f7f4ec;
+  --paper-2:#efe9dc;
+  --card:#fffdf8;
+  --ink:#181a1e;
+  --ink-soft:#484c54;
+  --ink-mute:#6d7179;
+  --line:rgba(24,26,30,.11);
+  --line-strong:rgba(24,26,30,.2);
+  --accent:#c64b2f;
+  --accent-dark:#a63c24;
+  --accent-soft:rgba(198,75,47,.08);
+  --teal:#1d6b63;
+  --teal-soft:rgba(29,107,99,.08);
+  --serif:"Source Han Serif SC","Noto Serif SC","Songti SC","STSong","SimSun",serif;
+  --sans:"Inter","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+  --mono:"JetBrains Mono","SFMono-Regular","Cascadia Mono",Consolas,monospace;
+  background:var(--paper);color:var(--ink);
+  font-family:var(--sans);font-size:16px;line-height:1.8;
+  -webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;
+}
+.pa-insight ::selection{background:rgba(198,75,47,.2)}
+.pa-insight a{color:inherit;text-decoration:none}
+.pa-insight .pa-wrap{max-width:900px;margin:0 auto;padding:0 20px 80px}
+
+/* ---------- Hero ---------- */
+.pa-insight .pa-hero{
+  position:relative;padding:72px 0 40px;overflow:hidden;
+  border-bottom:1px solid var(--line-strong);
+  background:
+    radial-gradient(760px 420px at 82% 20%, rgba(198,75,47,.09), transparent 66%),
+    radial-gradient(560px 380px at 10% 88%, rgba(29,107,99,.07), transparent 70%),
+    var(--paper);
+}
+.pa-insight .pa-eyebrow{
+  font-family:var(--mono);font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;
+  color:var(--accent-dark);margin-bottom:22px;
+}
+.pa-insight h1{
+  font-family:var(--serif);font-weight:600;font-size:52px;line-height:1.18;
+  letter-spacing:-.01em;margin:0 0 22px;
+}
+.pa-insight h1 em{font-style:normal;color:var(--accent)}
+.pa-insight .dek{
+  max-width:640px;font-size:17.5px;line-height:1.85;color:var(--ink-soft);margin:0 0 14px;
+}
+.pa-insight .dek b{color:var(--ink);font-weight:600}
+.pa-insight .meta{
+  font-family:var(--mono);font-size:11.5px;letter-spacing:.04em;color:var(--ink-mute);
+  margin:0 0 38px;line-height:1.9;
+}
+.pa-insight .price-pair{display:grid;grid-template-columns:1fr 1fr;gap:14px;max-width:860px}
+.pa-insight .price{
+  position:relative;background:var(--card);border:1px solid var(--line);
+  border-top:3px solid var(--accent);border-radius:4px;padding:20px 20px 18px;
+}
+.pa-insight .price:nth-child(2){border-top-color:var(--teal)}
+.pa-insight .pa-tag{
+  font-family:var(--mono);font-size:10.5px;letter-spacing:.1em;text-transform:uppercase;
+  color:var(--ink-mute);margin-bottom:10px;
+}
+.pa-insight .name{font-family:var(--serif);font-size:19px;font-weight:600;margin-bottom:8px}
+.pa-insight .big{font-size:13.5px;line-height:1.75;color:var(--ink-soft)}
+.pa-insight .big b{font-size:22px;font-family:var(--serif);color:var(--ink);display:block;line-height:1.3;margin-bottom:4px}
+.pa-insight .small{font-size:12px;color:var(--ink-mute);margin-top:10px;line-height:1.7}
+
+/* ---------- TOC ---------- */
+.pa-insight nav{
+  position:sticky;top:64px;z-index:40;display:flex;gap:8px;overflow-x:auto;
+  padding:11px 0;margin:0 -20px;background:rgba(247,244,236,.94);
+  backdrop-filter:blur(10px);border-bottom:1px solid var(--line);
+  scrollbar-width:none;
+}
+.pa-insight nav::-webkit-scrollbar{display:none}
+.pa-insight nav a{
+  flex:none;font-family:var(--mono);font-size:11px;letter-spacing:.03em;
+  color:var(--ink-mute);border:1px solid var(--line);background:rgba(255,253,248,.6);
+  border-radius:999px;padding:5px 11px;white-space:nowrap;transition:.2s;
+}
+.pa-insight nav a:first-child{margin-left:20px}
+.pa-insight nav a:last-child{margin-right:20px}
+.pa-insight nav a:hover, .pa-insight nav a:active{color:var(--accent-dark);border-color:rgba(198,75,47,.35);background:var(--card)}
+
+/* ---------- Sections ---------- */
+.pa-insight section{margin-top:66px;scroll-margin-top:128px}
+.pa-insight .sec-head{display:flex;align-items:baseline;gap:14px;margin-bottom:12px}
+.pa-insight .sec-num{
+  font-family:var(--mono);font-size:11px;letter-spacing:.08em;color:var(--accent);
+  border:1px solid rgba(198,75,47,.3);border-radius:3px;padding:2px 7px;flex:none;
+}
+.pa-insight h2{font-family:var(--serif);font-size:28px;font-weight:600;line-height:1.35;letter-spacing:-.01em;margin:0}
+.pa-insight h3{font-family:var(--serif);font-size:19px;font-weight:600;line-height:1.5;margin:34px 0 10px;color:var(--ink)}
+.pa-insight p{margin:0 0 16px}
+.pa-insight .pa-lead{font-size:17px;color:var(--ink-soft);line-height:1.88;margin-bottom:24px}
+.pa-insight p b, .pa-insight .pa-lead b{font-weight:600;color:var(--ink)}
+.pa-insight .hl{background:linear-gradient(transparent 62%, rgba(198,75,47,.18) 62%);padding:0 2px}
+
+/* ---------- Callout ---------- */
+.pa-insight .callout{
+  margin:26px 0;padding:20px 22px;background:var(--card);
+  border:1px solid var(--line);border-left:3px solid var(--accent);border-radius:4px;
+  font-size:15px;line-height:1.85;color:var(--ink-soft);
+}
+.pa-insight .callout.teal{border-left-color:var(--teal)}
+.pa-insight .callout .lab{font-family:var(--mono);font-size:10.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--ink-mute);display:block;margin-bottom:8px}
+.pa-insight .callout b{color:var(--ink);font-weight:600}
+.pa-insight .callout p:last-child{margin-bottom:0}
+
+/* ---------- Quote ---------- */
+.pa-insight .quote{
+  margin:30px 0;padding:4px 0 4px 24px;border-left:2px solid var(--line-strong);
+  font-family:var(--serif);font-size:20px;line-height:1.75;color:var(--ink-soft);
+}
+.pa-insight .quote .who{display:block;font-family:var(--mono);font-size:11px;letter-spacing:.05em;color:var(--ink-mute);margin-top:10px}
+
+/* ---------- Table ---------- */
+.pa-insight .table-wrap{margin:24px 0;overflow-x:auto;border:1px solid var(--line);border-radius:4px;background:var(--card)}
+.pa-insight table{width:100%;border-collapse:collapse;font-size:13.5px;line-height:1.65;min-width:680px}
+.pa-insight th{
+  text-align:left;font-family:var(--mono);font-size:10.5px;letter-spacing:.07em;text-transform:uppercase;
+  color:var(--ink-mute);font-weight:500;padding:13px 15px;border-bottom:1px solid var(--line-strong);
+  background:rgba(239,233,220,.45);white-space:nowrap;
+}
+.pa-insight td{padding:13px 15px;border-bottom:1px solid var(--line);vertical-align:top;color:var(--ink-soft)}
+.pa-insight tr:last-child td{border-bottom:0}
+.pa-insight td:first-child{color:var(--ink);font-weight:600;white-space:nowrap;font-size:14px}
+.pa-insight td .sub{display:block;font-weight:400;font-size:11.5px;color:var(--ink-mute);margin-top:2px}
+.pa-insight .cap{font-size:11.5px;color:var(--ink-mute);line-height:1.7;margin:-12px 0 26px;font-family:var(--mono)}
+
+/* ---------- Diagram ---------- */
+.pa-insight .figure{margin:30px 0;padding:26px 22px 20px;background:var(--card);border:1px solid var(--line);border-radius:4px}
+.pa-insight .figure .cap{font-family:var(--mono);font-size:10.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-mute);margin:0 0 18px}
+.pa-insight .flow{display:grid;grid-template-columns:1fr 1fr 1fr;gap:12px}
+.pa-insight .flow .col{position:relative;border:1px solid var(--line);border-radius:4px;padding:14px 14px 12px;background:var(--paper-2)}
+.pa-insight .flow .col h4{font-family:var(--mono);font-size:10.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--accent-dark);margin:0 0 10px;font-weight:500}
+.pa-insight .flow .col:nth-child(2) h4{color:var(--teal)}
+.pa-insight .flow .col:nth-child(3) h4{color:var(--ink-soft)}
+.pa-insight .flow .item{font-size:12.5px;line-height:1.6;color:var(--ink-soft);padding:7px 0;border-top:1px dashed var(--line)}
+.pa-insight .flow .item:first-of-type{border-top:0}
+.pa-insight .flow .item b{display:block;color:var(--ink);font-weight:600;font-size:13px}
+
+/* ---------- Balance ---------- */
+.pa-insight .balance{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:26px 0}
+.pa-insight .balance .side{border:1px solid var(--line);border-radius:4px;padding:18px 18px 14px;background:var(--card)}
+.pa-insight .balance .side.li{border-top:3px solid var(--accent)}
+.pa-insight .balance .side.as{border-top:3px solid var(--teal)}
+.pa-insight .balance h4{font-family:var(--mono);font-size:10.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-mute);margin:0 0 12px;font-weight:500}
+.pa-insight .balance ul{list-style:none;margin:0;padding:0}
+.pa-insight .balance li{font-size:13px;line-height:1.7;color:var(--ink-soft);padding:8px 0;border-top:1px dashed var(--line)}
+.pa-insight .balance li:first-child{border-top:0}
+.pa-insight .balance li b{color:var(--ink);font-weight:600}
+
+/* ---------- Metric ---------- */
+.pa-insight .metrics{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:26px 0}
+.pa-insight .metric{border:1px solid var(--line);border-radius:4px;background:var(--card);padding:18px 16px}
+.pa-insight .metric .n{font-family:var(--serif);font-size:26px;color:var(--accent);line-height:1.2;margin-bottom:6px}
+.pa-insight .metric .t{font-family:var(--mono);font-size:10.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-mute);margin-bottom:8px}
+.pa-insight .metric .d{font-size:12.5px;line-height:1.65;color:var(--ink-soft)}
+
+/* ---------- End ---------- */
+.pa-insight .end{
+  margin-top:64px;padding:30px 26px;border:1px solid var(--line-strong);border-radius:4px;
+  background:var(--card);text-align:center;
+}
+.pa-insight .end .k{font-family:var(--mono);font-size:10.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--ink-mute);margin-bottom:10px}
+.pa-insight .end p{font-family:var(--serif);font-size:20px;line-height:1.7;margin:0;color:var(--ink)}
+
+/* ---------- Sources ---------- */
+.pa-insight .sources{margin-top:52px;padding-top:24px;border-top:1px solid var(--line-strong);font-size:12px;line-height:1.9;color:var(--ink-mute)}
+.pa-insight .sources b{color:var(--ink-soft);font-weight:600}
+.pa-insight .sources a{border-bottom:1px solid var(--line-strong)}
+.pa-insight .sources a:hover{color:var(--accent-dark);border-bottom-color:rgba(198,75,47,.4)}
+.pa-insight .sources .note{margin-top:14px;padding:12px 14px;background:var(--paper-2);border-radius:4px;font-size:11.5px;line-height:1.8}
+.pa-insight .src-foot{margin-top:30px;font-family:var(--mono);font-size:10.5px;letter-spacing:.04em;color:var(--ink-mute);line-height:1.9}
+
+@media (max-width:720px){
+  .pa-insight .pa-hero{padding:52px 0 32px}
+  .pa-insight h1{font-size:37px}
+  .pa-insight .dek{font-size:16px}
+  .pa-insight .price-pair{grid-template-columns:1fr}
+  .pa-insight .flow{grid-template-columns:1fr}
+  .pa-insight .balance{grid-template-columns:1fr}
+  .pa-insight .metrics{grid-template-columns:1fr}
+  .pa-insight section{margin-top:52px}
+  .pa-insight h2{font-size:24px}
+}
+
+</style>
+</head>
+<body>
+<main id="main" class="pa-insight">
+  <div class="pa-wrap">
+
+<header class="pa-hero">
+  <div class="pa-eyebrow">Insight · Personal Agent · 2026-12 上</div>
+  <h1>四扇门开了，<br><em>收银台还在别人手里</em></h1>
+  <p class="dek">12 月上半月，Meta、OpenAI、京东、蚂蚁几乎同时把个人助理推到用户面前。聊天、硬件、电商、超级 App，四个入口各自落地。热闹在门面，难处留在最后一公里：谁授权、谁扣款、出了争议谁擦屁股。</p>
+  <p class="meta">材料来自 2026-12-01 至 12-09 的公开报道与实测<br>读完大概 15 分钟，数字口径在最后</p>
+
+  <div class="price-pair">
+    <div class="price">
+      <div class="pa-tag">Muse · Sensor Tower / Similarweb</div>
+      <div class="name">32.1%</div>
+      <div class="big"><b>14 日留存第一次反超 ChatGPT</b>次日还守在 71.2%，综合月活估算 3000 万到 4000 万。</div>
+      <div class="small">数据由 Menlo Ventures 的 Deedy Das 整理，属第三方估算</div>
+    </div>
+    <div class="price">
+      <div class="pa-tag">Stripe Link · 黑五到网一</div>
+      <div class="name">2000 万美元</div>
+      <div class="big"><b>所有 AI 代理加起来的代理购物成交</b>Stripe 去年同期总支付是 400 亿美元，两个量级差得有点远。</div>
+      <div class="small">代理支付的真实成交量，眼下的确还很小</div>
+    </div>
+  </div>
+</header>
+
+<nav aria-label="目录">
+  <a href="#entries">四条入口</a>
+  <a href="#fragment">入口碎片</a>
+  <a href="#hardware">硬件</a>
+  <a href="#bill">账单</a>
+  <a href="#lastmile">最后一公里</a>
+  <a href="#context">上下文</a>
+  <a href="#fails">失败样本</a>
+  <a href="#signals">小信号</a>
+  <a href="#metrics">三个观察</a>
+  <a href="#src">来源与口径</a>
+</nav>
+
+<section id="entries">
+  <div class="sec-head"><span class="sec-num">00</span><h2>这半个月，四条入口一起落地</h2></div>
+  <p class="pa-lead">发布会不用一个个追，按入口摆一摆就清楚了：聊天 App、硬件、电商生活 App、国内超级 App，四条线各自往前走了一步。地区不同，日期也不同，别顺手混成一件事。</p>
+  <div class="table-wrap">
+    <table>
+      <thead>
+        <tr><th>入口</th><th>谁</th><th>时间</th><th>范围</th><th>一句话</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>聊天 App</td><td>Meta Muse</td><td>12-07</td><td>欧盟 18 岁以上</td><td>官网、WhatsApp、CarPlay 都能用，免费加订阅</td></tr>
+        <tr><td>聊天 App</td><td>OpenAI Dots</td><td>12-02</td><td>全球支持地区的 Plus 及以上</td><td>接了一万多个插件与连接器</td></tr>
+        <tr><td>电商生活</td><td>京东 JoyAI</td><td>12-01 公测 · 12-03 免邀请码</td><td>国内</td><td>把下单闭环接进了助理</td></tr>
+        <tr><td>超级 App</td><td>蚂蚁灵光</td><td>12-08</td><td>国内</td><td>16 个支付宝小程序直连，累计 79 个连接器</td></tr>
+        <tr><td>硬件</td><td>Meta Muse Charm</td><td>12-03</td><td>美国 18 岁以上，首批限量</td><td>299 美元，自带 Verizon 5G</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p class="cap">表 1 · 四条入口的落地时间与范围。软件与硬件分开记，欧盟与美国也分开记。</p>
+  <p>最容易混的是 Meta 这两件事。Muse 在欧盟上线是 12 月 7 日，Muse Charm 在美国开售是 12 月 3 日，一个软件一个硬件，一个欧洲一个美国，两个独立动作。</p>
+  <p>OpenAI 的节奏更直接：12 月 2 日把 Dots 推给全球 Plus 及以上用户，顺手公布付费用户破 1 亿。京东走的是另一条路，12 月 1 日邀请制公测，12 月 3 日就取消了邀请码。蚂蚁在 12 月 8 日把灵光和阿宝两支团队并了，产品线收成两条。</p>
+  <div class="callout">
+    <span class="lab">这篇在讲什么</span>
+    <p>V6 聊的是它出面之后有没有分寸。12 月上把镜头拉远一点：入口一下变成四个，问题也跟着换了——谁来授权，谁来收钱，出了争议谁负责。下面按入口、账单、上下文三条线走，最后给三个我会盯的数。</p>
+  </div>
+</section>
+
+<section id="fragment">
+  <div class="sec-head"><span class="sec-num">01</span><h2>入口多了，助理被拆到四个地方长</h2></div>
+  <p class="pa-lead">四个入口同时开，看着像竞争，实际更像同一个助理在四个地方长出来。用户不会只从一个门进，产品经理的第一个问题也跟着变了：他从哪个门进来，记忆跟不跟着走？</p>
+  <p>Muse 在欧盟的基础服务免费，用量大再订阅。它能连邮件、日历和购物网站，帮你整理行程，也能把收藏的食谱变成购物清单；发邮件、下单这些动作要用户确认，它会把做过的步骤列出来。同一天它还接进了苹果 CarPlay，Meta 计划未来几个月把它带到 AI 眼镜上。</p>
+  <p>留存数据是这半个月里少见的硬指标。Deedy Das 整理的数据显示，Muse 的 14 日留存升到 32.1%，排在一串对手前面：X 29.6%、ChatGPT 26.9%、Threads 22.2%、Claude 16.9%、Gemini 12.4%、Grok 7.0%。次日留存还守在 71.2%。两个月前它的 14 日留存只有 22.5%，还不如 ChatGPT，这次涨了将近 10 个百分点。</p>
+  <p>月活的估法是两头加：11 月独立 App 约 2600 万，环比涨约 69%；网页端 muse.ai 有 1550 万独立访客，环比涨 21%。Deedy Das 判断网页端约三分之二来自电脑，和 App 重合度不高，扣掉重叠后估出 3000 万到 4000 万，整体月环比增速超过 50%。</p>
+  <p>Dots 的铺法更像平台生意。12 月 2 日起，它向全球支持地区的 ChatGPT Plus 用户逐步推送，Pro、Business Standard、Business Premium 同步可用，Enterprise 工作区默认开启，Plus 和 Pro 要年满 18 岁。它接了一万多个插件与连接器，带虚拟电脑和活动视图。官方举的两个例子很生活：宽带账单莫名上涨时去找更便宜的套餐；电视降价 300 美元后，按价格保护政策在用户同意下发起退款。</p>
+  <p>京东的入口最接地气。JoyAI 12 月 1 日邀请制公测，12 月 3 日取消邀请码，定位「能办事的 AI 分身」。它接京东零售、物流、健康、外卖、家政、酒旅、养车，外面还接了滴滴、曹操出行、麦当劳、瑞幸咖啡、微信读书。</p>
+  <p>国内超级 App 这条线更挤。虎嗅 12 月 2 日的统计说，腾讯、阿里、字节在 11 月 24 日到 11 月 30 日之间密集上线或升级，三家至少布局了 8 款产品。阿里 10 月推出云端个人智能体千问 Go，字节 11 月让小豆开启邀请制公测，腾讯围绕小微、蚂蚁围绕灵光 2.0 探路。</p>
+  <p>蚂蚁的动作最具体。灵光 10 月底推出 2.0，用户规模破 2000 万，新版上线两周事务托管量超过 300 万项、任务执行量超过 1100 万次。12 月 8 日，灵光上线支付宝商家小程序直连，首批接入瑞幸、肯德基、携程、淘票票等 16 项服务，加上此前打通的账单、出行、理财等 14 项支付宝原生服务，累计连接器到 79 项。同一天团队合并，灵光负责人蔡伟统管个人智能体业务，面向普通用户的产品线收拢成两条：健康归阿福，生活服务和个人智能体归灵光。</p>
+  <div class="figure">
+    <div class="cap">图 1 · 同一个助理，四个落脚点</div>
+    <div class="flow">
+      <div class="col">
+        <h4>聊天 App</h4>
+        <div class="item"><b>Muse / Dots</b>入口最轻，打开就能聊，适合承接零散请求</div>
+        <div class="item"><b>问题</b>聊天框里办完事，收据和授权记录放哪</div>
+      </div>
+      <div class="col">
+        <h4>硬件</h4>
+        <div class="item"><b>Muse Charm</b>把一次按键变成一次对话，门槛最低</div>
+        <div class="item"><b>问题</b>发热、续航、离了手机还剩下什么</div>
+      </div>
+      <div class="col">
+        <h4>电商与超级 App</h4>
+        <div class="item"><b>JoyAI / 灵光</b>服务就在自家生态里，闭环最短</div>
+        <div class="item"><b>问题</b>出了自家生态，Token 和支付都要重新谈</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="hardware">
+  <div class="sec-head"><span class="sec-num">02</span><h2>299 美元的快捷键，聊十分钟就红温</h2></div>
+  <p class="pa-lead">Muse Charm 12 月 3 日在美国开售，只面向 18 岁以上，首批数量有限。硬件规格不难看，难看的是一段连续对话之后的温度。</p>
+  <p>它有一块 2 英寸 OLED 触屏、前后双摄、指纹识别，支持 Wi-Fi、蓝牙和 Verizon 5G，售价里含 12 个月移动网络服务，单次充电最长 24 小时，初始设置完可以脱离手机独立运行。Meta 的设想是按住实体键直接说话，把个人助理从手机屏幕深处抠出来。</p>
+  <p>首批实测里，这个设想确实成立了一半。用户 Logan 说，不用掏手机、解锁、找 App、再输入，「我和 AI 交谈的意愿明显提高了」。另一位用户 David Pawlan 周末带它出门，随口问了一句「今晚怎么去」，Muse 自己调了日历上下文，明白他指的是哪场晚间安排，直接给出了地址。TechRadar 记者的评价是，这个装在口袋里的 AI 分身小窝比想象中更有趣、有用，拿着跟它说话也不觉得奇怪。日本 Impress Watch 的记者自费买了一台，最打动他的是屏幕里的定制角色会跟着场景换装：到机场换成旅行穿搭，后台处理任务时会在屏幕里乖乖敲电脑。</p>
+  <p>问题出在聊嗨之后。Logan 的记录很具体：连续语音对话大约 6 分钟，屏幕上的角色动画开始肉眼可见地掉帧，语音变得断断续续；到第 10 分钟，设备弹出过热警告并暂停工作。蜂窝信号弱一点，Muse 的记忆还会错乱。自称高强度用了 24 小时的评测博主 GregglesTV 也提到机身发热和等待任务完成的时间偏长；另一位首日用户 austincornell_ 夸了工业设计和界面音效，但直言响应明显偏慢，最后只打了 6/10。</p>
+  <p>这不是 Charm 一家的毛病。Humane AI Pin、Apple Watch 独立蜂窝版，长时间作业之后都容易掉帧、断音甚至过热停机，而这个「长时间」可能只有十分钟。</p>
+  <p>原因也不神秘。连续语音对话意味着设备要一直保持双向实时音频流的上传下载；移动状态或室内信号弱时，基带芯片会拉高发射功率去抓信号。在没有大体积均热板的袖珍机身里，蜂窝基带持续满载工作 5 分钟产生的热量，就够触发温控墙了。屏幕里还跑着一个实时反馈、做表情、换装的数字宠物，后台同时要跑语音降噪、唤醒检测和音频流编解码，风扇塞不下，大面积被动散热片也铺不开。</p>
+  <div class="balance">
+    <div class="side li">
+      <h4>它确实解决了的</h4>
+      <ul>
+        <li><b>交互门槛</b>按住就说，比掏手机解锁找 App 少好几步</li>
+        <li><b>开口频率</b>首批用户普遍说自己更愿意跟 AI 说话了</li>
+        <li><b>情绪价值</b>会换装、会做表情的数字角色，比纯语音更像「随身带着一个谁」</li>
+      </ul>
+    </div>
+    <div class="side as">
+      <h4>它还没解决的</h4>
+      <ul>
+        <li><b>散热</b>蜂窝加实时音视频加动画，十分钟就能撞上温控</li>
+        <li><b>独立</b>只带它出门，iMessage 这类消息仍要家里电脑中转</li>
+        <li><b>放哪</b>不背包的人不知道挂哪；塞进裤兜，随手可用又打了折</li>
+      </ul>
+    </div>
+  </div>
+  <p>所以它更像一枚从手机里抠出来的高频快捷键，暂时还当不了手机的替代品。比较现实的改法是：手机在场时走低功耗蓝牙，离开手机才按需唤醒蜂窝基带。可这样一来，设备又得和手机配对，绕一圈回到智能手表的形态难题。这个小盒子接下来很长一段时间，大概都要卡在这个两难里。</p>
+</section>
+
+<section id="bill">
+  <div class="sec-head"><span class="sec-num">03</span><h2>代理购物只有 2000 万美元，账单先卡住了</h2></div>
+  <p class="pa-lead">用户点了多少次不重要，钱怎么走才重要。这半个月最值钱的一条新闻不在发布会，在银行的会议室里。</p>
+  <p>美国最大的信用卡发卡行摩根大通，正在和多家头部 AI 公司谈信用卡直连，想让个人 AI 代理直接刷用户的 Chase 卡买单。上个月它已经和 OpenAI 等机构合作推出面向个人助手的 ChatGPT Wallet，跑通了第一例：用户要在 Chase 自家 App 里核验身份后才能绑卡，AI 看不到真实卡号，每笔付款仍要本人确认，OpenAI 还会把用户批准购买的商品明细留底，方便发生争议时提供给银行。Meta 的 Muse、初创公司 Spear Street Technology 的 Instinct，目前还没打通这类接口。</p>
+  <p>眼下的绕法是 Stripe 的 Link 钱包或 Shopify 的 Shop Pay：用户先把卡绑进去，结账时由 Stripe 签发一张一次性虚拟卡付款，再从用户原卡扣账。一笔交易叠了两张卡，信用卡账单上的收款方变成 Stripe，实际商家只出现在备注里。消费去向被遮住一层，银行的反欺诈识别和争议退单都跟着变难，按消费类目给不同积分的奖励体系也会被打乱。</p>
+  <p>卡组织 Visa 和 Mastercard 也在推自己的代理支付方案，用绑定原卡的数字令牌替代真实卡号给 AI 使用，不用像 Stripe 那样另发虚拟卡。但商户、AI 公司和部分银行的采用率至今很低，摩根大通也没放行这两家卡组织把 Chase 卡做成代理支付令牌。它想把身份核验和交易授权留在自己手里。</p>
+  <div class="callout teal">
+    <span class="lab">一个容易被忽略的数字</span>
+    <p>今年黑五到网一大促期间，各大 AI 代理普遍使用的 Stripe Link 钱包，只处理了 <b>2000 万美元</b>的代理购物交易；Stripe 去年同期的总支付规模是 <b>400 亿美元</b>。代理支付喊得响，真实成交量还只是零头。</p>
+  </div>
+  <p>成本这头也不轻松。中金的一份测算被多次引用：中度用户每月约消耗 3.6 亿 Token，硬件成本约 23 美元，折合约 160 元，已经高于小豆 68 元的标准档定价。订阅费大概率盖不住云端成本，规模空间主要在交易抽佣：中金预计 2030 年中国个人助手市场超过 5100 亿元，其中抽佣 3918 亿，订阅只有 838 亿。这也解释了腾讯为什么不急着收费、蚂蚁为什么贴着支付生态走。</p>
+  <p>另一条路是把成本搬回本地。Linger 11 月 19 日开源，能在你已登录的 Chrome、邮箱、日历上干活，每晚整理个人知识库；官方口径在长期记忆基准 LoCoMo 上准确率 95%，配套的 PolyStrata 推理引擎让 12GB 显存的 RTX 3060 加 64GB 内存跑起 1250 亿参数模型。卖点是零 Token 费、数据归用户。代价也清楚：项目还在 0.1.x，GitHub 星标约 1600，维护和适配都得慢慢磨。</p>
+  <p>三条路径摆在一起：云端大厂靠抽佣摊成本，本地开源靠硬件一次性买断，银行和卡组织想守住授权入口。眼下没有一条跑到规模。</p>
+</section>
+
+<section id="lastmile">
+  <div class="sec-head"><span class="sec-num">04</span><h2>连接器 79 个，卡住的是 Token 和回跳</h2></div>
+  <p class="pa-lead">连接器数量是能力清单，闭环率才是体验。真下一单外卖，卡住的地方通常只有两个：Token 和支付。</p>
+  <p>京东 JoyAI 的实测把这两处暴露得很清楚。跨生态服务，比如麦当劳、瑞幸，需要用户手动把 MCP Token 粘贴进去；付钱必须回到商户 App 完成；公测期间，滴滴、机票查询还出现过报错。这些都不算大故障，但每一次都在提醒用户：你还在用三个 App 办一件事。</p>
+  <p>灵光选了另一条路。它把支付宝商家小程序直接接进来，用户在灵光里发指令，就能唤起对应小程序查询和下单，最后由用户确认支付。首批 16 项服务；把此前 14 项支付宝原生服务和其他连接器都算上，累计 79 个。服务在自家生态里，闭环最短，代价是也只在自家生态里最短。</p>
+  <p>OpenAI 在首尔的做法更能说明边界。12 月 17 日到 20 日，它在首尔圣水洞开韩国首家 ChatGPT 快闪店，和 Olive Young、Musinsa、Gmarket、教保文库等八家韩国平台合作。访客可以让 Dots 根据日程制定运动计划，或为一项新爱好查找装备；部分平台支持把商品加进购物车，下单和付款仍在各平台完成。</p>
+  <p>组织层面也在收口。蚂蚁把灵光和阿宝合并，产品线收成阿福加灵光；京东把零售、物流、健康、外卖这些服务往一个助理身后塞；OpenAI 把 Dots 放进 ChatGPT 主入口。工具越来越多，反而都在把入口收拢到一个地方。</p>
+  <div class="quote">
+    “智能体的范式正在从交互式走向主动式，一个人驾驭一支 AI 团队的时代已经到来。”
+    <span class="who">丁宇 · 阿里云 Qoder 产品线总裁，2026-12-02</span>
+  </div>
+  <p>这句话放在 QBot 的发布会上很顺，但放到 JoyAI 的实测里就得多问一句：团队是自己跑，还是用户在旁边不停地递 Token、按确认、跳 App？主动式的前提，是授权链路先顺。</p>
+</section>
+
+<section id="context">
+  <div class="sec-head"><span class="sec-num">05</span><h2>都记得你，但记忆放在谁家硬盘上</h2></div>
+  <p class="pa-lead">每家都在说「记得你」，记得的东西放在谁家硬盘上，差别很大。这半个月，围绕上下文的动作比围绕模型的多。</p>
+  <p>OpenAI、微软、英伟达和 Notion 联名发了一封公开信，成立 Interoperable Context（上下文互操作）工作组，喊出让不同 AI Agent 共享知识库、技能和文档。信里没有协议草案，也没有时间表，只在文末留了个招募邮箱，还明确划出例外：聊天记录、记忆和个性化偏好可以继续留在各家平台私有。公开信把 MCP、AGENTS.md、Agent Skills、Agent Plugins 列为现有地基，其中最出圈的 MCP 和 Agent Skills 都是 Anthropic 发起的；Anthropic 和 Google 这次都没来。</p>
+  <p>Notion 是攒局的那个。创始人 Ivan Zhao 说，上个月 Notion 上 Agent 产生的数据已经超过人类。它最怕企业资料被吸进大厂的封闭 Agent，自己沦为陪衬，所以力推跨平台共享。但在四家最终署名的信里，「记忆」还是被留给了各家平台私有。</p>
+  <p>创业公司走的是另一头。Persom 把自己定位成面向 Power User 的 Personal Database，也可以理解成给外部 Agent 调用的个人驾驭层。它不做执行引擎，也不接大模型 API 重造入口，而是通过 MCP 把数据喂给用户已经付费的 Claude Code、Codex、Muse、Town 去执行。采集靠操作系统级的 OCR 加无障碍接口，数据存在本地；画面静止一分钟只往后端发一张，打字时只截输入框变化的区域，一分钟大概三到五张。</p>
+  <p>它押的判断是：长程工作流轨迹比单点 App 数据更值钱。比如红人营销，从建联、砍价、签合同、发布到数据回收要一个月；投资人和猎头跨平台追候选人与融资进展。完整记下屏幕轨迹、操作步骤和偏好，才有可能复现一整套生产力动作。它的北极星指标盯的是 Agent 采纳率、MCP 调用次数、读取信息有效率和 14 天留存，日活不在里面。</p>
+  <p>TRAE 宝在另一个层面解决同一件事：上下文隔离。它让主 Agent 负责沟通、调度和汇总，把具体执行交给异步的子 Agent；回复拆成多个气泡，用户只看结论。它还做了「项目专属」版本，只加载当前项目的规则、技能和记忆，不碰其他项目，把「继续优化刚才的方案」这种模糊指令里的歧义先消掉。</p>
+  <p>手机里的动作更隐蔽。10 月初，有人在淘宝私有目录 NGUserIntent 里翻出约 5 亿参数的 Qwen2 模型，权重加缓存占近 1GB，系统提示词写着「淘宝购后场景电商推荐系统的导购专家」。11 月中旬，数码博主发现闲鱼在私有目录里静默下载了约 548MB 的多模态模型 Qwen3.5-0.8B-int4，删掉或卸载重装，只要重新打开就会自动下回来。同期阿里开源了约 3 亿参数的 MNN-Pocket-0.3B，端侧部署包压到 173MB；微信 AI 开源了 2B 和 4B 两档的 WePocketModel。</p>
+  <div class="callout">
+    <span class="lab">这节的一句话</span>
+    <p>上下文正在从「平台记忆」变成「个人资产」，但没人愿意先松手。互通联盟把最值钱的记忆划成私有，本地产品把数据锁在用户电脑里，超级 App 把模型悄悄塞进手机。三种做法都在争同一件事：<b>谁有资格说「我记得你」。</b></p>
+  </div>
+</section>
+
+<section id="fails">
+  <div class="sec-head"><span class="sec-num">06</span><h2>三个反面样本：域名、二手数据、物理规律</h2></div>
+  <p class="pa-lead">这半个月有三个样本值得记。它们分别说明入口、域名和二手数据都靠不住。</p>
+  <div class="table-wrap">
+    <table>
+      <thead>
+        <tr><th>样本</th><th>发生了什么</th><th>说明什么</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>ai.com<span class="sub">Crypto.com 创始人</span></td><td>2025 年 4 月花 7000 万美元买下域名，2026 年 2 月超级碗期间官宣上线，30 秒广告当晚服务器崩溃数小时；早期只开放抢注用户名，还要求绑卡验证</td><td>顶级域名能买来瞬间认知，买不来产品壁垒</td></tr>
+        <tr><td>Instinct<span class="sub">Spear Street Technology</span></td><td>官网 11 月有 700 万独立访客，环比涨 104%；投资人先估 1000 万到 1500 万月活，发帖一小时后更正，称可能高估约 10 倍，实际只有 100 万到 150 万</td><td>用二手流量估月活，误差可以是一个数量级</td></tr>
+        <tr><td>Muse Charm<span class="sub">Meta</span></td><td>连续语音约 6 分钟掉帧、10 分钟过热暂停；蜂窝信号弱时记忆错乱</td><td>物理约束不听发布会，散热和续航得靠结构解决</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p class="cap">表 2 · 三个可以复用的教训。样本各自独立，不构成对产品的整体评价。</p>
+  <p>ai.com 的故事最完整。Crypto.com 联合创始人 Kris Marszalek 在 2025 年 4 月用加密货币全额支付，买下这个域名，2026 年 2 月超级碗期间高调官宣，推出一款面向普通消费者的个人 AI 智能体平台，主打零配置、跨应用执行，甚至能碰股票和加密资产交易。平台没有自研底层模型，靠封装调用各家能力。广告播出的当晚，流量涌进来，服务器崩了几个小时，最黄金的转化窗口就这么浪费了。</p>
+  <p>那套打法在币圈很熟：顶级域名加体育营销，先把声量打到最大。可产品力没跟上，注册门槛又劝退早期用户，等到 2026 年 OpenAI、谷歌、Anthropic 把 Agent 内置进系统和主力 App，一个靠域名引流的第三方聚合平台就很难讲了。</p>
+</section>
+
+<section id="signals">
+  <div class="sec-head"><span class="sec-num">07</span><h2>几个还没成型、但值得记的信号</h2></div>
+  <p class="pa-lead">这几件事都还没到能下结论的阶段，放在一起看，方向挺一致：从「等你派活」往「自己找活、自己盯进度」挪。</p>
+  <h3>Viktor：把 AI 同事放进 Slack，让它自己找活</h3>
+  <p>AI 数字员工公司 Viktor 完成 1 亿美元 B 轮，估值 20 亿美元，DST Global 领投。它驻扎在 Slack 和 Microsoft Teams 里，今年 2 月中旬推出，5 月拿了 7500 万美元 A 轮，上线刚满 10 个月。公司披露，9 月的年化收入达到 5000 万美元，已有超过 8 万支团队注册，客户用它搭了近 3 万个内部工具。团队只有 50 多人，10 名工程师每周推送超过 3000 次代码变更，代码都由 Viktor 编写。</p>
+  <p>最有画面感的一段发生在今年初：账上快见底，10 人团队把一个会主动找活的 AI 放进自家 Slack，顺手接上 Meta 广告后台。没等团队下指令，它自己翻出后台深处默认开启的站外应用投放选项 Audience Network，此前人工审计都没查出来，关掉后公司每周省下约 1 万美元。本轮融资之外，公司还上线了 Viktor Jobs：团队只交一个最终目标，它自己拆计划、连续推进数周，涉及花钱、对外发送或不可逆操作时先停下来等真人批准。</p>
+  <h3>Bunny / QBot：把多个任务收进一个管家</h3>
+  <p>MiniMax 在 OpenDay 上给 MiniMax Code 推出内置 AI 管家 Bunny，界面是「左侧对话交代、右侧统一查看」。任务平时在后台静默跑，只在需要拍板时弹一张点选卡片，确认后继续。官方演示里，用户一句话让 Bunny 同时跑竞品调价对比和 64 条客户反馈整理，还建好每天早上 9:30 的定时汇报；通过远程连接，国内可绑微信、飞书，海外版支持 Telegram 和 Lark。目前桌面端已上线，移动端说是不久后。</p>
+  <p>阿里云的 Qoder 在 12 月 2 日发布 QBot，0 门槛配置、7×24 在线，由多个有名字、有岗位分工的 Bot 互相接力。它想推翻的是「一个人伺候 N 个 AI」的旧模式：用户只交目标、边界和验收标准，不用拆每一步。</p>
+  <h3>PixelBots / Cola 2.0：形态还在试</h3>
+  <p>谷歌被拆包发现，正在 AI 编程工具 Antigravity 里做一款叫 PixelBots 的助手：安装包里藏了 200 款像素风动态头像、10 种状态动画，侧边栏把智能体分成个人与团队两栏，每行并排显示头像、名字、任务目标和实时状态。产品还没发布，方向明显朝常驻型助手靠。</p>
+  <p>Cola 从 1.0 的「有人味儿的 AI」走到 2.0，承认上一版最大的问题是帮人往前走的兑现周期太长，很多人还没感受到就放弃了。2.0 想做三件事：帮用户适应新时代、学会新技能、发现新自己。这个方向更像陪伴加成长，和办事型助理不是一条赛道，但抢的是同一个人每天那点注意力。</p>
+  <h3>两个基础设施信号</h3>
+  <p>微软在 Ignite 2026 上把 Copilot 定义成「全新的工作操作系统」，用 Microsoft IQ 连接企业上下文；纽约梅隆银行和微软还演示了两个机构智能体基于 ANP 协议自主谈判国债交易，最后由人类交易员终审。另一边，皮查伊披露了谷歌下一代消费级智能体的架构：云端 24/7 持续运行的持久智能体，每次查询或任务在后台起一个独立的微型虚拟机，把运行时、执行框架和模型装在一起，跨 Gemini、搜索、Gmail 和 Workspace 共享同一份个人上下文。</p>
+  <p>这两件事都在说同一句话：助理的形态还没定，底下的运行环境和授权协议先开始收口了。</p>
+</section>
+
+<section id="metrics">
+  <div class="sec-head"><span class="sec-num">08</span><h2>12 月上，我会盯这三个数</h2></div>
+  <p class="pa-lead">这三个数都不适合放进发布会，但比下载量更能说明这一轮入口之争走到了哪。</p>
+
+  <div class="metrics">
+    <div class="metric">
+      <div class="n">01</div>
+      <div class="t">14 日留存守不守得住</div>
+      <div class="d">Muse 从 22.5% 涨到 32.1%，是这半个月最硬的一个数。接下来要看它是稳在新平台，还是靠欧盟上线和 Charm 发售拉了一波新鲜感。</div>
+    </div>
+    <div class="metric">
+      <div class="n">02</div>
+      <div class="t">代理支付能不能离开 2000 万</div>
+      <div class="d">黑五到网一，所有 AI 代理在 Stripe Link 上只做了 2000 万美元。银行直连、卡组织令牌、钱包虚拟卡，三种方案谁先把成交量做上去，谁就拿到下一轮话语权。</div>
+    </div>
+    <div class="metric">
+      <div class="n">03</div>
+      <div class="t">连接器到支付的闭环率</div>
+      <div class="d">79 个连接器不等于 79 次顺畅交付。手动粘 MCP Token、付款跳回商户 App、查询报错，这些摩擦每一步都在漏用户。闭环率上不去，连接器越多越像负担。</div>
+    </div>
+  </div>
+
+  <p>它们合起来回答一个问题：<b>入口开得再多，用户能不能在一次对话里把事办完、把钱付掉、把授权管清楚。</b>这三件事顺了，入口才算真的开。</p>
+
+  <div class="end">
+    <div class="k">写到最后</div>
+    <p>V6 问的是它出面之后有没有分寸。12 月上多了一层：四扇门同时开了，门后面站着的还是银行、商户和平台。<br><br>中旬和下旬接着记，看谁先把收银台搬到自己门口。</p>
+  </div>
+</section>
+
+<section id="src">
+  <div class="sources">
+    <b>主材料</b>：本地笔记《12 月上 · 个人助理》（2026-12-07 至 12-09 快照），含 Meta / OpenAI / 京东 / 蚂蚁公开报道、Muse Charm 首批实测、留存与支付数据。<br>
+    <b>一手与二手来源</b>：Muse 欧盟上线与 Muse Charm 开售（Meta 官方与公开报道，2026-12-03 / 12-07）；Dots 推送与首尔快闪店（OpenAI，2026-12-02 / 12-07）；Muse Charm 实测（TechRadar、Impress Watch、用户 Logan / David Pawlan / GregglesTV / austincornell_ 公开帖）；Muse 留存与月活（Menlo Ventures Deedy Das 整理 Sensor Tower / Similarweb，2026-12）；灵光与阿宝合并（《科创板日报》，2026-12-08）；京东 JoyAI 公测与免邀请码（京东官方与公开实测，2026-12-01 / 12-03）；摩根大通信用卡直连（The Information）；上下文互操作公开信（interoperable-context.org/letter）；Persom 访谈（mp.weixin.qq.com/s/srwRwCGkMHP1fxEUaJmhbg）；TRAE 宝（mp.weixin.qq.com/s/IANCSYz4yqEtXLx1TDt1cQ）；Viktor 融资（x.com/viktor_com/status/2129962070082789584）；MiniMax Bunny（x.com/MiniMax_Code/status/2129507852872282559）；Cola 2.0（colaos.ai）；ai.com 交易与产品（公开报道整理）；口袋大模型（小红书、数码博主实测与阿里 / 微信开源公告）。<br>
+    <b>对照材料</b>：<a href="../2026-10-life-assistant-agents/index.html">《国内外生活助理类 AI Agent 产品清单 v7（2026-12-09）》</a>与 V3–V6 洞察；中金个人助手市场测算（二手引用）。
+
+    <div class="note">
+      <b>数字口径提醒</b>：Muse 的 14 日留存 32.1%、次日 71.2%、月活 3000 万至 4000 万，均为 Deedy Das 基于 Sensor Tower 与 Similarweb 的第三方估算，网页与 App 去重方法由其个人判断，非 Meta 官方口径。Instinct 的 100 万到 150 万月活是发帖后一小时内的更正，仍属估算。Muse Charm 的 299 美元、24 小时续航、含 12 个月网络为官方口径，发热与掉帧来自首批用户与媒体实测，样本量很小。JoyAI 的 MCP Token 与支付回跳来自公测用户实测。灵光的 2000 万用户、300 万项托管、1100 万次执行、79 个连接器为蚂蚁与媒体口径。代理购物 2000 万美元与 Stripe 400 亿美元总支付为 The Information 引用口径，统计窗口不完全一致。中金的 3.6 亿 Token、23 美元硬件成本、2030 年 5100 亿元市场与 3918 亿抽佣为券商测算，未经独立复核。Linger 的 LoCoMo 95%、12GB 显存跑 125B 为公司口径。技术参数与融资数字仍在滚动修订，引用请以原始公告为准。
+    </div>
+
+    <div class="src-foot">
+      47-2026-12-09 · 个人助理 12 月上洞察（2026-12-01 至 12-09）<br>
+      公开资料整理，不含商业合作或持仓披露；数字未逐条复核，不构成投资或采购建议。
+    </div>
+  </div>
+</section>
+
+  </div>
+</main>
+</body>
+</html>

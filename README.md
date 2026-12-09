@@ -12,9 +12,9 @@
 
 > 每日推荐 —— 宁缺毋滥，努力日更。
 
-- **2026-12-07** · [12 月 7 日，阅读分享](https://openmylife.xyz/articles/reading/2026-12-07-reading-digest.html) —— 6 篇分 4 组：苹果下架潮后的 AI 陪伴赛道重开、齐俊元与张涛聊个人助理怎么做、张祥雨讲 Coding 作为物理世界的表征、奥特曼谈奇点前夜，以及把找对象外包给 AI 的良配。
-- **2026-12-02** · [12 月 2 日，阅读分享](https://openmylife.xyz/articles/reading/2026-12-02-reading-digest.html) —— 11 篇分 7 组：TRAE 宝与 Persom 的产品设计、iLands 与沙洲的 Agent 生态、千问办公 + TapNow 与 LibTV 的视频工具、大厂 AI 办公的生意、OpenAI/Anthropic 前研究员揭秘、InsightPro 科研知识库，以及 geohot 与《拥抱黑天鹅》的风险讨论。每篇一句结论加几条要点，原文标题与链接都保留。
-- **2026-11-28** · [11 月 28 日，阅读分享](https://openmylife.xyz/articles/reading/2026-11-28-reading-digest.html) —— 13 篇，按 6 个主题归组：Claude Code 核心四人被 OpenAI 三周挖走、Thariq 推翻自己的 Vibe Coding 做法、Lauren 用 lint rule 管 Agent、Opus 5.6 用代码做 PPT、Muse 的 20 个视频仓库、Liblib 陈冕复盘三次生死、QQ 音乐把决策延迟打到 25ms、Anthropic 的资本手法、国内大厂的四步蒸馏循环、Theo 判开源死刑、谷歌的私人电视台专利与 Gmail 接口收费、57 年日记变成自传、支付宝买 ChatGPT 美区礼品卡。每篇一句结论加几条要点，原文标题与链接都保留。
+- **2026-12-09** · [个人助理 12 月上洞察：四扇门开了，收银台还在别人手里](https://openmylife.xyz/articles/agent/personal-agent-dec-early.html) —— Meta Muse 欧盟上线、Muse Charm 美国开售、OpenAI Dots 全球推送、京东 JoyAI 免邀请码、蚂蚁灵光与阿宝合并，四个入口同一周落地。Muse 14 日留存 32.1% 反超 ChatGPT，但黑五到网一所有 AI 代理在 Stripe Link 上只做了 2000 万美元代理购物。
+- **2026-11-13** · [奇绩的 2026：第一次有了「退出」这一栏](https://openmylife.xyz/articles/ai/miracleplus-2026-review.html) —— 三个 IPO 节点、S26 的赛道换挡、十余个项目的颗粒度与 10 月制裁：账面第一次好看，但兑现的是六年前的旧账。
+- **2026-10-26** · [OpenAI 日更到第 20 天：为什么 88% 的票押它「今天别交了」？](https://openmylife.xyz/articles/ai/openai-28-day-sprint.html) —— 10 天交付、10 次重置，88% 的票押它交不出来。拿额度当赌注的军令状，撞上 Google Labs 那句「你不能微波好点子」。
 
 ## 我是谁
 

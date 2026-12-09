@@ -3,11 +3,10 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>国内外生活助理类 AI Agent 产品清单（v6 · 2026-11-26）</title>
-<meta name="description" content="国际 26 个、国内 17 个、手机厂商自带 5 家、硬件 4 个 + 边界样本 1 个，附评测参照、基础设施、生态闸门、安全代价、形态速查与七条判断。">
+<title>国内外生活助理类 AI Agent 产品清单（v7 · 2026-12-09）</title>
+<meta name="description" content="按重要性排序的国内外生活助理类 AI Agent 产品清单：国际 27 个、国内 24 个、开源 6 个、手机厂商自带 5 家、硬件 6 个 + 边界样本 1 个，附三份评测参照、基础设施、生态闸门、安全代价、形态速查与九条判断。2026-12-09 更新。">
 <meta name="theme-color" content="#f6f3ec">
 <style>
-
 .agent-list{
   --ink:#1a1d23;--ink2:#5a6270;--ink3:#9aa1ad;
   --bg:#fffdf8;--surface:#f7f4ec;--line:#e8e2d6;
@@ -177,7 +176,6 @@
 @media (prefers-reduced-motion:reduce){
   .agent-list *{scroll-behavior:auto}
 }
-
 /* v6.1 · 阅读尺寸与折叠 */
 .agent-list{font-size:16px}
 .agent-list .doc-wrap{max-width:900px}
@@ -271,26 +269,24 @@
   .agent-list h1{font-size:29px}
 }
 </style>
-</head>
-<body>
 <main id="main" class="agent-list">
-  
 
   <div class="doc-wrap">
     <header class="doc-head">
-      <h1>国内外生活助理类 AI Agent 产品清单<span class="ver new">v6 · 2026-11-26</span></h1>
+      <h1>国内外生活助理类 AI Agent 产品清单<span class="ver new">v7 · 2026-12-09</span></h1>
       <div class="sub">按重要性排序。剔除图像 / 视频 / 设计创作，也剔除只剩聊天框的通用大模型 App。</div>
-      <div class="meta">最后整理 2026-11-26 · 上一版 v5（2026-11-19）· v4（2026-11-13）· v3（2026-11-08）· v2（2026-10-23）· v1（2026-10-20）</div>
+      <div class="meta">最后整理 2026-12-09 · 上一版 v6（2026-11-26）· v5（2026-11-19）· v4（2026-11-13）· v3（2026-11-08）· v2（2026-10-23）· v1（2026-10-20）</div>
     </header>
 
     <div class="tldr">
       <div class="lab">60 秒版 · 这页在说什么</div>
-      <p>字节的「小豆」公测，把 Personal Agent 推到大众面前：继承豆包 4.19 亿月活的记忆，四个入口，能代打电话、盯价格、排日程。<span class="hl">优势是存量上下文，代价是隐私和打扰。</span></p>
-      <p>同一周，MiuLifeBench 用 23 道题、19 个 App、236 个 Agent 友好接口做评测：没有一个模型因命令写错丢分，<span class="hl">丢分都出在判断</span>——该问什么、什么时候停。</p>
-      <p>产品侧，Linger、Akasi、STEPX Neo 与一批开源项目，把模型和记忆往用户自己手里搬。一句话：<span class="hl">能操作已经不稀奇，该不该办、该问到哪、该说多少，才是分水岭。</span></p>
-      <p class="tldr-meta">收录：国际 27 · 国内 23 · 开源 6 · 手机厂商 5 · 硬件 5 + 边界 1；三份评测榜与九条判断。</p>
+      <p>12 月上半月，四个入口一起落地：Muse 在欧盟上线、Muse Charm 在美国开售、Dots 向全球 Plus 用户推送、京东 JoyAI 取消邀请码。<span class="hl">入口一下变多，问题从「能不能办事」挪到「谁授权、谁扣款」。</span></p>
+      <p>留存第一次有了硬数字：Muse 14 日留存升到 32.1%，反超 ChatGPT。但黑五到网一，所有 AI 代理在 Stripe Link 上只做了 2000 万美元代理购物，Stripe 去年同期总支付是 400 亿美元。</p>
+      <p>上下文这头也在动：互操作工作组把记忆留成私有，Persom 押长程轨迹，TRAE 宝做项目隔离，淘宝、闲鱼的手机里搜出了本地大模型。一句话：<span class="hl">门开了，收银台和记忆还捏在别人手里。</span></p>
+      <p class="tldr-meta">收录：国际 27 · 国内 24 · 开源 6 · 手机厂商 5 · 硬件 6 + 边界 1；三份评测榜与九条判断。</p>
       <details class="upd-fold">
-        <summary>版本更新记录（v6 → v3）</summary>
+        <summary>版本更新记录（v7 → v3）</summary>
+        <div class="upd"><b>v7 更新（2026-12-09）</b>　国内新增京东 JoyAI（12-01 公测、12-03 免邀请码，接通京东零售 / 物流 / 健康 / 外卖 / 家政 / 酒旅 / 养车与滴滴、曹操、麦当劳、瑞幸等外部服务）；硬件新增 Muse Charm（299 美元、2 英寸 OLED、前后双摄、Verizon 5G，12-03 美国开售，首批实测 10 分钟过热）；Muse 补欧盟上线（12-07，免费加订阅、接入 CarPlay）、14 日留存 32.1% 与月活估算 3000 万至 4000 万；Dots 补 12-02 全球 Plus 推送、1 万+ 插件与首尔快闪店；灵光补 12-08 与阿宝团队合并、16 个支付宝小程序直连、累计 79 个连接器；生态闸门新增摩根大通信用卡直连与上下文互操作工作组。上一版 v6（2026-11-26）。</div>
         <div class="upd"><b>v6 更新（2026-11-26）</b>　国内新增小豆（字节，11-24 公测，替换原 Spell 代号卡）、Akasi（知识型 Agent）、Linger（前 DeepSeek-VL 张博，开源 PC Agent）、AirJelly（前字节 MineContext 黄柏特）；新增「办公与工作台」分类（豆包工作、Trae / Trae 宝、千问办公、WorkBuddy），LightVela 改为腾讯轻量云并补 Hermes 与套餐细节；国际新增 Cola（ListenHub，桌面陪伴型）；Siri AI 补国行 12 月上线与千问架构；硬件新增 STEPX Neo（阶跃星辰 AI 原生手机，3999 元起）；评测参照新增 MiuLifeBench-Lite（23 题 / 19 App / 236 接口）；新增「开源类」分类（nanoMuse / OpenMausBot / n8n / Sutando / OpenClaw / Hermes Agent），基建不再重复收录；硬件补智能眼镜实测与「旧手机 + ESP32 底座」形态；安全补 Muse 被演示攻击链；判断扩为九条（新增「操作饱和、判断稀缺」与「中美不是同一张卷」）。上一版 v5（2026-11-19）。</div>
         <div class="upd"><b>v5 更新（2026-11-19）</b>　新增国际 Kicker，国内千问办公 2.0；Gemini Spark 更名 Tasks 并补电话 / 购物 / 短信邮件入口；Claude Duet 补美国候补全量放号；基建新增 Linq / Photon / Second；开门新增 Poppy 1.0 与 ChatGPT Wallet；硬件新增边界样本讯飞 AI 潮玩 Gununu；安全补「记忆可携带」；判断扩为七条。上一版 v4（2026-11-13）。</div>
         <div class="upd"><b>v4 更新（2026-11-13）</b>　新增国际 Tabletop / MeGPT / Toki，国内 Handy Bot（腾讯已否认）与知乎 AI看山，硬件 CyboPal ONE / WhisPrompt；新增「开源与基础设施」一节（SandBase、CoworkOS、DeepSeek Super-agent、yetone 的 cumora / magpie / Alma）；安全一节补 Grok Build 幽灵分享（35,578 个应用默认开放）；千问 Go! 补「守下限」访谈口径；Dots 补算力账与目标过滤；判断扩为六条。上一版 v3（2026-11-08）。</div>
@@ -356,7 +352,7 @@
       <div class="cards">
 
         <div class="card">
-          <div class="top"><span class="name">Muse</span><span class="who">Meta</span><span class="status ok">在售 · 美国</span></div>
+          <div class="top"><span class="name">Muse</span><span class="who">Meta</span><span class="status ok">在售 · 美国 / 欧盟</span></div>
           <div class="pos">引爆这一轮的产品，也是第一个敢在财报会上宣布「已实现 PMF」的个人 Agent。</div>
           <div class="kv">
             <div>财报会口径：用户超 <b>1000 万</b>，其中约 25% 每天使用；购物用户里超四分之一单笔花 200 美元以上</div>
@@ -365,6 +361,8 @@
             <div>下载节奏：上线约 40 天美国累计约 1020 万、全球约 1090 万；破 500 万只用了不到三周，ChatGPT 当年用了 56 天</div>
             <div>11 月更新：上线实时语音（边聊边执行、可随时打断、后台继续处理）与实时动态虚拟形象（表情动作随语气变化、数百种声音）；后续接入 Meta AI 眼镜与 Muse Charm 钥匙扣</div>
             <div>产品负责人 Mona 访谈口径：从 OpenClaw 周末实验到上线约 7 个月，核心团队约 10 人、全周期控制在 100 人内（全职 PM 仅 4 人）；建了 100+ 项分层评估，系统提示词与行为规范 100% 人工手写；预期之外的头部场景是购物；多 Agent 群聊因隐私泄露与「AI 吵架」暂缓</div>
+            <div>12-07 欧盟上线：面向 18 岁以上，可通过 iOS、Android、muse.ai 与 WhatsApp 使用，基础免费、用量大可订阅；能连邮件、日历和购物网站，发邮件与下单需确认；同日接入苹果 CarPlay，计划未来几个月带到 AI 眼镜</div>
+            <div>12 月数据（Deedy Das 基于 Sensor Tower / Similarweb 整理）：14 日留存 32.1%，超过 X 29.6%、ChatGPT 26.9%、Threads 22.2%、Claude 16.9%、Gemini 12.4%、Grok 7.0%；次日留存 71.2%；App 月活约 2600 万、网页 1550 万访客，去重后估算 3000 万至 4000 万</div>
           </div>
         </div>
 
@@ -381,7 +379,7 @@
         </div>
 
         <div class="card">
-          <div class="top"><span class="name">Dots</span><span class="who">OpenAI</span><span class="status ok">在售 · 部分市场</span></div>
+          <div class="top"><span class="name">Dots</span><span class="who">OpenAI</span><span class="status ok">在售 · 全球 Plus</span></div>
           <div class="pos">常驻型个人 Agent，DevDay 2026（9/29）发布，是 Muse 最直接的对手。</div>
           <div class="kv">
             <div>由 GPT-6 Astra 驱动，有自己的云电脑，可接 4000+ 应用；你不找它时它在后台做调研，但只有读权限</div>
@@ -389,6 +387,8 @@
             <div>Pro 起用（$100/月起）；可设「自定义规则」把动作分成允许 / 需审批 / 禁止</div>
             <div>11 月口径（ChatGPT 消费端负责人 Adam Fry 访谈）：Dots 仍「高度算力饥渴」，市场估算服务一个 $100/月用户每月要花约 $3,000 算力；官方路径是模型能效与主动交互频率两条线同时压</div>
             <div>内部用法：把 Slack 的 30 分钟轮询换成「高层意图过滤」——只在汇报链上有人发言时提醒；Sentry 告警可自己跨环境登录、读崩溃栈、给出归因</div>
+            <div>12-02 起向全球支持地区的 ChatGPT Plus 用户逐步推送，Pro / Business Standard / Business Premium 同步，Enterprise 工作区默认开启，Plus 与 Pro 需 18 岁以上；官方口径接入 1 万+ 插件与连接器，带虚拟电脑与活动视图</div>
+            <div>官方案例：宽带账单上涨时找更便宜套餐；电视降价 300 美元后按价格保护政策在用户同意下发起退款。12-17 至 12-20 在首尔圣水洞开韩国首家快闪店，与 Olive Young、Musinsa、Gmarket 等 8 家平台合作，可加购，下单付款仍在各平台完成</div>
           </div>
         </div>
 
@@ -655,10 +655,10 @@
     </section>
 
     <section class="doc-section" id="cn">
-      <h2><span class="n">B</span>国内 · 23 个</h2>
-      <p class="lead">国内真正争的是「超级 App + 手机厂商 + 本地生活」三方手里的同一个执行权，订阅一个助理只是表面说法。11 月最后一周的关键词是「存量上下文」：小豆把豆包的记忆直接搬过来，创业公司只能靠授权和垂直场景一点点攒。</p>
+      <h2><span class="n">B</span>国内 · 24 个</h2>
+      <p class="lead">国内真正争的是「超级 App + 手机厂商 + 本地生活」三方手里的同一个执行权，订阅一个助理只是表面说法。11 月最后一周的关键词是「存量上下文」：小豆把豆包的记忆直接搬过来，创业公司只能靠授权和垂直场景一点点攒。12 月上，京东把下单闭环接进 JoyAI，蚂蚁把灵光和阿宝收成一个团队，入口开始往自家生态里收。</p>
 
-      <h3>大厂办事型 · 2026 年 9–11 月密集冲锋 <span class="cnt">9 个</span></h3>
+      <h3>大厂办事型 · 2026 年 9–12 月密集冲锋 <span class="cnt">10 个</span></h3>
       <div class="cards">
 
         <div class="card">
@@ -697,12 +697,15 @@
         </div>
 
         <div class="card">
-          <div class="top"><span class="name">灵光</span><span class="who">蚂蚁</span><span class="status ok">2.0 已全面开放</span></div>
+          <div class="top"><span class="name">灵光</span><span class="who">蚂蚁</span><span class="status ok">2.0 已开放 · 与阿宝合并</span></div>
           <div class="pos">从「30 秒生成小应用」的创作工具，升级为能长期管事的个人 AI 助理。</div>
           <div class="kv">
             <div>2.0 新增「帮我管」：管钱、管娃、管琐事、管出行——查账单、管续费、盯商品降价、疫苗提醒、盯票务，交代目标后整理步骤、持续跟进，有变化主动提醒</div>
             <div>新增「我的生活」页面集中展示在管任务；此前内测已能通过 Skill / MCP 连钉钉发消息、操作智能家电</div>
             <div>接入蚂蚁 APASS：授权密钥与 Agent 分离托管，用户可随时查看、调整或撤销授权</div>
+            <div>用户规模破 2000 万；2.0 上线两周事务托管量超 300 万项、任务执行量超 1100 万次（蚂蚁口径）</div>
+            <div>12-08 上线支付宝商家小程序直连：首批瑞幸、肯德基、携程、淘票票等 16 项服务，用户发指令唤起小程序查询下单，最后确认支付；把此前 14 项支付宝原生服务和其他连接器都算上，累计 79 个</div>
+            <div>同日「灵光」与「阿宝」两支产研团队合并，灵光负责人蔡伟统管个人智能体业务；面向普通用户的产品线收拢为阿福（健康）与灵光（生活服务 / 个人智能体）两条</div>
           </div>
         </div>
 
@@ -716,6 +719,17 @@
             <div>云端执行环境为 Linux 沙箱（Ubuntu 22.04、2 vCPU、约 3.9GB 内存、9.8GB 磁盘），暂无 PC 客户端；淘宝上架只交清单，购物部分场景只能跳商品卡</div>
             <div>付费三档 68 / 200 / 500 元每月（包年最高 5088 元），邀请码在闲鱼炒到 20–100 元；实测额度消耗差异极大，五轮测试用 12 额度，也有单次任务到 250.69</div>
             <div>首日翻车清单：主动推送偏频繁、回答啰嗦、多任务挤在一个会话、飞书显示已连但调用仍要授权、代打电话限流与被挂、不能改头像；有博主未打字就被报出家庭住址所在区——存量记忆是优势，也是隐私成本</div>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="top"><span class="name">JoyAI</span><span class="who">京东</span><span class="status ok">12-01 公测 · 12-03 免邀请码</span></div>
+          <div class="pos">京东的个人智能体，定位「能办事的 AI 分身」，把电商和生活服务的下单闭环接进助理。</div>
+          <div class="kv">
+            <div>12-01 以邀请制公测起步，12-03 取消邀请码，面向所有用户开放</div>
+            <div>接入京东零售、物流、健康、外卖、家政、酒旅、养车等自家服务</div>
+            <div>外部接入滴滴、曹操出行、麦当劳、瑞幸咖啡、微信读书等第三方服务</div>
+            <div>实测摩擦：麦当劳、瑞幸这类跨生态服务需手动粘贴 MCP Token；支付必须回到商户 App 完成；公测中滴滴、机票查询出现过报错</div>
           </div>
         </div>
 
@@ -922,7 +936,7 @@
       </div>
 
       <h3>开源类 · 全球可自托管 <span class="cnt">6 个</span></h3>
-      <p class="lead">这些项目多为全球开源，按「可自托管的底座」收录，不计入国内 23 个。共同点：模型、执行环境和记忆可以分开换。</p>
+      <p class="lead">这些项目多为全球开源，按「可自托管的底座」收录，不计入国内 24 个。共同点：模型、执行环境和记忆可以分开换。</p>
       <div class="cards">
 
         <div class="card">
@@ -1127,6 +1141,18 @@
         </div>
 
         <div class="card">
+          <div class="top"><span class="name">Muse Charm</span><span class="who">Meta</span><span class="status ok">12-03 美国开售 · 299 美元</span></div>
+          <div class="pos">把个人助理从手机屏幕深处抠出来的口袋硬件，按住实体键就能直接说话。</div>
+          <div class="kv">
+            <div>2 英寸 OLED 触屏、前后双摄、指纹识别，支持 Wi-Fi、蓝牙与 Verizon 5G；售价含 12 个月移动网络，单次充电最长 24 小时，初始设置后可脱离手机独立运行</div>
+            <div>12-03 起在美国开售，仅面向 18 岁以上，首批数量有限；透明背壳与可换装数字角色是主要卖点</div>
+            <div>首批实测：连续语音约 6 分钟角色动画掉帧、语音断续，约 10 分钟弹出过热警告；蜂窝信号弱时记忆错乱；有用户反映只带它出门时 iMessage 仍依赖家里电脑中转</div>
+            <div>发热源：连续语音要维持双向实时音频流，弱信号下基带拉高发射功率；机身还要跑数字角色、语音降噪、唤醒与编解码，没有风扇也铺不开大面积均热板</div>
+            <div>判断：现阶段更像一枚高频快捷键，暂时替代不了手机。更现实的改法是手机在场时走低功耗蓝牙，离场再按需唤醒蜂窝基带——绕一圈又回到智能手表的形态难题</div>
+          </div>
+        </div>
+
+        <div class="card">
           <div class="top"><span class="name">AI 潮玩 Gununu</span><span class="who">科大讯飞</span><span class="status gray">形态外延 · 不计入</span></div>
           <div class="pos">把 Agent 装进一只毛绒玩具：五层记忆、能感知触摸与摇晃的具身智能体。</div>
           <div class="kv">
@@ -1300,6 +1326,29 @@
             <div>初期限美国 18 岁以上 Pro 用户</div>
           </div>
         </div>
+
+        <div class="card">
+          <div class="top"><span class="name">摩根大通 ✕ AI 公司</span><span class="who">银行与卡组织</span><span class="status blue">谈判中</span></div>
+          <div class="pos">银行想把「谁授权、谁扣款」留在自己手里，不想只做账单背后的出款方。</div>
+          <div class="kv">
+            <div>正与多家头部 AI 公司洽谈信用卡直连，让个人 AI 代理直接刷用户的 Chase 卡买单</div>
+            <div>上月已与 OpenAI 等推出 ChatGPT Wallet：用户在 Chase App 核验身份后绑卡，AI 看不到真实卡号，每笔付款仍要本人确认，商品明细留底供争议时提供给银行</div>
+            <div>Muse、Instinct 等热门产品尚未打通；现状多走 Stripe Link / Shop Pay，一次性虚拟卡让账单收款方变成 Stripe，实际商户只出现在备注里，反欺诈、退单与积分都受影响</div>
+            <div>Visa 与 Mastercard 的数字令牌方案采用率仍低；摩根大通也未放行 Chase 卡做代理支付令牌，并继续禁止 AI 直接接入银行账户</div>
+            <div>真实成交量还很小：黑五到网一，Stripe Link 只处理了 2000 万美元代理购物；Stripe 去年同期的总支付规模是 400 亿美元</div>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="top"><span class="name">Interoperable Context</span><span class="who">OpenAI / 微软 / 英伟达 / Notion</span><span class="status blue">公开信 · 无时间表</span></div>
+          <div class="pos">四家喊出让不同 Agent 共享知识库、技能与文档，但先把聊天记录和记忆划成私有。</div>
+          <div class="kv">
+            <div>公开信没有协议草案，也没有时间表，只在文末留了招募邮箱</div>
+            <div>明文例外：聊天记录、记忆和个性化偏好可以继续留在各家平台私有</div>
+            <div>把 MCP、AGENTS.md、Agent Skills、Agent Plugins 列为现有地基，其中 MCP 与 Agent Skills 均由 Anthropic 发起</div>
+            <div>Notion 牵头攒局，创始人 Ivan Zhao 称上月 Notion 上 Agent 产生的数据已超过人类；Anthropic 与 Google 未参与</div>
+          </div>
+        </div>
       </div>
 
       <div class="callout warn">
@@ -1461,25 +1510,24 @@
         <b>11 月下半月新增</b>：Linq B 轮与 HD Calling（@elliott__potter 2026-11、TechCrunch 系报道、linq 官网）；Photon 融资与访谈（mp.weixin.qq.com/s/1JHVqFzcInrXdHcxR7MGLg；Gradient / A* 领投、250 美元/线路、App Funeral）；Second 种子轮（@kenziyuliu 2026-11、First Person Labs 官网）；Gemini Tasks（@GeminiApp 2026-11、Google 官方博客：六国免费、Gemini 4 Hydrogen、电话与购物）；Meta ✕ Sierra Poppy 1.0（@SierraPlatform 2026-11、Shopify / UCP 接入、Mercury 与土耳其航空案例）；ChatGPT Wallet（OpenAI 2026-11 发布说明）；千问办公 2.0（mp.weixin.qq.com/s/SZAYbSdS-tFX28CGw6ihjw）；Today AI 刘方未加入（mp.weixin.qq.com/s/ExV0Sw7Z5osC9_1eohVs1g）；Kicker（usekicker.com、Google Play、relvehq.com）；Claude Duet 放号与额度重置（theblockbeats.info/flash/377299、Anthropic 公告）；讯飞 AI 潮玩 Gununu（zhuanlan.zhihu.com/p/2101988453323892437）；a16z 播客《The New AI Agents That Shop, Plan, and Gossip》（2026-11-04，mp.weixin.qq.com/s/2yyN-Tld8Q3-RQsTChodQg）；Founder Park《创业者做 Personal Agent，有没有一线生机？》（mp.weixin.qq.com/s/yNPyfZJ3LnyFRxoTp1ToEw）。<br>
         <b>11 月最后一周新增</b>：小豆公测与产品结构（豆包官方；mp.weixin.qq.com/s/t39kxyXEefxVOA_wYN3v2g、mp.weixin.qq.com/s/4JBJszozOuJ5Ve5Ca3lHHA：四入口、应用连接、插件、54 秒通话、套餐）；小豆首日实测（@小晚不在，x.com/bbkirstry/status/2125249418492522657：15 个玩法、抖音诊断 27/71、云电脑参数、额度消耗、翻车清单）；小豆隐私与邀请码（@dontbesilent，x.com/dontbesilent/status/2125113060100870314；QuestMobile 2026-09 豆包月活 4.19 亿）；MiuLifeBench-Lite（mp.weixin.qq.com/s/eeaYNPITLRoNFjeJyxYIrg、github.com/js8544/miu-life-bench-lite）；《Personal Agent 是我的赛博爹》（mp.weixin.qq.com/s/XDUHOe5MkKI0CqZ49umECQ）；Muse 产品负责人访谈（Lenny's Podcast，2026-11）；Muse 演示攻击链（NebuSec，airiskwire.com）；Linger（量子位、github.com/simplexai-labs/linger、heylinger.com）；Akasi（杭州谦贞，2026-11-18）；AirJelly（airjelly.ai，心眸科技）；Cola（Microsoft Store、ListenHub 官方说明）；开源项目（github.com/nano-muse/nanoMuse、github.com/milind-soni/OpenMausBot、github.com/n8n-io/nod、github.com/sonichi/sutando）；智能眼镜与旧手机底座（mp.weixin.qq.com/s/bHg_7H6fZAdbjC1cRyECxA）；张涛谈 Cue 与中美差异（2026-11 圆桌讨论，张涛 / Robby / Tina）；国行 Apple 智能（2026-11-04 随 iOS 27.3 开发者测试版开启测试、计划 12 月正式推送；苹果定制端侧 + 阿里千问；支持机型与功能清单；apple.com.cn/newsroom/2026/10/apple-intelligence-features-are-coming-to-users-in-china/、ifanr.com/1687012、ifanr.com/1691186、finance.sina.com.cn 2026-11-25）；STEPX Neo（阶跃星辰 / STEPX，2026-10 发布：Step AOS 1.0、Amoo、双域记忆 15 毫秒、端云模型、3999 元含 12 个月百亿 Token/月、骁龙 8 系 16+256、华勤 ODM、MiniLED 背屏、六麦克风、L3 认证；hk.finance.yahoo.com、baike.baidu.com/item/STEPX%20Neo/68247310、m.36kr.com/p/3896920552031622、pingce.ifeng.com、zhuanlan.zhihu.com/p/2093458274951680581）。<br>
         <b>开源框架</b>：OpenClaw（openclaw.ai、openclaw.im、docs.openclaw.ai：MIT、OpenClaw Foundation、ClawHub 技能生态）；Hermes Agent（hermes-agent.org/zh、hermes-agent.nousresearch.com/docs：Nous Research、2026-02 发布、Linux / macOS / WSL2、SQLite FTS5、多模型）；两者对比（blog.csdn.net/m0_59235945/article/details/161902701、zhuanlan.zhihu.com/p/2026434353928971670、feishu.cn/content/article/7628541877674953666、cnblogs.com/ghj1976/p/19832817、cloud.tencent.com/developer/article/2715416、developer.aliyun.com/article/1735598、juejin.cn/post/7711707345663311915）。<br>
-        <b>办公线新增</b>：豆包工作（doubao.com/work/docs/zh-cn/articles/095732655658-about-doubao-work：自主拆解、工具调用、多端协同；36kr.com/p/3954356743509635、36kr.com/p/4062358547387524：飞书团队并入豆包、Aily 更名）；WorkBuddy（workbuddy.cn、workbuddy.ai/docs/zh/workbuddy、腾讯云 WorkBuddy Enterprise 产品简介：一句话交付文档 / 表格 / PPT、连接腾讯文档 / 会议 / 网盘 / ima、CodeBuddy + Managed Agents）；Trae 宝（docs.trae.cn/ide_personal-assistant：全局助理 + 项目助理、跨项目上下文与并行子任务）；LightVela（lightvela.com/docs/overview：腾讯轻量云团队、基于 Hermes Agent、多通道与多模型、启航 / 巡游套餐）。
+        <b>办公线新增</b>：豆包工作（doubao.com/work/docs/zh-cn/articles/095732655658-about-doubao-work：自主拆解、工具调用、多端协同；36kr.com/p/3954356743509635、36kr.com/p/4062358547387524：飞书团队并入豆包、Aily 更名）；WorkBuddy（workbuddy.cn、workbuddy.ai/docs/zh/workbuddy、腾讯云 WorkBuddy Enterprise 产品简介：一句话交付文档 / 表格 / PPT、连接腾讯文档 / 会议 / 网盘 / ima、CodeBuddy + Managed Agents）；Trae 宝（docs.trae.cn/ide_personal-assistant：全局助理 + 项目助理、跨项目上下文与并行子任务）；LightVela（lightvela.com/docs/overview：腾讯轻量云团队、基于 Hermes Agent、多通道与多模型、启航 / 巡游套餐）。<br>
+        <b>12 月上新增</b>：Muse 欧盟上线（Meta 官方，2026-12-07：18+、iOS / Android / muse.ai / WhatsApp、免费加订阅、CarPlay、AI 眼镜计划）；Muse 留存与月活（Menlo Ventures Deedy Das 整理 Sensor Tower / Similarweb，2026-12）；Muse Charm 开售与实测（Meta 官方 2026-12-03；TechRadar、Impress Watch、用户 Logan / David Pawlan / GregglesTV / austincornell_ 公开帖）；Dots 全球推送与首尔快闪店（OpenAI 2026-12-02 / 12-07）；京东 JoyAI 公测与免邀请码（京东官方与公测实测，2026-12-01 / 12-03）；灵光与阿宝合并（《科创板日报》2026-12-08）；摩根大通信用卡直连（The Information）；上下文互操作公开信（interoperable-context.org/letter）。
       </div>
 
       <div class="callout">
         <b>数字口径提醒</b>：Instinct 的年化 GMV、Muse 的下载量与日活、手机助手月活、Anthropic 封号数均为厂商或第三方榜单口径，未经审计；Muse「1000 万」为财报会口径，「1020 万 / 1090 万」为第三方下载估算，两者统计对象不同（注册/使用 vs 下载），不可直接相加或对比。Moras 的用户数与 GMV 为创始人访谈口径；Wabi 尚未公布活跃、留存或收入数据。PersonalAgentBench 是 2026-10-12 的一次快照，会随版本变化。
         <br><b>11 月新增口径</b>：Grok Build 的 35,578 / 94.7% 为 Claroc 主动探测结果（分母是 37,571 个仍在线应用），「650–800 个含私密数据」为其估算；Toki 的 500 万用户来自公司与招聘页自述，早期 300 万为第三方记录；CyboPal 的预售台数与金额为公司披露；千问的 8000 项原子能力、约 40% 上下文压缩为访谈口径；Handy Bot 的全部信息来自媒体报道，腾讯混元已公开否认，本页只作传闻记录，不计入产品数。
         <br><b>11 月最后一周口径</b>：小豆的 4.19 亿月活来自 QuestMobile 2026-09 统计、经二手引用；68 / 200 / 500 元为 App Store 页面口径，包年最高 5088 元；邀请码价格、额度消耗与翻车案例来自用户实测与社交平台截图，非官方数据；「未打字就报出住址」为个别博主自述。MiuLifeBench 的 23 题、19 App、236 接口与各模型分数均为作者尚晋的个人用例口径，不代表全量场景；Astra / Fable 的「几乎满分」为其三轮测试结果。Linger 的 LoCoMo 95%、12GB 跑 125B、45.5 tokens/秒、49 个模型均为公司口径，未经独立复测。Akasi 的 42% / 33% 留存为团队自述。NebuSec 的攻击链为实验室演示，非真实事故。智能眼镜的价格与租用体验为单人样本。STEPX Neo 的「15 毫秒记忆召回」「每月百亿 Token」「L3 认证」均为厂商与媒体口径，未经独立测试；3999 元为起售价，一年后的 Token 计费方式尚未公布。国行 Apple 智能的测试与推送时间为媒体报道口径，正式上线以苹果公告为准；「部分云端功能每日上限」来自 iOS 27.3 第二个测试版的媒体拆解；「Siri AI 代理最早 2027 年底」为 11 月下旬报道口径。豆包工作的功能与订阅口径来自官方帮助中心与 36kr；WorkBuddy 的功能来自官网与腾讯云产品简介；Trae 宝的能力来自官方文档；LightVela 的功能、模型与套餐来自官方文档。OpenClaw / Hermes Agent 的许可、维护方与功能来自官网，两者差异来自社区对比文章，未独立复测；star 数与技能数为单一来源，本页不引用具体数字。
+        <br><b>12 月上口径</b>：Muse 的 14 日留存 32.1%、次日 71.2%、月活 3000 万至 4000 万均为 Deedy Das 基于 Sensor Tower / Similarweb 的第三方估算，App 与网页去重方法由其个人判断，非 Meta 官方口径。Muse Charm 的规格、续航与含 12 个月网络为官方口径，发热与掉帧来自首批用户与媒体实测，样本量很小。JoyAI 的 MCP Token、支付回跳与查询报错来自公测用户实测。灵光的 2000 万用户、两周 300 万项托管、1100 万次执行、16 个小程序与 79 个连接器为蚂蚁与媒体口径。代理购物 2000 万美元与 Stripe 去年同期 400 亿美元总支付为 The Information 引用口径，统计窗口不完全一致。
       </div>
     </section>
 
     <p class="doc-foot">
-      v6 · 最后整理 2026-11-26 · 上一版 v5（2026-11-19）· v4（2026-11-13）· v3（2026-11-08）· v2（2026-10-23）· v1（2026-10-20）· 产品与数字仍在滚动修订<br>
+      v7 · 最后整理 2026-12-09 · 上一版 v6（2026-11-26）· v5（2026-11-19）· v4（2026-11-13）· v3（2026-11-08）· v2（2026-10-23）· v1（2026-10-20）· 产品与数字仍在滚动修订<br>
       未收录：纯图像 / 视频 / 设计创作工具、纯聊天型大模型 App、角色扮演陪伴类（星野、猫箱、Replika 等）。讯飞 AI 潮玩 Gununu 作为「具身分支」的边界样本单列，不计入产品总数。
     </p>
   </div>
 </main>
-<footer style="max-width:820px;margin:0 auto;padding:0 15px 40px;font-size:11.5px;color:#8a8f98;line-height:1.9">
-个人仓镜像 · 站点版：https://openmylife.xyz/articles/agent/personal-agent.html<br>版本：v6（2026-11-26）｜上一版：v5（2026-11-19）、v4（2026-11-13）、v3（2026-11-08）、v2（2026-10-23）、v1（2026-10-20）｜产品与数字仍在滚动修订
-</footer>
 <script>
 (function(){
   var kvs = document.querySelectorAll('.agent-list .card .kv');
