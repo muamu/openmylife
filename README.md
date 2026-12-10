@@ -13,8 +13,8 @@
 > 每日推荐 —— 宁缺毋滥，努力日更。
 
 - **2026-12-09** · [个人助理 12 月上洞察：四扇门开了，收银台还在别人手里](https://openmylife.xyz/articles/agent/personal-agent-dec-early.html) —— Meta Muse 欧盟上线、Muse Charm 美国开售、OpenAI Dots 全球推送、京东 JoyAI 免邀请码、蚂蚁灵光与阿宝合并，四个入口同一周落地。Muse 14 日留存 32.1% 反超 ChatGPT，但黑五到网一所有 AI 代理在 Stripe Link 上只做了 2000 万美元代理购物。
-- **2026-11-13** · [奇绩的 2026：第一次有了「退出」这一栏](https://openmylife.xyz/articles/ai/miracleplus-2026-review.html) —— 三个 IPO 节点、S26 的赛道换挡、十余个项目的颗粒度与 10 月制裁：账面第一次好看，但兑现的是六年前的旧账。
-- **2026-10-26** · [OpenAI 日更到第 20 天：为什么 88% 的票押它「今天别交了」？](https://openmylife.xyz/articles/ai/openai-28-day-sprint.html) —— 10 天交付、10 次重置，88% 的票押它交不出来。拿额度当赌注的军令状，撞上 Google Labs 那句「你不能微波好点子」。
+- **2026-10-25** · [Kimi 3.1 发布即翻车？比起暗广营销，真正背刺用户的是额度](https://openmylife.xyz/articles/ai/kimi-k31-pr-crisis.html) —— 三条线同时起火，硬度完全不同：额度线有官方错误码与文档可复核，营销线最致命的一条至今只有单方截图。核心不是请 KOL，而是要求把商业内容伪装成自发口碑。
+- **2026-10-24** · [推理模型的审美三层结构](https://openmylife.xyz/articles/ai/reasoning-aesthetic-three-layers.html) —— 默认代码风格、文档调节层、前端 / 3D 执行力上限；审美差距有一部分是工作流差距，让模型「看见自己的产出」比换模型收益更大。
 
 ## 我是谁
 
