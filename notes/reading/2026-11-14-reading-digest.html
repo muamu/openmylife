@@ -1,0 +1,247 @@
+<!--
+date: 2026-11-14
+tags: [阅读, 每日速览, Agent, 产业]
+visibility: public
+note: 独立单页 HTML 源文件；站点发布版见 https://openmylife.xyz/articles/reading/2026-11-14-reading-digest.html；正文为他人文章的压缩转述，第三方内容不纳入 CC BY。
+-->
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="color-scheme" content="light">
+<title>36-11·14 阅读分享</title>
+<style>
+  :root{
+    --ink:#16181b; --ink2:#39424c; --muted:#69707a; --faint:#969ea8;
+    --line:#e5e8ec; --line-strong:#c3cdd8; --rail:#eef1f4;
+    --bg:#ffffff; --soft:#f7f8f9;
+    --accent:#1a4d44; --accent-soft:#e8f0ed;
+    --mark:#ad4726;
+    --hl-title:#0c6a55; --hl-title-bg:#d8ebe4;
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+  body{
+    margin:0;background:var(--bg);color:var(--ink);
+    font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+    font-size:16px;line-height:1.75;overflow-x:hidden;
+    -webkit-font-smoothing:antialiased;
+  }
+  .wrap{max-width:780px;margin:0 auto;padding:28px 18px 64px}
+  @media (min-width:700px){ .wrap{padding:56px 30px 100px} }
+  a{color:inherit;text-decoration:none}
+
+  .kicker{
+    font-size:11.5px;letter-spacing:.18em;text-transform:uppercase;
+    color:var(--accent);font-weight:700;margin:0 0 14px
+  }
+  h1{
+    font-size:clamp(30px,8.8vw,48px);line-height:1.14;letter-spacing:-.03em;
+    margin:0 0 16px;font-weight:800
+  }
+  .lede{color:var(--ink2);font-size:16px;line-height:1.78;margin:0 0 22px;max-width:50ch}
+  .meta{
+    display:flex;flex-wrap:wrap;gap:6px 16px;font-size:12.5px;color:var(--muted);
+    padding-top:15px;border-top:1px solid var(--line)
+  }
+  .meta b{color:var(--ink);font-weight:600}
+
+  /* 分类导航 */
+  .toc{margin:30px 0 6px}
+  .toc-h{
+    font-size:11.5px;letter-spacing:.14em;color:var(--faint);
+    font-weight:700;text-transform:uppercase;margin:0 0 10px
+  }
+  .toc-grid{display:grid;grid-template-columns:1fr;gap:1px;background:var(--line);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+  @media (min-width:620px){ .toc-grid{grid-template-columns:repeat(2,1fr)} }
+  .toc-item{
+    background:var(--bg);padding:11px 13px;display:flex;align-items:center;justify-content:space-between;
+    gap:10px;font-size:14px;transition:background .15s
+  }
+  .toc-item:hover{background:var(--soft)}
+  .toc-item .nm{font-weight:600;letter-spacing:-.01em}
+  .toc-item .ct{font-size:11.5px;color:var(--faint);font-variant-numeric:tabular-nums;flex:none}
+
+  section{margin-top:52px;scroll-margin-top:20px}
+  .sec-h{display:flex;align-items:baseline;gap:10px;margin:0 0 8px}
+  .sec-h .idx{
+    font-size:11.5px;font-weight:800;color:var(--accent);background:var(--accent-soft);
+    border-radius:5px;padding:2.5px 7px;letter-spacing:.04em;flex:none
+  }
+  h2{font-size:22px;line-height:1.32;margin:0;font-weight:780;letter-spacing:-.025em}
+  @media (min-width:700px){ h2{font-size:27px} }
+  .sec-p{color:var(--muted);font-size:13.5px;line-height:1.7;margin:8px 0 24px;max-width:48ch}
+
+  article.item{padding:26px 0 28px;border-top:1px solid var(--line)}
+  article.item:first-of-type{border-top:0;padding-top:2px}
+  .item-top{display:flex;align-items:center;gap:9px;margin-bottom:9px}
+  .no{
+    font-size:12px;font-weight:800;color:var(--faint);font-variant-numeric:tabular-nums;
+    letter-spacing:.06em
+  }
+  .tag{
+    font-size:11px;font-weight:600;color:var(--accent);background:var(--accent-soft);
+    border-radius:4px;padding:1.5px 6px;letter-spacing:.02em
+  }
+  h3{
+    font-size:clamp(21px,5.4vw,26px);line-height:1.36;margin:0 0 12px;font-weight:780;
+    letter-spacing:-.028em
+  }
+  @media (min-width:700px){ h3{font-size:27px} }
+  h3 a{border-bottom:1px solid transparent;transition:border-color .15s}
+  h3 a:hover{border-color:var(--line-strong)}
+  h3 .ext{font-size:.55em;color:var(--faint);font-weight:400;margin-left:6px;vertical-align:.14em}
+  h3 .hl{
+    color:var(--hl-title);
+    background:linear-gradient(180deg,transparent 60%,var(--hl-title-bg) 60%);
+    padding:0 3px;border-radius:3px
+  }
+
+  /* 一句话结论 */
+  .take{
+    font-size:17px;font-weight:700;color:var(--accent);line-height:1.62;
+    margin:0 0 14px;letter-spacing:-.015em
+  }
+  .take .hl{color:var(--mark)}
+
+  /* 摘要：逐行 + 竖线 */
+  .sum{border-left:2px solid var(--rail);padding-left:15px;margin:0}
+  @media (min-width:700px){ .sum{padding-left:18px} }
+  .sum p{margin:0 0 11px;color:var(--ink2);font-size:15.5px;line-height:1.76}
+  .sum p:last-child{margin-bottom:0}
+  .sum b{color:var(--ink);font-weight:700}
+  .sum .hl{color:var(--mark);font-weight:700}
+  .host{
+    margin-top:13px;font-size:11.5px;color:var(--faint);
+    display:flex;align-items:center;flex-wrap:wrap;gap:6px
+  }
+  .host a{border-bottom:1px dotted var(--line-strong)}
+  .host a:hover{color:var(--accent);border-color:var(--accent)}
+
+  footer{margin-top:46px;padding-top:16px;border-top:1px solid var(--line);font-size:12.5px;color:var(--faint);line-height:1.75}
+  footer b{color:var(--muted);font-weight:600}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <p class="kicker">Reading Digest · 11 / 14</p>
+  <h1>11 月 14 日，阅读分享</h1>
+  <p class="lede">今日阅读：一半在争入口——聊天框、办公 Agent、个人助理到底谁立得住；一半在讲底座，推理速度和运行环境这两个东西怎么决定产品长什么样。</p>
+  <div class="meta">
+    <span>来源 <b>1114-阅读</b></span>
+    <span>原文 <b>5 条</b></span>
+    <span>分组 <b>4 类</b></span>
+    <span>速览 <b>约 4 分钟</b></span>
+  </div>
+
+  <div class="toc">
+    <p class="toc-h">本期目录</p>
+    <div class="toc-grid">
+      <a class="toc-item" href="#c1"><span class="nm">01 入口还能不能立住</span><span class="ct">2 篇</span></a>
+      <a class="toc-item" href="#c2"><span class="nm">02 快十倍会怎样</span><span class="ct">1 篇</span></a>
+      <a class="toc-item" href="#c3"><span class="nm">03 开源的生意</span><span class="ct">1 篇</span></a>
+      <a class="toc-item" href="#c4"><span class="nm">04 壁垒在地皮上</span><span class="ct">1 篇</span></a>
+    </div>
+  </div>
+
+  <!-- 01 -->
+  <section id="c1">
+    <div class="sec-h"><span class="idx">01</span><h2>入口还能不能立住</h2></div>
+    <p class="sec-p">当天自己记的一条观察，加一篇长文的推演，说的都是同一件事：这个入口今年能不能站住。</p>
+
+    <article class="item">
+      <div class="item-top"><span class="no">01</span><span class="tag">入口 · 随手记</span></div>
+      <h3>生活入口和办公入口，同一年一起开打</h3>
+      <p class="take">当天笔记记了两条线：C 端用聊天框抢生活服务，B 端用办公 Agent 抢员工上班后第一个打开的 AI。</p>
+      <div class="sum">
+        <p>2026 年初阿里升级「千问」，聊天框里直接点外卖、订机票，把自家商业生态接了进去；字节豆包、腾讯元宝同步加码，抢的还是同一块地。</p>
+        <p>腾讯、百度、阿里、字节都在推办公 Agent，盯的是员工调用 AI 的第一入口。</p>
+        <p>笔记里留了三个问号：聊天框能不能当超级入口，办公 Agent 能不能真的接管工作流，企业投进去的钱能不能变成生产力。</p>
+      </div>
+      <div class="host">来源 · 笔记原稿（未记出处）</div>
+    </article>
+
+    <article class="item">
+      <div class="item-top"><span class="no">02</span><span class="tag">Agent · 商业</span></div>
+      <h3><a href="https://mp.weixin.qq.com/s/SBZQbpOwC0mIqOPbchM4EA">Personal Agent 这次能成吗？<span class="ext">↗</span></a></h3>
+      <p class="take">上一代语音助手死在第三方不肯接入，这一轮 Personal Agent 要过的还是同一道坎。</p>
+      <div class="sum">
+        <p>Siri、Alexa、小爱同学、Bixby 当年都卡在接第三方服务上。品牌方有自己的用户心智和服务溢价，不肯变成统一入口背后拼价格的 API。</p>
+        <p>作者把这类变化归为存量转移。新增的量要等执行成本降下来才出现，人开始去做以前门槛太高、根本做不了的事。</p>
+        <p>Agent 之间的交易要一整套市场设施，光有通信协议不够，还得有服务发现、需求协商、规则制定和正和结算。</p>
+        <p>他长期看多推理需求：个人端每月把 <b>200 美元</b> Token 额度烧光的还是极客，企业刚把 Agent 接进生产、客服和全流程。</p>
+        <p>以 Opus 5.5 为代表的前沿模型，在普通人日常场景里的智力已经超过应用生态的需求。</p>
+      </div>
+      <div class="host">来源 · <a href="https://mp.weixin.qq.com/s/SBZQbpOwC0mIqOPbchM4EA">微信公众号</a></div>
+    </article>
+  </section>
+
+  <!-- 02 -->
+  <section id="c2">
+    <div class="sec-h"><span class="idx">02</span><h2>快十倍会怎样</h2></div>
+    <p class="sec-p">一篇长文，从硬件实测讲到界面该长什么样，核心就一句：速度是新的产品变量。</p>
+
+    <article class="item">
+      <div class="item-top"><span class="no">03</span><span class="tag">产品 · 推理速度</span></div>
+      <h3><a href="https://mp.weixin.qq.com/s/EdOsunf3ZErQacCSG44tUQ">天下武功，<span class="hl">唯快不破</span>：如果模型再快十倍，AI 产品会怎么变？<span class="ext">↗</span></a></h3>
+      <p class="take">黄东旭的判断是模型智商过了够用线之后，推理速度成了决定体验和产品形态的那根杠杆。</p>
+      <div class="sum">
+        <p>作者是 PingCAP 联合创始人兼 CTO，本地模型和 Agent 的重度用户，几个月里烧掉上百亿 Token。为了快，他日常会主动放弃更聪明的云端大模型。</p>
+        <p>本地实测：Mac Studio 上跑 DeepSeek_4.1_Flash_Next 约 <b>40 tokens/s</b>；RTX 3090 配开源引擎 Strata 到 <b>120</b>；RTX 5090 配定制引擎 Infernix 突破 <b>200+</b>，工作流跟着换了一档。</p>
+        <p>推理服务商开始拿速度卖溢价：Baseten 把最大 batch 调小换低延迟，GLM-5.2 快速版输入输出单价各涨 <b>50%</b>；Fireworks 的 Ultra-fast 在 DeepSeek V4.1 Flash 上跑到 <b>1500 tokens/s</b>，一个 30 轮的 Agent 任务从 1 分钟压到 8 秒。</p>
+        <p>具身智能那段更直接：ROBOTIS 让 GPT-6 Astra 看摄像头画面、调 API 指挥机械臂，没为这个任务训任何控制策略。他们把 LLM 的响应延迟列为最大瓶颈，延迟压到十分之一，操控就换一档。</p>
+        <p>落到产品上，是界面当场生成：规划周末出游时 App 现画一个对比面板，改主意面板跟着重排。慢的时候这只是「让模型临时写个小工具」，快到瞬时弹出，实时生成 UI 才能变成 App 的常态。</p>
+      </div>
+      <div class="host">来源 · <a href="https://mp.weixin.qq.com/s/EdOsunf3ZErQacCSG44tUQ">微信公众号「我世界的源代码」</a>，Founder Park 转载</div>
+    </article>
+  </section>
+
+  <!-- 03 -->
+  <section id="c3">
+    <div class="sec-h"><span class="idx">03</span><h2>开源的生意</h2></div>
+    <p class="sec-p">一篇访谈，聊开源到底换回了什么，以及为什么现在卷不动了。</p>
+
+    <article class="item">
+      <div class="item-top"><span class="no">04</span><span class="tag">开源 · 商业模式</span></div>
+      <h3><a href="https://mp.weixin.qq.com/s/iIMsEpS81mUPlVWOHJAYgw">对话前 Hugging Face 王铁震：当开源模型走入「至暗时刻」，<span class="hl">别再卷参数了</span>，赶紧赚钱吧<span class="ext">↗</span></a></h3>
+      <p class="take">王铁震算的是开源这门生意在哪还有效：换注意力、换人才；已经站在前排的玩家不用凑这个热闹。</p>
+      <div class="sum">
+        <p>千问以超过 <b>30 万个</b>衍生模型写进阿里财报，是开源里少见的量化成绩。</p>
+        <p>DeepSeek R1 打破了闭源在思维链上的垄断，还示范了把 CoT 蒸馏进小模型；随后开源周放出底层推理工具，把全社会的推理成本往下压。</p>
+        <p>Kimi 抓住的是空档：K2 之前主打长文档，留存和商业转化都吃紧；DeepSeek R1 之后市场缺强代码和 Agentic 的开源模型，K2 发大参数高性能版本，行业位置一下换了。</p>
+        <p>开源是排在前面几名之外玩家的错位竞争，用技术开放换注意力、品牌声量和顶尖人才，字节 Seedance 这种第一梯队的模型没有开源的必要。全行业一起卷，注意力被摊薄，千亿万亿参数的模型普通研究员算力上根本训不动，商业声量和学术用处两头落空。</p>
+        <p>他拿北宋沈括记石油打比方：古人只知道点火烧、拿来做墨，等有机化学拆开分子结构，石化工业才起来。今天的大模型还停在点油这一步，值钱的是场景和上下文。</p>
+      </div>
+      <div class="host">来源 · <a href="https://mp.weixin.qq.com/s/iIMsEpS81mUPlVWOHJAYgw">微信公众号</a></div>
+    </article>
+  </section>
+
+  <!-- 04 -->
+  <section id="c4">
+    <div class="sec-h"><span class="idx">04</span><h2>壁垒在地皮上</h2></div>
+    <p class="sec-p">一篇长文，把 Agent 的地基往下挖了一层：能留下来的东西不在模型里。</p>
+
+    <article class="item">
+      <div class="item-top"><span class="no">05</span><span class="tag">Agent · 工程</span></div>
+      <h3><a href="https://mp.weixin.qq.com/s/NpxvOj4_kj73Guu0C1wP_g">记忆是环境的补集，<span class="hl">Agent 没有壁垒</span><span class="ext">↗</span></a></h3>
+      <p class="take">这篇文章把 Agent 的护城河挪到环境上：模型和提示词都会贬值，能稳定干活的底座搬不走。</p>
+      <div class="sum">
+        <p>作者的视角是所有 Agent 问题最后都收敛成 Context 管理。设计环境像开公司立法，先把组织怎么拆、工具在哪、边界在哪、能干什么不能干什么定下来。</p>
+        <p>写代码是「现场发明工具」的元技能，现成工具不够用，Coding Agent 就当场写一个。agents.md、SKILL.md 里那些提示词技巧不受著作权保护，几个月就被下一代模型的训练语料吸收掉。</p>
+        <p>Token 账：Anthropic 整理一份 Wiki 烧掉<b>上亿 Token</b>，按最高档价格粗算，要被问几千次才回本。让每个野生 Agent 各自做梦在经济上必亏，由人维护一份高质量 Wiki 给所有 Agent 反复读最划算。</p>
+        <p>给出的做法是自研的 Markdown 知识库框架 Oink，配 SDD（文档驱动开发）：核心知识集中在项目 Wiki，不许 Agent 在 docs、research notes、reports 里到处生成互相矛盾的碎片文件。</p>
+        <p>他的落点是价值留在环节上：用现成的强力 Coding Agent 去配高壁垒环境，别在脆弱的记忆框架和写死的工作流上重投。</p>
+      </div>
+      <div class="host">来源 · <a href="https://mp.weixin.qq.com/s/NpxvOj4_kj73Guu0C1wP_g">微信公众号</a></div>
+    </article>
+  </section>
+
+  <footer>
+    <p><b>说明</b>：本期速览由「1114-阅读」原始笔记整理，5 条按主题归为 4 组，标题与链接保留原文，结论与要点为压缩转述，细节请回原文核对。</p>
+  </footer>
+
+</div>
+</body>
+</html>

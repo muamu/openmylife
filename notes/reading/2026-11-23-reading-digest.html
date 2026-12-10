@@ -1,0 +1,330 @@
+<!--
+date: 2026-11-23
+tags: [阅读, 每日速览, AI, 产业]
+visibility: public
+note: 独立单页 HTML 源文件；站点发布版见 https://openmylife.xyz/articles/reading/2026-11-23-reading-digest.html；正文为他人文章的压缩转述，第三方内容不纳入 CC BY。
+-->
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="color-scheme" content="light">
+<title>34-11·23 阅读分享</title>
+<style>
+  :root{
+    --ink:#16181b; --ink2:#39424c; --muted:#69707a; --faint:#969ea8;
+    --line:#e5e8ec; --line-strong:#c3cdd8; --rail:#eef1f4;
+    --bg:#ffffff; --soft:#f7f8f9;
+    --accent:#1a4d44; --accent-soft:#e8f0ed;
+    --mark:#ad4726;
+    --hl-title:#0c6a55; --hl-title-bg:#d8ebe4;
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+  body{
+    margin:0;background:var(--bg);color:var(--ink);
+    font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+    font-size:16px;line-height:1.75;overflow-x:hidden;
+    -webkit-font-smoothing:antialiased;
+  }
+  .wrap{max-width:780px;margin:0 auto;padding:28px 18px 64px}
+  @media (min-width:700px){ .wrap{padding:56px 30px 100px} }
+  a{color:inherit;text-decoration:none}
+
+  .kicker{
+    font-size:11.5px;letter-spacing:.18em;text-transform:uppercase;
+    color:var(--accent);font-weight:700;margin:0 0 14px
+  }
+  h1{
+    font-size:clamp(30px,8.8vw,48px);line-height:1.14;letter-spacing:-.03em;
+    margin:0 0 16px;font-weight:800
+  }
+  .lede{color:var(--ink2);font-size:16px;line-height:1.78;margin:0 0 22px;max-width:50ch}
+  .meta{
+    display:flex;flex-wrap:wrap;gap:6px 16px;font-size:12.5px;color:var(--muted);
+    padding-top:15px;border-top:1px solid var(--line)
+  }
+  .meta b{color:var(--ink);font-weight:600}
+
+  /* 分类导航 */
+  .toc{margin:30px 0 6px}
+  .toc-h{
+    font-size:11.5px;letter-spacing:.14em;color:var(--faint);
+    font-weight:700;text-transform:uppercase;margin:0 0 10px
+  }
+  .toc-grid{display:grid;grid-template-columns:1fr;gap:1px;background:var(--line);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+  @media (min-width:620px){ .toc-grid{grid-template-columns:repeat(2,1fr)} }
+  .toc-item{
+    background:var(--bg);padding:11px 13px;display:flex;align-items:center;justify-content:space-between;
+    gap:10px;font-size:14px;transition:background .15s
+  }
+  .toc-item:hover{background:var(--soft)}
+  .toc-item .nm{font-weight:600;letter-spacing:-.01em}
+  .toc-item .ct{font-size:11.5px;color:var(--faint);font-variant-numeric:tabular-nums;flex:none}
+
+  section{margin-top:52px;scroll-margin-top:20px}
+  .sec-h{display:flex;align-items:baseline;gap:10px;margin:0 0 8px}
+  .sec-h .idx{
+    font-size:11.5px;font-weight:800;color:var(--accent);background:var(--accent-soft);
+    border-radius:5px;padding:2.5px 7px;letter-spacing:.04em;flex:none
+  }
+  h2{font-size:22px;line-height:1.32;margin:0;font-weight:780;letter-spacing:-.025em}
+  @media (min-width:700px){ h2{font-size:27px} }
+  .sec-p{color:var(--muted);font-size:13.5px;line-height:1.7;margin:8px 0 24px;max-width:48ch}
+
+  article.item{padding:26px 0 28px;border-top:1px solid var(--line)}
+  article.item:first-of-type{border-top:0;padding-top:2px}
+  .item-top{display:flex;align-items:center;gap:9px;margin-bottom:9px}
+  .no{
+    font-size:12px;font-weight:800;color:var(--faint);font-variant-numeric:tabular-nums;
+    letter-spacing:.06em
+  }
+  .tag{
+    font-size:11px;font-weight:600;color:var(--accent);background:var(--accent-soft);
+    border-radius:4px;padding:1.5px 6px;letter-spacing:.02em
+  }
+  h3{
+    font-size:clamp(21px,5.4vw,26px);line-height:1.36;margin:0 0 12px;font-weight:780;
+    letter-spacing:-.028em
+  }
+  @media (min-width:700px){ h3{font-size:27px} }
+  h3 a{border-bottom:1px solid transparent;transition:border-color .15s}
+  h3 a:hover{border-color:var(--line-strong)}
+  h3 .ext{font-size:.55em;color:var(--faint);font-weight:400;margin-left:6px;vertical-align:.14em}
+  h3 .hl{
+    color:var(--hl-title);
+    background:linear-gradient(180deg,transparent 60%,var(--hl-title-bg) 60%);
+    padding:0 3px;border-radius:3px
+  }
+
+  /* 一句话结论 */
+  .take{
+    font-size:17px;font-weight:700;color:var(--accent);line-height:1.62;
+    margin:0 0 14px;letter-spacing:-.015em
+  }
+  .take .hl{color:var(--mark)}
+
+  /* 摘要：逐行 + 竖线 */
+  .sum{border-left:2px solid var(--rail);padding-left:15px;margin:0}
+  @media (min-width:700px){ .sum{padding-left:18px} }
+  .sum p{margin:0 0 11px;color:var(--ink2);font-size:15.5px;line-height:1.76}
+  .sum p:last-child{margin-bottom:0}
+  .sum b{color:var(--ink);font-weight:700}
+  .sum .hl{color:var(--mark);font-weight:700}
+  .host{
+    margin-top:13px;font-size:11.5px;color:var(--faint);
+    display:flex;align-items:center;gap:6px
+  }
+  .host a{border-bottom:1px dotted var(--line-strong)}
+  .host a:hover{color:var(--accent);border-color:var(--accent)}
+
+  footer{margin-top:46px;padding-top:16px;border-top:1px solid var(--line);font-size:12.5px;color:var(--faint);line-height:1.75}
+  footer b{color:var(--muted);font-weight:600}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <p class="kicker">Reading Digest · 11 / 23</p>
+  <h1>11 月 23 日，阅读分享</h1>
+  <p class="lede">今日阅读：前半程是智能的标尺和工程上的确定性，中间转到好莱坞的钱与作品、国产模型的打法，最后落到爸妈的手机和医院的诊室。</p>
+  <div class="meta">
+    <span>来源 <b>11月23日-阅读</b></span>
+    <span>原文 <b>10 篇</b></span>
+    <span>分组 <b>6 类</b></span>
+    <span>速览 <b>约 6 分钟</b></span>
+  </div>
+
+  <div class="toc">
+    <p class="toc-h">本期目录</p>
+    <div class="toc-grid">
+      <a class="toc-item" href="#c1"><span class="nm">01 智能怎么量</span><span class="ct">2 篇</span></a>
+      <a class="toc-item" href="#c2"><span class="nm">02 工程里的确定性</span><span class="ct">2 篇</span></a>
+      <a class="toc-item" href="#c3"><span class="nm">03 好莱坞的三个答案</span><span class="ct">3 篇</span></a>
+      <a class="toc-item" href="#c4"><span class="nm">04 国产模型的打法</span><span class="ct">1 篇</span></a>
+      <a class="toc-item" href="#c5"><span class="nm">05 爸妈的手机</span><span class="ct">1 篇</span></a>
+      <a class="toc-item" href="#c6"><span class="nm">06 诊室里的 AI</span><span class="ct">1 篇</span></a>
+    </div>
+  </div>
+
+  <!-- 01 -->
+  <section id="c1">
+    <div class="sec-h"><span class="idx">01</span><h2>智能怎么量</h2></div>
+    <p class="sec-p">一篇在给智能定刻度，一篇在推演刻度被拿来用之后会发生什么。</p>
+
+    <article class="item">
+      <div class="item-top"><span class="no">01</span><span class="tag">模型 · 预训练</span></div>
+      <h3><a href="https://mp.weixin.qq.com/s/TzOhxFjPOuQIytKM1Hrv8Q">留给人类的时间不多了，AI 领域<span class="hl">2027 年</span>或迎来「雪崩式」加速<span class="ext">↗</span></a></h3>
+      <p class="take">OpenAI 首席科学家 Jakub Pachocki 把困惑度这个内部指标摆上台面，还提议各家一起给模型研发定个上限。</p>
+      <div class="sum">
+        <p>Pachocki 发长文《Perplexity and Intelligence》，第一次公开内部预训练的对数困惑度：GPT-3.5 约 <b>0.99</b>，GPT-4 约 <b>0.91</b>。</p>
+        <p>他的说法是数值掉到 <b>0.8</b> 以下，模型开始在网络安全和数学上冒尖；到 <b>0.76</b> 左右，OpenAI 的研究人员在同一个 Slack 讨论串里看它接连解掉长期开放的数学问题。</p>
+        <p>再往下到 <b>0.68–0.70</b> 区间，预计会出现连评测标准都还没设计出来的能力，现有对齐审计进一步失效。</p>
+        <p>他认为最快的引爆点在 2027 年，AI 不必接管整个研发流程，只要深度介入预训练的算法研究就够了。</p>
+        <p>治理提案是按困惑度设共同研发上限，各家在监控技术达到里程碑之前不越线。他也承认这指标跨实验室没法直接比，CoT 这类后训练带来的提升，困惑度一点反映不出来。</p>
+      </div>
+      <div class="host">来源 · <a href="https://mp.weixin.qq.com/s/TzOhxFjPOuQIytKM1Hrv8Q">微信公众号</a></div>
+    </article>
+
+    <article class="item">
+      <div class="item-top"><span class="no">02</span><span class="tag">社会 · 推演</span></div>
+      <h3><a href="https://mp.weixin.qq.com/s/pOtAqmQPCP4JP_3xhm792A">当智力可以被计量：我们熟悉的规则会被怎样被改写？<span class="ext">↗</span></a></h3>
+      <p class="take">智力一旦能标价，作者推的是经济节律、亲密关系和职业定价各会怎么变。</p>
+      <div class="sum">
+        <p>美股在讨论延长交易时间，Agent 夜里自己干活、第二天交一堆成果让人审不过来。经济运行的节奏开始脱离人的作息。</p>
+        <p>自动驾驶的类比：L2/L3 卡在人的接管注意力上，完全无人驾驶之后，上限变成公路容量和 24 小时调度。AI 时代的总量约束跟着换成推理芯片、算力、电力、散热和水。</p>
+        <p>人机协作从 Human in the Loop 挪到 Human on the Loop，人定目标和验收机制，不再逐条审核。隐患是 AI 写的代码出深层 Bug 时，人不懂底层架构，人和机器一起卡住。</p>
+        <p>施展的三阶段：农业社会把人锁在土地上，工业社会解放了空间、锁住时间，AI 社会两样都松开，人回去采集体验和娱乐，形成互相打赏的小循环。</p>
+        <p>长阅读会退成少数人的能力，多数人把长报告丢给 AI 出摘要，精神世界偏向「浅思考、强直觉」。供给上 60–80 分的作品严重过剩，能定价的是 120 分的创意，或者「手工耿」那种反向趣味。</p>
+      </div>
+      <div class="host">来源 · <a href="https://mp.weixin.qq.com/s/pOtAqmQPCP4JP_3xhm792A">微信公众号</a></div>
+    </article>
+  </section>
+
+  <!-- 02 -->
+  <section id="c2">
+    <div class="sec-h"><span class="idx">02</span><h2>工程里的确定性</h2></div>
+    <p class="sec-p">一个把「算得对不对」做成可证明的，一个把「好不好」做成可评测的，补的是同一块底。</p>
+
+    <article class="item">
+      <div class="item-top"><span class="no">03</span><span class="tag">工程 · 形式化验证</span></div>
+      <h3><a href="https://mp.weixin.qq.com/s/2h3_FMnBI1rxqmmRYTCeSQ">全球首次！<span class="hl">DeepSeek与FlashAttention</span>的多个生产级AI算子获得形式化验证<span class="ext">↗</span></a></h3>
+      <p class="take">TensorLean 把形式化验证推进到 GPU 内核这一层，性能优化完还能把对错重新验一遍。</p>
+      <div class="sum">
+        <p>团队完成了 <b>27 个</b> DeepSeek 相关内核的形式化验证，另外检查了 FlashAttention-2 到 FlashAttention-4 的全部 <b>37 个</b>源码内核，共 <b>102 个</b>编译实例，一个内核在不同配置下能编出多个实例。</p>
+        <p>形式化验证本身是老技术：空客二十多年前就用在飞控软件上，Intel 在 Pentium FDIV 事件后把它嵌进处理器研发流程，seL4 微内核的完整正确性证明投了约 <b>20 个人年</b>。</p>
+        <p>大模型团队每轮性能优化都带着正确性风险：改数据布局、换精度格式、调线程配置，任何一项都可能让原本测过的代码在新条件下出错。</p>
+        <p>TensorLean 的做法是先给内核写数学规格，优化完再验新实现是否还满足规格。规格不变就能复用，前提变了规格跟着改，验证可以跟着代码一起迭代。</p>
+      </div>
+      <div class="host">来源 · <a href="https://mp.weixin.qq.com/s/2h3_FMnBI1rxqmmRYTCeSQ">微信公众号</a></div>
+    </article>
+
+    <article class="item">
+      <div class="item-top"><span class="no">04</span><span class="tag">工程 · 评测</span></div>
+      <h3><a href="https://mp.weixin.qq.com/s/7f6ImJ8iL8dyfzQqlkP8nw">Agent 评测半年复盘：评测是个产品工程，抄一个 Harness 解决不了问题<span class="ext">↗</span></a></h3>
+      <p class="take">凯一干了半年 Agent 评测，得到的结论是评测要连解决方案一起定义。</p>
+      <div class="sum">
+        <p>作者凯一从 2026 年初开始做通用 Agent System 的评测，服务过 Tabbit Browser、Offloop、Persom 等项目。模型评测只要定义问题，Agent 评测得同时定义解决方案。</p>
+        <p>Agent 的组件高度耦合，Prompt、Tool、Skill、Harness 互相牵连，系统复杂度和模型随机性是相乘的关系。改了第一句 Prompt，另一句约束住的行为就可能偏。</p>
+        <p>题目设计要先定指标再出题。通用 Agent 面对的用户任务不可枚举，一上来就想题目，题目和产品目标之间必然有 GAP。指标可以从三处来：用户反馈的共性、跨学科迁移（Manus 从语言学借的「隐喻率」）、提前定义的产品特性。</p>
+        <p>可观测性最要紧。前期可以不设量化指标，把力气全放在展示产出和执行过程上：截图、录屏、完整轨迹、耗时、Token 消耗、推理强度、加载的 Skill 列表、Harness 版本。</p>
+        <p>至于抄一套开源 Harness，代码量本来就少，难的是上线之后海量长尾反馈涌进来，不理解字符级的耦合、没有配套评测体系，框架根本迭代不动。</p>
+      </div>
+      <div class="host">来源 · <a href="https://mp.weixin.qq.com/s/7f6ImJ8iL8dyfzQqlkP8nw">微信公众号</a></div>
+    </article>
+  </section>
+
+  <!-- 03 -->
+  <section id="c3">
+    <div class="sec-h"><span class="idx">03</span><h2>好莱坞的三个答案</h2></div>
+    <p class="sec-p">同一件事的三个视角：钱往哪投、作品怎么先给观众看、工具怎么把流程串成闭环。</p>
+
+    <article class="item">
+      <div class="item-top"><span class="no">05</span><span class="tag">内容 · 资本</span></div>
+      <h3><a href="https://mp.weixin.qq.com/s/XoWJAbDy2UTrOEI7F6ZFaA">好莱坞：电影没得拍，不如<span class="hl">投AI</span><span class="ext">↗</span></a></h3>
+      <p class="take">Sound Ventures 的 2.4 亿美元基金只打算投 6 家左右平台型公司，好莱坞的片库和艺人数据正在被重新定价。</p>
+      <div class="sum">
+        <p>2023 年 5 月，Sound Ventures 成立规模 <b>2.4 亿美元</b>的 AI 基金，放弃广撒网，最终计划只投约 6 家核心平台型公司。</p>
+        <p>基金成立初期就把约一半资金押在 OpenAI、Anthropic、Stability AI 三家底层模型上，之后往上游工具链延伸，投了 Runway 和 ElevenLabs。</p>
+        <p>2024 年 9 月，狮门影业授权 Runway 用旗下约 <b>2 万部</b>影视作品的片库训练定制模型，专门生成分镜和背景。</p>
+        <p>CAA 推出 CAA Vault，系统存储旗下艺人的面部、身体和声音扫描数据，留给未来的数字版权管理和商业授权。</p>
+        <p>2026 年洛杉矶 Culver City 聚起一批 AI 影视公司，做竖屏真实犯罪短剧的 TrueShort 拿了 <b>1200 万美元</b>种子轮。《洛杉矶时报》2026 年 7 月统计，七家大厂约 250 份公开招聘里有 <b>30 个</b>岗位跟 AI 直接相关，占了一成多。</p>
+      </div>
+      <div class="host">来源 · <a href="https://mp.weixin.qq.com/s/XoWJAbDy2UTrOEI7F6ZFaA">微信公众号</a></div>
+    </article>
+
+    <article class="item">
+      <div class="item-top"><span class="no">06</span><span class="tag">内容 · 制作</span></div>
+      <h3>皮克斯联合创始人谈 AI 时代的好莱坞：让观众<span class="hl">更早看到作品</span></h3>
+      <p class="take">三位作者建议片厂在开发阶段就把短片放出来试水，AI 让小团队做样片的速度快了不少。</p>
+      <div class="sum">
+        <p>皮克斯联合创始人阿尔维·雷·史密斯、Baobab Studios 的莫琳·范和莉齐·李在《大西洋月刊》联名撰文。</p>
+        <p>他们的判断是年轻观众已经在 YouTube、Roblox 上认识自己喜欢的角色，片厂可以在开发阶段就放短片或动态分镜，看观众对哪个故事有反应。</p>
+        <p>例子有两个：《后室》最早是凯恩·帕森斯传上 YouTube 的短片，收到反馈后长成系列；《地狱客栈》先放粉丝资助的试播集，攒够观众才拿到 A24 的剧集订单。</p>
+        <p>三位作者提到中国竖屏短剧：单集短，制作、分发、回收反馈的周期也紧，生成式 AI 更容易进这种流程。传统片厂把老 IP 搬到短视频平台，只解决了分发。</p>
+        <p>他们建议片厂学迪士尼早年跟皮克斯合作那样，把资金、发行和营销能力交给懂新平台的团队，创作决策权给足；被用于训练模型的艺术作品，应当通过授权给创作者付报酬。</p>
+      </div>
+      <div class="host">来源 · 《大西洋月刊》署名文章</div>
+    </article>
+
+    <article class="item">
+      <div class="item-top"><span class="no">07</span><span class="tag">产品 · 视频 Agent</span></div>
+      <h3><a href="https://mp.weixin.qq.com/s/MKLAuZ_9NiYh2paX5iYNVQ">TapNow<span class="hl">证明发声有用</span><span class="ext">↗</span></a></h3>
+      <p class="take">TapNow 的 CreativeOS 2.0 把对话框也藏起来了，用户按住空格说话就能当导演。</p>
+      <div class="sum">
+        <p>上一版 CreativeOS 把画布藏进对话框，这一版连打字都省了。产品逻辑是后台越来越复杂，前台越来越简单。</p>
+        <p>实测时有个镜头一直报错，CreativeOS 2.0 自己做了场控制变量实验：有无大卫、有无露娜、换场景、换台词，排列组合测下来，结论是画风太像原作，被版权挡了。</p>
+        <p>同期上线的 Cinemap 是 3D 世界引擎，在三维空间里搭城市、设角色、排镜头，输出白模视频给 CreativeOS 2.0 参考。Monta 是配套的剪辑工具，逐帧看片、分析调度后重新排序。</p>
+        <p>还专门给 Code video 做了 Agent Fable 5.2 Lab：数据动画和 three.js 逆向白模都能做，改的时候直接动代码，不走视频模型，省 Token。</p>
+        <p>作者最后泼了盆冷水：应用厂的时间窗口很窄，Vibe motion、Vibe gaming 都被模型厂顺手收走，TapNow 的快也可能只是暂时的。</p>
+      </div>
+      <div class="host">来源 · <a href="https://mp.weixin.qq.com/s/MKLAuZ_9NiYh2paX5iYNVQ">微信公众号</a></div>
+    </article>
+  </section>
+
+  <!-- 04 -->
+  <section id="c4">
+    <div class="sec-h"><span class="idx">04</span><h2>国产模型的打法</h2></div>
+    <p class="sec-p">只有一条短评，讲的是口碑层面的三件事。</p>
+
+    <article class="item">
+      <div class="item-top"><span class="no">08</span><span class="tag">模型 · 国产</span></div>
+      <h3><a href="https://mp.weixin.qq.com/s/CHHEonfO4_XNXEzFIIc35Q">美团<span class="hl">LongCat</span><span class="ext">↗</span></a></h3>
+      <p class="take">笔记里给龙猫记了三条好评：不乱搞跑分、真拿国产卡训模型、还爱送 Token。</p>
+      <div class="sum">
+        <p>三条优点分别是：不乱搞跑分大跃进，不恶心同行；真用国产卡训模型，顺带帮友商攒国产卡经验；喜欢送 Token。</p>
+        <p>作者的判断是缺 Token 的开发者发封邮件过去，大概率能拿到。中国模型支持中国开发者，走的是普惠路线。</p>
+        <p>当天只记了这几句评语，训练细节和数据要看原文。</p>
+      </div>
+      <div class="host">来源 · <a href="https://mp.weixin.qq.com/s/CHHEonfO4_XNXEzFIIc35Q">微信公众号</a></div>
+    </article>
+  </section>
+
+  <!-- 05 -->
+  <section id="c5">
+    <div class="sec-h"><span class="idx">05</span><h2>爸妈的手机</h2></div>
+    <p class="sec-p">这篇讲 AI 落到最不折腾参数的那群人身上，是什么样子。</p>
+
+    <article class="item">
+      <div class="item-top"><span class="no">09</span><span class="tag">生活 · 老年人</span></div>
+      <h3><a href="https://mp.weixin.qq.com/s/B0kkAF7jWZzULpM3ecF_oQ">以前被手机难住的爸妈，现在开始用AI<span class="hl">“夺回一切”</span><span class="ext">↗</span></a></h3>
+      <p class="take">一群被智能手机挡在门外的老人，用 AI 修照片、写回忆录、做同声翻译，拿回了自己动手的掌控感。</p>
+      <div class="sum">
+        <p>一位在部队服役 <b>26 年</b>的老武警想把人生经历写成回忆录，反复修改抄写进展很慢，AI 上手之后已经接近完稿。</p>
+        <p>有老人用 AI 修复褪色模糊的老照片，年轻时的结婚照、老朋友的合影、离世亲人留下的肖像，上传照片说清想法，就能拿到初步结果。</p>
+        <p>也有人出国旅行时用 AI 同声翻译，听懂邮轮上的英文广播，不用每次都找人帮忙解释。</p>
+        <p>老年心理学的社会情绪选择理论认为，人感觉未来时间有限时，更看重情感满足和当下体验。这或许能解释老人为什么不比参数、价格和速度，只认情绪价值。</p>
+        <p>作者用这个解释了自己和母亲用法不同的根源：两人衡量 AI 价值的标准本来就不一样。</p>
+      </div>
+      <div class="host">来源 · <a href="https://mp.weixin.qq.com/s/B0kkAF7jWZzULpM3ecF_oQ">微信公众号</a></div>
+    </article>
+  </section>
+
+  <!-- 06 -->
+  <section id="c6">
+    <div class="sec-h"><span class="idx">06</span><h2>诊室里的 AI</h2></div>
+    <p class="sec-p">医院这一端的产品更新，讲究的是能不能查到可追溯的依据。</p>
+
+    <article class="item">
+      <div class="item-top"><span class="no">10</span><span class="tag">医疗 · 产品</span></div>
+      <h3><a href="https://mp.weixin.qq.com/s/WDJd_NVPo3KHyNeVfr_dbA">蚂蚁阿福医生版推出电脑工作台，接入 UpToDate<span class="ext">↗</span></a></h3>
+      <p class="take">蚂蚁阿福医生版把电脑工作台和 UpToDate 接上了，医生查诊疗依据时能带着来源一起看。</p>
+      <div class="sum">
+        <p>11 月 22 日上线电脑工作台，手机和电脑两端都接入威科集团的临床决策支持工具 UpToDate，医护、药师限时免费试用。</p>
+        <p>医护人员可以用文字或语音查诊疗依据和用药注意事项，回答附上可追溯的来源，方便查看证据质量和推荐强度。这是今年 8 月威科旗下医学期刊入驻之后的延续。</p>
+        <p>电脑工作台和手机 App 互通，能调病历文书和随访记录，支持整理病历、分析数据、做医学演示文稿。蚂蚁还在部分医院试点院内版，探索连接医院信息系统和电子病历系统。</p>
+        <p>蚂蚁集团 CEO 韩歆毅举了两个例子：医生预设术后随访节点，系统主动去问恢复情况；用脱敏病例给青年医生做模拟练习，带教老师设目标，AI 提示推理里漏掉的步骤。</p>
+        <p>蚂蚁此前披露，阿福用户端累计用户已达 <b>1.5 亿</b>，单日健康咨询接近 <b>2000 万</b>人次。</p>
+      </div>
+      <div class="host">来源 · <a href="https://mp.weixin.qq.com/s/WDJd_NVPo3KHyNeVfr_dbA">微信公众号</a></div>
+    </article>
+  </section>
+
+  <footer>
+    <p><b>说明</b>：本期速览由 [11月23日-阅读] 原始笔记整理，10 篇按主题归为 6 组，标题与链接保留原文，结论与要点为压缩转述，细节请回原文核对。</p>
+  </footer>
+
+</div>
+</body>
+</html>

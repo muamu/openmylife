@@ -1,0 +1,398 @@
+<!--
+date: 2026-11-27
+tags: [阅读, 每日速览, AI, 商业]
+visibility: public
+note: 独立单页 HTML 源文件；站点发布版见 https://openmylife.xyz/articles/reading/2026-11-27-reading-digest.html；正文为他人文章的压缩转述，第三方内容不纳入 CC BY。
+-->
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="color-scheme" content="light">
+<title>38-11·26–27 阅读分享</title>
+<style>
+  :root{
+    --ink:#16181b; --ink2:#39424c; --muted:#69707a; --faint:#969ea8;
+    --line:#e5e8ec; --line-strong:#c3cdd8; --rail:#eef1f4;
+    --bg:#ffffff; --soft:#f7f8f9;
+    --accent:#1a4d44; --accent-soft:#e8f0ed;
+    --mark:#ad4726;
+    --hl-title:#0c6a55; --hl-title-bg:#d8ebe4;
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+  body{
+    margin:0;background:var(--bg);color:var(--ink);
+    font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+    font-size:16px;line-height:1.75;overflow-x:hidden;
+    -webkit-font-smoothing:antialiased;
+  }
+  .wrap{max-width:780px;margin:0 auto;padding:28px 18px 64px}
+  @media (min-width:700px){ .wrap{padding:56px 30px 100px} }
+  a{color:inherit;text-decoration:none}
+
+  .kicker{
+    font-size:11.5px;letter-spacing:.18em;text-transform:uppercase;
+    color:var(--accent);font-weight:700;margin:0 0 14px
+  }
+  h1{
+    font-size:clamp(30px,8.8vw,48px);line-height:1.14;letter-spacing:-.03em;
+    margin:0 0 16px;font-weight:800
+  }
+  h1 em{font-style:normal;color:var(--accent)}
+  .lede{color:var(--ink2);font-size:16px;line-height:1.78;margin:0 0 22px;max-width:50ch}
+  .meta{
+    display:flex;flex-wrap:wrap;gap:6px 16px;font-size:12.5px;color:var(--muted);
+    padding-top:15px;border-top:1px solid var(--line)
+  }
+  .meta b{color:var(--ink);font-weight:600}
+
+  .toc{margin:30px 0 6px}
+  .toc-h{
+    font-size:11.5px;letter-spacing:.14em;color:var(--faint);
+    font-weight:700;text-transform:uppercase;margin:0 0 10px
+  }
+  .toc-grid{display:grid;grid-template-columns:1fr;gap:1px;background:var(--line);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+  @media (min-width:620px){ .toc-grid{grid-template-columns:repeat(2,1fr)} }
+  .toc-item{
+    background:var(--bg);padding:11px 13px;display:flex;align-items:center;justify-content:space-between;
+    gap:10px;font-size:14px;transition:background .15s
+  }
+  .toc-item:hover{background:var(--soft)}
+  .toc-item .nm{font-weight:600;letter-spacing:-.01em}
+  .toc-item .ct{font-size:11.5px;color:var(--faint);font-variant-numeric:tabular-nums;flex:none}
+
+  section{margin-top:52px;scroll-margin-top:20px}
+  .sec-h{display:flex;align-items:baseline;gap:10px;margin:0 0 8px}
+  .sec-h .idx{
+    font-size:11.5px;font-weight:800;color:var(--accent);background:var(--accent-soft);
+    border-radius:5px;padding:2.5px 7px;letter-spacing:.04em;flex:none
+  }
+  h2{font-size:22px;line-height:1.32;margin:0;font-weight:780;letter-spacing:-.025em}
+  @media (min-width:700px){ h2{font-size:27px} }
+  .sec-p{color:var(--muted);font-size:13.5px;line-height:1.7;margin:8px 0 24px;max-width:48ch}
+
+  article.item{padding:26px 0 28px;border-top:1px solid var(--line)}
+  article.item:first-of-type{border-top:0;padding-top:2px}
+  .item-top{display:flex;align-items:center;gap:9px;margin-bottom:9px}
+  .no{
+    font-size:12px;font-weight:800;color:var(--faint);font-variant-numeric:tabular-nums;
+    letter-spacing:.06em
+  }
+  .tag{
+    font-size:11px;font-weight:600;color:var(--accent);background:var(--accent-soft);
+    border-radius:4px;padding:1.5px 6px;letter-spacing:.02em
+  }
+  h3{
+    font-size:clamp(21px,5.4vw,26px);line-height:1.36;margin:0 0 12px;font-weight:780;
+    letter-spacing:-.028em
+  }
+  @media (min-width:700px){ h3{font-size:27px} }
+  h3 a{border-bottom:1px solid transparent;transition:border-color .15s}
+  h3 a:hover{border-color:var(--line-strong)}
+  h3 .ext{font-size:.55em;color:var(--faint);font-weight:400;margin-left:6px;vertical-align:.14em}
+  h3 .hl{
+    color:var(--hl-title);
+    background:linear-gradient(180deg,transparent 60%,var(--hl-title-bg) 60%);
+    padding:0 3px;border-radius:3px
+  }
+
+  .take{
+    font-size:17px;font-weight:700;color:var(--accent);line-height:1.62;
+    margin:0 0 14px;letter-spacing:-.015em
+  }
+  .take .hl{color:var(--mark)}
+
+  .sum{border-left:2px solid var(--rail);padding-left:15px;margin:0}
+  @media (min-width:700px){ .sum{padding-left:18px} }
+  .sum p{margin:0 0 11px;color:var(--ink2);font-size:15.5px;line-height:1.76}
+  .sum p:last-child{margin-bottom:0}
+  .sum b{color:var(--ink);font-weight:700}
+  .sum .hl{color:var(--mark);font-weight:700}
+  .sum code{
+    font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:.88em;
+    background:var(--soft);border:1px solid var(--line);border-radius:4px;padding:1px 5px;color:var(--ink)
+  }
+  .host{
+    margin-top:13px;font-size:11.5px;color:var(--faint);
+    display:flex;align-items:center;gap:6px
+  }
+  .host a{border-bottom:1px dotted var(--line-strong)}
+  .host a:hover{color:var(--accent);border-color:var(--accent)}
+
+  footer{margin-top:46px;padding-top:16px;border-top:1px solid var(--line);font-size:12.5px;color:var(--faint);line-height:1.75}
+  footer b{color:var(--muted);font-weight:600}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <p class="kicker">Reading Digest · 11 / 26–27</p>
+  <h1>11 月 26—27 日，<em>阅读分享</em></h1>
+  <p class="lede">两天合在一起：一头是大模型的账和 AI 应用该怎么做，一头是加密被攻破的传闻、产品复盘、硬件和几条闲读。</p>
+  <div class="meta">
+    <span>来源 <b>11月26—27日-阅读</b></span>
+    <span>原文 <b>15 篇</b></span>
+    <span>分组 <b>7 类</b></span>
+    <span>速览 <b>约 9 分钟</b></span>
+  </div>
+
+  <div class="toc">
+    <p class="toc-h">本期目录</p>
+    <div class="toc-grid">
+      <a class="toc-item" href="#c1"><span class="nm">01 大模型这盘账</span><span class="ct">3 篇</span></a>
+      <a class="toc-item" href="#c2"><span class="nm">02 智力过剩</span><span class="ct">1 篇</span></a>
+      <a class="toc-item" href="#c3"><span class="nm">03 AI 应用怎么做</span><span class="ct">2 篇</span></a>
+      <a class="toc-item" href="#c4"><span class="nm">04 安全与逆向</span><span class="ct">2 篇</span></a>
+      <a class="toc-item" href="#c5"><span class="nm">05 产品与公司</span><span class="ct">3 篇</span></a>
+      <a class="toc-item" href="#c6"><span class="nm">06 硬件与小工具</span><span class="ct">2 篇</span></a>
+      <a class="toc-item" href="#c7"><span class="nm">07 认知与习惯</span><span class="ct">2 篇</span></a>
+    </div>
+  </div>
+
+  <!-- 01 -->
+  <section id="c1">
+    <div class="sec-h"><span class="idx">01</span><h2>大模型这盘账</h2></div>
+    <p class="sec-p">三篇都在算模型的能力和成本：一个用困惑度给「聪明」标刻度，一个把训练算成美元，一个在问国产还能不能追上。</p>
+
+    <article class="item">
+      <div class="item-top"><span class="no">01</span><span class="tag">模型 · 能力指标</span></div>
+      <h3><a href="https://mp.weixin.qq.com/s/gdF5Zw-HGCP5AiJ9yQlStQ">OpenAI 公开了一个数，它比跑分更能说明 AI 有多聪明<span class="ext">↗</span></a></h3>
+      <p class="take">OpenAI 头一回把「困惑度」摆到台面上：<span class="hl">这个数每降一档，模型就多会一样本事</span>。</p>
+      <div class="sum">
+        <p>横轴是时间，纵轴是困惑度，曲线一路往下：GPT-3.5 是 <b>0.99</b>，只够流畅聊天；GPT-4 <b>0.91</b>，学会先想再答；<b>0.87</b> 能当程序员；<b>0.83</b> 是网络安全专家；GPT-6.2 Astra <b>0.76</b>，图注写的是「解出千禧年大奖难题」。</p>
+        <p>困惑度可以理解成模型每猜下一个字时在几个候选之间犹豫，0.76 大约相当于还在两个候选之间挑；图上用的是取过对数的值，换算成候选数按不同算法落在 1.7 到 2.1 之间。</p>
+        <p>曲线形状更值得看：GPT-4 之后三年只降 <b>0.04</b>，2026 一年降了 <b>0.13</b>，比前面近四年加起来还多。</p>
+        <p>本事冒出来的间隔也越挨越近：聊天到先想再答隔一年，先想再答到程序员隔三年，再到安全专家五个月，到解千禧年难题只隔四个月。</p>
+      </div>
+      <div class="host">来源 · <a href="https://mp.weixin.qq.com/s/gdF5Zw-HGCP5AiJ9yQlStQ">微信公众号</a></div>
+    </article>
+
+    <article class="item">
+      <div class="item-top"><span class="no">02</span><span class="tag">模型 · 物理学传闻</span></div>
+      <h3><a href="https://mp.weixin.qq.com/s/2wPZjve9nI5uC9OuUANIqg">GPT-6 Astra 或已发现大一统理论？斯坦福物理论文引热议<span class="ext">↗</span></a></h3>
+      <p class="take">一条把「相对论和量子力学终于统一」挂到 GPT-6 Astra 名下的传闻，在 X 和 Reddit 的物理圈传开了。</p>
+      <div class="sum">
+        <p>传的说法是爱因斯坦后半生没解开的物理学终极难题有了突破口，背后出现了 GPT-6 Astra 的身影。</p>
+        <p>社交媒体上很快变成「GPT-6 Astra 发现大一统理论」「相对论与量子力学终于统一」这类标题。</p>
+        <p>笔记只摘了开头这几段，论文本身和最后的揭晓结论没记下来。</p>
+      </div>
+      <div class="host">来源 · <a href="https://mp.weixin.qq.com/s/2wPZjve9nI5uC9OuUANIqg">微信公众号</a></div>
+    </article>
+
+    <article class="item">
+      <div class="item-top"><span class="no">03</span><span class="tag">算力 · 模型竞赛</span></div>
+      <h3><a href="https://mp.weixin.qq.com/s/FFNXCKsS-sdMZH8eYRta6g">2026 年，国产模型还能追上 Opus 5.5 吗<span class="ext">↗</span></a></h3>
+      <p class="take">文章把训练算成美元：训一个 3 万亿参数的 MoE 大概烧 <span class="hl">4900 万美元</span>，买算力等于买研发时间。</p>
+      <div class="sum">
+        <p>按总参数 3 万亿、激活 900 亿、训练 40 万亿 Token 算，预训练要 2.16×10²⁵ FLOPs、约 <b>1750 万 GPU 卡时</b>；一万张卡连跑 73 天，按每小时 2.8 美元算接近 <b>4900 万美元</b>。</p>
+        <p>Anthropic 手里的算力基础设施功率约 <b>4 GW</b>，年底目标 4～5 GW；1 GW 大致对应数十万张高端加速芯片，Claude Code 的推理只占其中约 1 GW。</p>
+        <p>海外租一个 1 MW 的 B300 集群一年 1400 万美元，在上面部署 DeepSeek V4.1 Flash 卖 Token，按 60% 利用率一年理论营收能到 7000 万美元。</p>
+        <p>闭源领先开源的窗口在变长：Artificial Analysis 上 Claude Fable 5.2 得 65 分，开源最高的 Kimi K3.1 Pro 47 分，后者附近的对手是 7 月的 Opus 5 和 9 月的 Fable 5.1。</p>
+      </div>
+      <div class="host">来源 · <a href="https://mp.weixin.qq.com/s/FFNXCKsS-sdMZH8eYRta6g">微信公众号</a></div>
+    </article>
+  </section>
+
+  <!-- 02 -->
+  <section id="c2">
+    <div class="sec-h"><span class="idx">02</span><h2>智力过剩</h2></div>
+    <p class="sec-p">单放一组，因为它是这两天的宏观底盘：机器能产出的认知劳动，已经多过社会能接住的量。</p>
+
+    <article class="item">
+      <div class="item-top"><span class="no">04</span><span class="tag">宏观 · 经济学</span></div>
+      <h3><a href="https://mp.weixin.qq.com/s/6XaORCWQquTHYVC4ymXOxQ">破解AI时代的智力产能过剩<span class="ext">↗</span></a></h3>
+      <p class="take">作者的判断是机器智力的扩张已经跑在社会吸收能力前面，然后把闸门和破局路径一条条列了出来。</p>
+      <div class="sum">
+        <p>供给在猛涨：智能价格 2023—2025 年降了约 <b>1000 倍</b>，开源比同级闭源便宜约 90%；OpenRouter 周度 Token 消费到 113 万亿，是年初的 <b>20 倍</b>。</p>
+        <p>需求被四道闸门锁住：人一天只有 24 小时和有限注意力；金融、医疗的需求由真实业务触发，降价也变不出 9 倍诉讼；关键结论要人签字；物理交付、能源土地跟不上。</p>
+        <p>挤出效应很直白：AI 图片产量涨 136%，非 AI 图片产量掉 15%、活跃艺术家掉 29%，总销售额涨 82% 远追不上供给。</p>
+        <p>过剩还看不见：数字内容不会堆成仓库，只沉进搜索和推荐的长尾，表现为点击率归零；Token 调用量也量不出真实价值。</p>
+        <p>破局是把智力往外挪：进硬件新品类、进沙漠农业和低轨太空这类物理无人区、发展 FDE 现场服务，计价从按 Token 改成按任务和结果收。</p>
+      </div>
+      <div class="host">来源 · <a href="https://mp.weixin.qq.com/s/6XaORCWQquTHYVC4ymXOxQ">微信公众号</a></div>
+    </article>
+  </section>
+
+  <!-- 03 -->
+  <section id="c3">
+    <div class="sec-h"><span class="idx">03</span><h2>AI 应用怎么做</h2></div>
+    <p class="sec-p">两篇都来自 26 号，一篇骂「一句话生成」不给信息输入，一篇复盘后训练为什么训不出想要的东西。</p>
+
+    <article class="item">
+      <div class="item-top"><span class="no">05</span><span class="tag">AI 应用 · 产品设计</span></div>
+      <h3><a href="https://mp.weixin.qq.com/s/rpw-xsDLIT3Y5ciKdzXNiw">炒作狗才做「一句话生成」AI<span class="ext">↗</span></a></h3>
+      <p class="take">作者的话很直：没解决信息输入的「一句话生成」，干的还是<span class="hl">往互联网里灌噪音</span>的事。</p>
+      <div class="sum">
+        <p>他拿香农的信息论打底：信息是对不确定性的减少，一句话生成没有新输入，只能把存量内容拆开重拼，产出高噪音、低信息的东西。</p>
+        <p>他把互联网拆成信息输入、处理、分发三段，多数 AI 产品挤在处理段，天花板只是「Word 的一个插件」。</p>
+        <p>分水岭在「弱对弱」和「弱对强」：电商这类只看价格的行业，弱输入 AI 够用；播客、深度内容这种强信息行业，一句话生成只能产出垃圾。</p>
+        <p>他给的第一条路是财经，数据标准化，直接在 Wind、彭博这层信息层上叠一个生成层。</p>
+        <p>非财经领域靠递进式交互：先出草稿、用户给具体意见、AI 补新信息再出稿，把用户一次主动输出拆成多次被动回答。</p>
+      </div>
+      <div class="host">来源 · <a href="https://mp.weixin.qq.com/s/rpw-xsDLIT3Y5ciKdzXNiw">微信公众号</a></div>
+    </article>
+
+    <article class="item">
+      <div class="item-top"><span class="no">06</span><span class="tag">模型训练 · 后训练</span></div>
+      <h3><a href="https://mp.weixin.qq.com/s/kzf4br6kpt-rCwTuNCG3ng">AI应用后训练纯幽默<span class="ext">↗</span></a></h3>
+      <p class="take">一位前大厂产品经理复盘两次后训练：<span class="hl">创意模型没训出来，Agent 模型训出了副作用</span>。</p>
+      <div class="sum">
+        <p>受访者小泽做 Agent 时，内部基座号称超长上下文，实测 <b>30K</b> 就走不动，视觉也弱；换外部 SOTA 模型做 A/B，用户生命周期时长高出约 <b>4%</b>。</p>
+        <p>算法团队拒了写后端修 Bug 的苦活，选了「训个模型、老板也喜欢」的后训练，先做创意模型。</p>
+        <p>创意模型走强化学习双模型：A 当设计师出方案，B 当创意总监打分；卡在数据产能、标注水平和底模上限，没出惊艳效果。</p>
+        <p>Agent 后训练上线拿到正向 A/B，代价是一堆通识任务开始犯病、找不到原因；高阶用户因为输出分布被改而流失。</p>
+        <p>自研后训练模型的推理成本比同尺寸大众模型高一个数量级，账算不过来。</p>
+      </div>
+      <div class="host">来源 · <a href="https://mp.weixin.qq.com/s/kzf4br6kpt-rCwTuNCG3ng">微信公众号</a></div>
+    </article>
+  </section>
+
+  <!-- 04 -->
+  <section id="c4">
+    <div class="sec-h"><span class="idx">04</span><h2>安全与逆向</h2></div>
+    <p class="sec-p">两篇都在讲「把黑盒拆开」：一篇拆的是现代互联网的加密地基，一篇拆的是别人写好的软件。</p>
+
+    <article class="item">
+      <div class="item-top"><span class="no">07</span><span class="tag">安全 · 密码学</span></div>
+      <h3><a href="https://mp.weixin.qq.com/s/qx2dn3PstP3QRoDzRPaHEg">传 RSA 已被 OpenAI 与 Anthropic 攻破，互联网加密要变天了？<span class="ext">↗</span></a></h3>
+      <p class="take">一则传了十天的消息说，OpenAI 或 Anthropic 可能已经在经典计算机上用多项式时间破解大整数分解，<span class="hl">RSA 的地基悬了</span>。</p>
+      <div class="sum">
+        <p>消息源头是量子计算专家 Scott Aaronson 的博客和评论区爆料，他说判断来自多个可靠信源，还说 P ≠ NP 的证明「有生以来第一次觉得不远了」。</p>
+        <p>RSA 靠的是两个大素数相乘容易、反推很难；一旦有多项式时间的因式分解算法，公钥就能反推私钥，加密和数字签名一起失守。</p>
+        <p>过去三十年大家等的是造出足够强的量子计算机去跑 Shor 算法，现在 AI 可能绕过这道工程鸿沟，用现有硬件就算出来。</p>
+        <p>同期 Google 的 AI 科研系统 Cogentic 公开了六篇数学论文，三篇直接碰整数因式分解和离散对数；传闻本身还没坐实。</p>
+      </div>
+      <div class="host">来源 · <a href="https://mp.weixin.qq.com/s/qx2dn3PstP3QRoDzRPaHEg">微信公众号</a></div>
+    </article>
+
+    <article class="item">
+      <div class="item-top"><span class="no">08</span><span class="tag">逆向工程 · 开源项目</span></div>
+      <h3><a href="https://mp.weixin.qq.com/s/oqLURH_BAgIQfr7t6QG3bg">REA 靠边站，逆向圈又一新王诞生了<span class="ext">↗</span></a></h3>
+      <p class="take">一个叫 craft-anything 的开源项目，主打把任何网站、应用或软件的底层结构摸清，再照着重构一套原生版本。</p>
+      <div class="sum">
+        <p>它的定位是帮工程师搞懂手头的东西到底怎么跑起来的，再基于这份理解重新搭一套自己的版本。</p>
+        <p>用法很省事：把目标交给它、定好想用的技术栈，剩下的等结果。</p>
+        <p>笔记只摘了这几句介绍，具体能力和实际效果要看仓库。</p>
+      </div>
+      <div class="host">来源 · <a href="https://mp.weixin.qq.com/s/oqLURH_BAgIQfr7t6QG3bg">微信公众号</a></div>
+    </article>
+  </section>
+
+  <!-- 05 -->
+  <section id="c5">
+    <div class="sec-h"><span class="idx">05</span><h2>产品与公司</h2></div>
+    <p class="sec-p">三篇讲的是不同体量的生意：一个新 Agent 怎么做出来，一个订阅怎么算划不划算，一个老平台靠什么还在涨。</p>
+
+    <article class="item">
+      <div class="item-top"><span class="no">09</span><span class="tag">Agent · 产品复盘</span></div>
+      <h3><a href="https://mp.weixin.qq.com/s/7gtYAaNkQv6ANKjUwQnrKg">Grok Bot 产品负责人万字复盘：小团队如何一个月造出全球最火的 Personal Agent？<span class="ext">↗</span></a></h3>
+      <p class="take">Cursor 第 15 号员工 Roman Ugarte 带着几人的小团队，<span class="hl">一个月做出 Grok Bot 内部原型，再花三周公开发布</span>。</p>
+      <div class="sum">
+        <p>头一个月团队物理隔离在办公室一角、只开私密 Slack，屏蔽 6–12 个月的远期规划，只盯每日决策，从第一行代码做到能用的内部原型。</p>
+        <p>发布前做了 <b>200–300 次</b>一对一 Onboarding，每次约二十分钟，原则是今天遇到的卡点明天发布前必须修掉。</p>
+        <p>界面尽量少按钮：<b>99%</b> 的自动化是用户用一句自然语言直接告诉机器人建的，界面只留类似 Slack 的活跃圆点和渐进汇报。</p>
+        <p>用户自发把最顺手的 Bot 提成「幕僚长」，再由它给 5–10 个专职 Bot 分活；团队没主动推，等这种用法自己长出来才做引导。</p>
+        <p>他的打法是时间套利：预判 3–6 个月后模型会具备的能力，先用工程包装拉到现在交付，等模型原生支持就拆掉旧脚手架。</p>
+      </div>
+      <div class="host">来源 · <a href="https://mp.weixin.qq.com/s/7gtYAaNkQv6ANKjUwQnrKg">微信公众号</a></div>
+    </article>
+
+    <article class="item">
+      <div class="item-top"><span class="no">10</span><span class="tag">订阅 · 性价比</span></div>
+      <h3><a href="https://mp.weixin.qq.com/s/0Nyu3QmGzE0W3AI6DGQH0A">ChatGPT 即将到来的大更新，为何让老用户集体破防<span class="ext">↗</span></a></h3>
+      <p class="take">按文章估算，同样 20 美元档，Claude Opus 5.5 每月给的等效 API 价值约 <span class="hl">1178 美元</span>，ChatGPT 只有 211 美元。</p>
+      <div class="sum">
+        <p>在典型 Agent 负载下，20、100、200 三档里，Claude 会员拿到的等效 API 价值都超过 GPT-6.1 Sol 的 <b>5 倍</b>。</p>
+        <p>200 美元档，Claude Opus 5.5 的估算 Token 总量约为 GPT-6.1 Sol 的 <b>2.8 倍</b>。</p>
+        <p>到 GPT-6 Astra、Claude Fable 5.1 这些顶级旗舰上，两家的等效价值反而拉近了。</p>
+      </div>
+      <div class="host">来源 · <a href="https://mp.weixin.qq.com/s/0Nyu3QmGzE0W3AI6DGQH0A">微信公众号</a></div>
+    </article>
+
+    <article class="item">
+      <div class="item-top"><span class="no">11</span><span class="tag">内容平台 · 财报</span></div>
+      <h3><a href="https://mp.weixin.qq.com/s/C9E6Yx6mj_JU_EvkyuLjJw">17 岁的 B 站，还在狂飙<span class="ext">↗</span></a></h3>
+      <p class="take">B 站 Q3 财报里，AI 知识内容的消费时长同比涨 <span class="hl">108%</span>，日均使用时长第一次冲破两小时。</p>
+      <div class="sum">
+        <p>内容消费时长同比：音乐涨 25%，亲子教育涨 47%，AI 知识内容涨 108%。</p>
+        <p>创作者端：日活创作者同比涨 10%，UP 主日均投稿涨 36%，千粉以上创作者涨超 25%，UP 主人均收入涨 25%。</p>
+        <p>日均使用时长 <b>121 分钟</b>创历史新高，用户总时长同比涨 14%，大会员 12 个月留存率连续十年在 80% 以上。</p>
+        <p>陈睿把增长归到求知欲和长期信任：好内容引来用户，弹幕、评论和硬币给反馈，获得感再推 UP 主继续做。</p>
+      </div>
+      <div class="host">来源 · <a href="https://mp.weixin.qq.com/s/C9E6Yx6mj_JU_EvkyuLjJw">微信公众号</a></div>
+    </article>
+  </section>
+
+  <!-- 06 -->
+  <section id="c6">
+    <div class="sec-h"><span class="idx">06</span><h2>硬件与小工具</h2></div>
+    <p class="sec-p">一个想把感知技术塞进宠物项圈，一个想把文章和报表直接变成视频，都是往具体场景里落。</p>
+
+    <article class="item">
+      <div class="item-top"><span class="no">12</span><span class="tag">硬件 · 宠物</span></div>
+      <h3><a href="https://mp.weixin.qq.com/s/Zgmp4nMYLtH_8jod94m5mw">千一至感种子轮融资超千万，国家重点实验室技术落地北美宠物消费市场<span class="ext">↗</span></a></h3>
+      <p class="take">千一至感拿了超千万元种子轮，把高校的电磁感知技术做成宠物项圈，主攻<span class="hl">北美养狗家庭</span>。</p>
+      <div class="sum">
+        <p>这轮由水木创投领投、全球健康产业创新中心跟投；首款智能项圈 Kinsora One 已到量产后期，准备去 2027 年美国 CES。</p>
+        <p>现有宠物项圈大多只做 GPS、电子围栏和活动追踪，健康这块基本空着：狗的浓密毛发让 ECG 和 PPG 都难用上。</p>
+        <p>团队翻了近十年超 <b>100 万条</b>养宠社区讨论、问了 <b>1300 位</b>美国宠物主，发现需求正从「防丢」往「看健康」走。</p>
+        <p>美国宠物犬约 <b>8890 万只</b>，2025 年宠物行业支出 <b>1580 亿美元</b>；它走硬件加软件订阅，先做品牌独立站。</p>
+      </div>
+      <div class="host">来源 · <a href="https://mp.weixin.qq.com/s/Zgmp4nMYLtH_8jod94m5mw">微信公众号</a></div>
+    </article>
+
+    <article class="item">
+      <div class="item-top"><span class="no">13</span><span class="tag">工具 · 视频生成</span></div>
+      <h3><a href="https://mp.weixin.qq.com/s/B6R_K20xc6gEVvCljove0A">用 RunningHub 搓了一个 Loop Transformer 视频，效果不输 Opus 5.5<span class="ext">↗</span></a></h3>
+      <p class="take">RunningHub 里的视频 Agent「Motion」，能把文章、报表、产品页直接做成视频。</p>
+      <div class="sum">
+        <p>官方给的入口在主站 Banner、RHTV 画布和 Runow 里，也能用直达链接打开。</p>
+        <p>文中推荐选「小蓝人进阶模式」，说是性价比高。</p>
+        <p>这篇带明显的推广口吻，效果和用法建议自己上手试过再判断。</p>
+      </div>
+      <div class="host">来源 · <a href="https://mp.weixin.qq.com/s/B6R_K20xc6gEVvCljove0A">微信公众号</a></div>
+    </article>
+  </section>
+
+  <!-- 07 -->
+  <section id="c7">
+    <div class="sec-h"><span class="idx">07</span><h2>认知与习惯</h2></div>
+    <p class="sec-p">最后两篇偏杂乱：一份关于 AI 时代的认知清单，一个每天早上一小时的深度工作习惯。</p>
+
+    <article class="item">
+      <div class="item-top"><span class="no">14</span><span class="tag">认知 · 播客</span></div>
+      <h3><a href="https://x.com/op7418/status/2121483517662306392">让你的 AI Agent 听过每一期 Next Token<span class="ext">↗</span></a></h3>
+      <p class="take">有人把播客 Next Token 做成 skill，问 AI 相关问题时，它能引四位主理人的观点并带上时间戳。</p>
+      <div class="sum">
+        <p>项目在 GitHub 上开源，装好之后问 AI 相关的问题，它会引节目里的原话，附 B 站、YouTube 的时间戳，点开就从那句话开始看。</p>
+        <p>作者用 Gemini 4 Carbon 把过去九期压成 30 条认知，比如「Token 就是新货币」「AI 没有泡沫，只有供给不足」。</p>
+        <p>还有几条挺扎人：「只要 AI 把起跑线拉到六十分，六十分就是零分」「一句话就能搞定的事，凭什么算你的壁垒」。</p>
+        <p>另外两句是关于注意力的：「软件上的按钮越少，离 AGI 越近」「今天最稀缺的是注意力，开源唯一的商业价值就是流量入口」。</p>
+      </div>
+      <div class="host">来源 · <a href="https://x.com/op7418/status/2121483517662306392">X</a></div>
+    </article>
+
+    <article class="item">
+      <div class="item-top"><span class="no">15</span><span class="tag">效率 · 深度工作</span></div>
+      <h3><a href="https://x.com/thedankoe/status/2125643815122002300">改变人生的深度工作法：<span class="hl">每天清晨忙一小时</span><span class="ext">↗</span></a></h3>
+      <p class="take">Dan Koe 的账是：每天早上拿一小时做最想推进的那件事，坚持半年到一年，能攒出最多 <span class="hl">365 小时</span>的有效产出。</p>
+      <div class="sum">
+        <p>他的战绩：每天只干 2–4 小时，靠这点时间攒下近 <b>500 万</b>粉丝，个人品牌营收约 <b>1000 万美元</b>，出了 2 本书、另 2 本在写，全程没用 AI 代写。</p>
+        <p>做法很简单：清晨头脑最清醒、干扰最少时，拿 1 小时压在最能推动理想生活的那件事上，连做 6–12 个月。</p>
+        <p>他自己戳破这个数字：散步、阅读、思考、睡眠都在给写作供燃料，创作者算下来其实 24 小时都在工作。</p>
+        <p>他借亚里士多德和塞涅卡讲地位反转：忙在历史上是底层的烙印，过去一百年变成荣誉勋章；AI 时代会再翻一次，能腾出时间思考、创造反而成了高地位标志。</p>
+        <p>他看不惯朝九晚五那套：技能到顶就开始划水、变机械，人没了成长空间就用低级娱乐麻痹自己；他给的路子是找一条扎根深层兴趣、成长空间几乎没边的「终身事业」。</p>
+      </div>
+      <div class="host">来源 · <a href="https://x.com/thedankoe/status/2125643815122002300">X</a></div>
+    </article>
+  </section>
+
+  <footer>
+    <b>说明</b>　内容来自 <b>docs/笔记/11月26日-阅读</b> 与 <b>11月27日-阅读</b>，两天合成一页。每篇都按我摘下的部分压成一句结论加几条要点，没补外部资料；标题和链接都是原文的。Grok Bot 那篇在笔记里出现了两次、指向同一链接，合成一条；「大一统理论」那篇只摘了开头，就按记下的部分写，没记的地方不猜。RunningHub 那篇带推广口吻，已在文里标出。
+  </footer>
+
+</div>
+</body>
+</html>

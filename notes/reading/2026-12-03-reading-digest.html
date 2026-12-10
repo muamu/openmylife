@@ -1,0 +1,241 @@
+<!--
+date: 2026-12-03
+tags: [阅读, 每日速览, Agent, 产业]
+visibility: public
+note: 独立单页 HTML 源文件；站点发布版见 https://openmylife.xyz/articles/reading/2026-12-03-reading-digest.html；正文为他人文章的压缩转述，第三方内容不纳入 CC BY。
+-->
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="color-scheme" content="light">
+<title>45-12·3 阅读分享</title>
+<style>
+  :root{
+    --ink:#16181b; --ink2:#39424c; --muted:#69707a; --faint:#969ea8;
+    --line:#e5e8ec; --line-strong:#c3cdd8; --rail:#eef1f4;
+    --bg:#ffffff; --soft:#f7f8f9;
+    --accent:#1a4d44; --accent-soft:#e8f0ed;
+    --mark:#ad4726;
+    --hl-title:#0c6a55; --hl-title-bg:#d8ebe4;
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+  body{
+    margin:0;background:var(--bg);color:var(--ink);
+    font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+    font-size:16px;line-height:1.75;overflow-x:hidden;
+    -webkit-font-smoothing:antialiased;
+  }
+  .wrap{max-width:780px;margin:0 auto;padding:28px 18px 64px}
+  @media (min-width:700px){ .wrap{padding:56px 30px 100px} }
+  a{color:inherit;text-decoration:none}
+
+  .kicker{
+    font-size:11.5px;letter-spacing:.18em;text-transform:uppercase;
+    color:var(--accent);font-weight:700;margin:0 0 14px
+  }
+  h1{
+    font-size:clamp(30px,8.8vw,48px);line-height:1.14;letter-spacing:-.03em;
+    margin:0 0 16px;font-weight:800
+  }
+  h1 em{font-style:normal;color:var(--accent)}
+  .lede{color:var(--ink2);font-size:16px;line-height:1.78;margin:0 0 22px;max-width:50ch}
+  .meta{
+    display:flex;flex-wrap:wrap;gap:6px 16px;font-size:12.5px;color:var(--muted);
+    padding-top:15px;border-top:1px solid var(--line)
+  }
+  .meta b{color:var(--ink);font-weight:600}
+
+  .toc{margin:30px 0 6px}
+  .toc-h{
+    font-size:11.5px;letter-spacing:.14em;color:var(--faint);
+    font-weight:700;text-transform:uppercase;margin:0 0 10px
+  }
+  .toc-grid{display:grid;grid-template-columns:1fr;gap:1px;background:var(--line);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+  @media (min-width:620px){ .toc-grid{grid-template-columns:repeat(2,1fr)} }
+  .toc-item{
+    background:var(--bg);padding:11px 13px;display:flex;align-items:center;justify-content:space-between;
+    gap:10px;font-size:14px;transition:background .15s
+  }
+  .toc-item:hover{background:var(--soft)}
+  .toc-item .nm{font-weight:600;letter-spacing:-.01em}
+  .toc-item .ct{font-size:11.5px;color:var(--faint);font-variant-numeric:tabular-nums;flex:none}
+
+  section{margin-top:52px;scroll-margin-top:20px}
+  .sec-h{display:flex;align-items:baseline;gap:10px;margin:0 0 8px}
+  .sec-h .idx{
+    font-size:11.5px;font-weight:800;color:var(--accent);background:var(--accent-soft);
+    border-radius:5px;padding:2.5px 7px;letter-spacing:.04em;flex:none
+  }
+  h2{font-size:22px;line-height:1.32;margin:0;font-weight:780;letter-spacing:-.025em}
+  @media (min-width:700px){ h2{font-size:27px} }
+  .sec-p{color:var(--muted);font-size:13.5px;line-height:1.7;margin:8px 0 24px;max-width:48ch}
+
+  article.item{padding:26px 0 28px;border-top:1px solid var(--line)}
+  article.item:first-of-type{border-top:0;padding-top:2px}
+  .item-top{display:flex;align-items:center;gap:9px;margin-bottom:9px}
+  .no{
+    font-size:12px;font-weight:800;color:var(--faint);font-variant-numeric:tabular-nums;
+    letter-spacing:.06em
+  }
+  .tag{
+    font-size:11px;font-weight:600;color:var(--accent);background:var(--accent-soft);
+    border-radius:4px;padding:1.5px 6px;letter-spacing:.02em
+  }
+  h3{
+    font-size:clamp(21px,5.4vw,26px);line-height:1.36;margin:0 0 12px;font-weight:780;
+    letter-spacing:-.028em
+  }
+  @media (min-width:700px){ h3{font-size:27px} }
+  h3 a{border-bottom:1px solid transparent;transition:border-color .15s}
+  h3 a:hover{border-color:var(--line-strong)}
+  h3 .ext{font-size:.55em;color:var(--faint);font-weight:400;margin-left:6px;vertical-align:.14em}
+  h3 .hl{
+    color:var(--hl-title);
+    background:linear-gradient(180deg,transparent 60%,var(--hl-title-bg) 60%);
+    padding:0 3px;border-radius:3px
+  }
+
+  .take{
+    font-size:17px;font-weight:700;color:var(--accent);line-height:1.62;
+    margin:0 0 14px;letter-spacing:-.015em
+  }
+  .take .hl{color:var(--mark)}
+
+  .sum{border-left:2px solid var(--rail);padding-left:15px;margin:0}
+  @media (min-width:700px){ .sum{padding-left:18px} }
+  .sum p{margin:0 0 11px;color:var(--ink2);font-size:15.5px;line-height:1.76}
+  .sum p:last-child{margin-bottom:0}
+  .sum b{color:var(--ink);font-weight:700}
+  .sum .hl{color:var(--mark);font-weight:700}
+  .sum code{
+    font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:.88em;
+    background:var(--soft);border:1px solid var(--line);border-radius:4px;padding:1px 5px;color:var(--ink)
+  }
+  .host{
+    margin-top:13px;font-size:11.5px;color:var(--faint);
+    display:flex;align-items:center;gap:6px;flex-wrap:wrap
+  }
+  .host a{border-bottom:1px dotted var(--line-strong)}
+  .host a:hover{color:var(--accent);border-color:var(--accent)}
+
+  footer{margin-top:46px;padding-top:16px;border-top:1px solid var(--line);font-size:12.5px;color:var(--faint);line-height:1.75}
+  footer b{color:var(--muted);font-weight:600}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <p class="kicker">Reading Digest · 12 / 03</p>
+  <h1>12 月 3 日，阅读分享</h1>
+  <p class="lede">今日阅读：两篇讲大厂怎么布智能体的局，两篇聊 AI 把人挤到哪一步，还有一篇是短剧时代的 IP 生意。</p>
+  <div class="meta">
+    <span>来源 <b>12月3日-阅读</b></span>
+    <span>原文 <b>5 篇</b></span>
+    <span>分组 <b>3 类</b></span>
+    <span>速览 <b>约 3 分钟</b></span>
+  </div>
+
+  <div class="toc">
+    <p class="toc-h">本期目录</p>
+    <div class="toc-grid">
+      <a class="toc-item" href="#c1"><span class="nm">01 大厂怎么布智能体的局</span><span class="ct">2 篇</span></a>
+      <a class="toc-item" href="#c2"><span class="nm">02 AI 与人的能力边界</span><span class="ct">2 篇</span></a>
+      <a class="toc-item" href="#c3"><span class="nm">03 短剧与 IP 生意</span><span class="ct">1 篇</span></a>
+    </div>
+  </div>
+
+  <!-- 01 -->
+  <section id="c1">
+    <div class="sec-h"><span class="idx">01</span><h2>大厂怎么布智能体的局</h2></div>
+    <p class="sec-p">一家在补齐智能体从数据到底座的全套零件，一家在讲跨产品 Personal Agent 的长线打算。</p>
+
+    <article class="item">
+      <div class="item-top"><span class="no">01</span><span class="tag">AWS · 智能体底座</span></div>
+      <h3><a href="https://mp.weixin.qq.com/s/PbYcm3co4h-y6mSYPnAW4Q">亚马逊爆更智能体全家桶！新模型、新芯片都来了，五大中国模型上桌<span class="ext">↗</span></a></h3>
+      <p class="take">亚马逊在 re:Invent 上把智能体要用的整套零件补齐了：数据底座、运行时、可信框架和办公空间，都朝「给智能体用」这个方向改。</p>
+      <div class="sum">
+        <p>AWS 总结出智能体要的数据底座有四个条件：查询方式统一、毫秒级响应、Token 和查询成本可控、读得懂企业数据。</p>
+        <p>PyPI 的数据显示，DuckDB 月下载量已经超过 <b>1 亿次</b>，反超 Spark，成了智能体做数据分析的主力引擎之一。</p>
+        <p>AgentCore 自带安全运行时、记忆和网关，能管工具调用、对接其他系统、配置策略；AWS 说客户最近三个月部署的智能体数量，是之前九个月总和的两倍。</p>
+        <p>「深度可信」框架分四层：界定范围、识别信息、约束边界、持续观测，回答的是哪个智能体干了什么、能不能追到具体的人。</p>
+        <p>团队协作这边出了 Shared Kiro Crew，一个人纠正过 Agent 的地方会变成全队可用的 Skill；Quick 能直接建文档、表格、幻灯片并多人协同，Marketplace 上已有 <b>6000 多种</b>智能体和工具。</p>
+      </div>
+      <div class="host">来源 · <a href="https://mp.weixin.qq.com/s/PbYcm3co4h-y6mSYPnAW4Q">微信公众号</a></div>
+    </article>
+
+    <article class="item">
+      <div class="item-top"><span class="no">02</span><span class="tag">谷歌 · Agent 战略</span></div>
+      <h3><a href="https://mp.weixin.qq.com/s/n4ntDXqHgMYPxkrtUJgRBQ">深度｜谷歌CEO万字访谈：跨产品 Personal Agent 将统一谷歌全家桶体验，RSI 还很遥远<span class="ext">↗</span></a></h3>
+      <p class="take">皮查伊说谷歌要做的是一个跨产品的 Personal Agent，把全家桶串成一套体验；完全不需要人参与的 RSI，眼下还远。</p>
+      <div class="sum">
+        <p>皮查伊把 RSI（递归自我改进）看成一整条很长的技术连续体，离「模型自己升级自己、人彻底退出」还有相当距离。</p>
+        <p>变现的逻辑他讲得很直白：先把产品做到几十亿人高频使用，钱自然会来，未来 Agent 之间撮合交易、按分成结算也算在里面。</p>
+        <p>太空数据中心已经推了两三年，想法是在太阳同步轨道上 24 小时晒太阳拿电，眼下在推进把 TPU 送上太空跑通 Hello World。</p>
+        <p>持续学习、合成数据、更高效的底层架构是几条并行的探索线，做出阶段性成果就随时喂回主线模型。</p>
+      </div>
+      <div class="host">来源 · <a href="https://mp.weixin.qq.com/s/n4ntDXqHgMYPxkrtUJgRBQ">微信公众号</a></div>
+    </article>
+  </section>
+
+  <!-- 02 -->
+  <section id="c2">
+    <div class="sec-h"><span class="idx">02</span><h2>AI 与人的能力边界</h2></div>
+    <p class="sec-p">两篇都在问同一件事：机器接走一批活之后，人还剩下什么值钱的。</p>
+
+    <article class="item">
+      <div class="item-top"><span class="no">03</span><span class="tag">AI · 能力边界</span></div>
+      <h3><a href="https://mp.weixin.qq.com/s/bSQyMcbh-Br4d5teEEp2Xw">跳出「图灵陷阱」<span class="ext">↗</span></a></h3>
+      <p class="take">作者提醒别老拿「像不像人」当尺子，人跟机器的长处本来就错开，硬比只会把技术做窄。</p>
+      <div class="sum">
+        <p>人类强在几百万年进化攒下的直觉和具身本事：哄婴儿、在乱树林里穿行、从灌木里挑最熟的蓝莓，机器现在做这些还很吃力。</p>
+        <p>机器强在另一头：看 X 光片、在硅片上刻几百万个晶体管、扫几十亿网页挑出高相关内容。</p>
+        <p>医生、教师、记者、管理者干的活都不止识别影像、给标准答案、整理资料、做预测，还包含定目标、判断情境、担责任和复杂的人际互动。</p>
+        <p>作者主张重新分工：计算和执行交给机器，高价值、要担责的环节留给人，别把人的工作切碎了往机器里塞。</p>
+      </div>
+      <div class="host">来源 · <a href="https://mp.weixin.qq.com/s/bSQyMcbh-Br4d5teEEp2Xw">微信公众号</a></div>
+    </article>
+
+    <article class="item">
+      <div class="item-top"><span class="no">04</span><span class="tag">数学 · AI</span></div>
+      <h3><a href="https://mp.weixin.qq.com/s/9FK58xkGWq9szD6KRBx5xg">一个年轻数学家的自白：瘫坐、投怀、反击，人类还剩什么？<span class="ext">↗</span></a></h3>
+      <p class="take">一位年轻数学家用 taste 解释人还剩下什么：雾里知道哪个方向有陆地，这种直觉正好是 AI 还没学会提的那类问题。</p>
+      <div class="sum">
+        <p>他说黎曼要是活到今天，看到 AI 能飞快验证猜想、反推直觉，大概会激动得睡不着，从技术细节里解放出来去引领方向。</p>
+        <p>taste 指的是在混沌、没有参照的时候，靠多年积累判断该往哪走；像老水手凭一点星象和洋流波动就知道陆地在哪。</p>
+        <p>他还开了个玩笑：数学 PhD 毕业前不该碰 ChatGPT。taste 得靠亲手做琐碎技术活养出来，不弄脏手就长不出判断力；而 AI 恰恰提不出有 taste 的问题，这类事情奖励稀疏，人自己都说不清，训练数据也难找。</p>
+        <p>现在 arXiv 上微分几何的论文从每天一二十篇涨到五六十篇，他和陶哲轩都觉得以论文为中心的学术圈到了崩塌边缘。</p>
+        <p>他猜以后多数数学家的活是当「神谕的翻译家」：前 1% 的人带着 AI 提问题，剩下的人负责把 AI 造出来的东西读懂、讲给学生。</p>
+      </div>
+      <div class="host">来源 · <a href="https://mp.weixin.qq.com/s/9FK58xkGWq9szD6KRBx5xg">微信公众号</a></div>
+    </article>
+  </section>
+
+  <!-- 03 -->
+  <section id="c3">
+    <div class="sec-h"><span class="idx">03</span><h2>短剧与 IP 生意</h2></div>
+    <p class="sec-p">一篇聊短剧这门生意的赌注结构，顺手解释阅文为什么端着金饭碗还吃不饱。</p>
+
+    <article class="item">
+      <div class="item-top"><span class="no">05</span><span class="tag">内容 · 短剧</span></div>
+      <h3><a href="https://mp.weixin.qq.com/s/ExxJ9KUM0AgUK4Dh-zntvA">大短剧时代，手握IP的阅文怎么拿着金饭碗要饭？<span class="ext">↗</span></a></h3>
+      <p class="take">阅文手里攥着一堆好 IP，短剧这波却赌不起：爆款照样要前置投入，赌输一个就少一个。</p>
+      <div class="sum">
+        <p>短剧博爆款跟阅文以前通过新丽传媒做精品剧，路数差不多，都要先砸前置成本，结果也没法保证。</p>
+        <p>差别在赌注大小：一个像村口麻将馆的小赌，一个像澳门赌桌上的豪赌。</p>
+        <p>优质 IP 就那么多，赌一个少一个，赌输的隐性成本不低，所以阅文没法像别人那样放开手去赌。</p>
+        <p>手里这些 IP 一直处于「价值很大、兑现很难」的状态，像捧着纯金饭碗却只能用来要饭。</p>
+      </div>
+      <div class="host">来源 · <a href="https://mp.weixin.qq.com/s/ExxJ9KUM0AgUK4Dh-zntvA">微信公众号</a></div>
+    </article>
+  </section>
+
+  <footer>
+    <b>说明</b>　内容来自 <b>docs/笔记/12月3日-阅读</b>。每篇按笔记里摘下的部分压成一句结论加几条要点，没补外部资料；标题和链接都是原文的。亚马逊那篇原文很长，这里只取了数据底座、AgentCore、可信框架和办公协作几块。
+  </footer>
+
+</div>
+</body>
+</html>

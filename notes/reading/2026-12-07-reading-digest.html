@@ -1,0 +1,265 @@
+<!--
+date: 2026-12-07
+tags: [阅读, 每日速览, Agent, 产品]
+visibility: public
+note: 独立单页 HTML 源文件；站点发布版见 https://openmylife.xyz/articles/reading/2026-12-07-reading-digest.html；正文为他人文章的压缩转述，第三方内容不纳入 CC BY。
+-->
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="color-scheme" content="light">
+<title>46-12·7 阅读分享</title>
+<style>
+  :root{
+    --ink:#16181b; --ink2:#39424c; --muted:#69707a; --faint:#969ea8;
+    --line:#e5e8ec; --line-strong:#c3cdd8; --rail:#eef1f4;
+    --bg:#ffffff; --soft:#f7f8f9;
+    --accent:#1a4d44; --accent-soft:#e8f0ed;
+    --mark:#ad4726;
+    --hl-title:#0c6a55; --hl-title-bg:#d8ebe4;
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+  body{
+    margin:0;background:var(--bg);color:var(--ink);
+    font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+    font-size:16px;line-height:1.75;overflow-x:hidden;
+    -webkit-font-smoothing:antialiased;
+  }
+  .wrap{max-width:780px;margin:0 auto;padding:28px 18px 64px}
+  @media (min-width:700px){ .wrap{padding:56px 30px 100px} }
+  a{color:inherit;text-decoration:none}
+
+  .kicker{
+    font-size:11.5px;letter-spacing:.18em;text-transform:uppercase;
+    color:var(--accent);font-weight:700;margin:0 0 14px
+  }
+  h1{
+    font-size:clamp(30px,8.8vw,48px);line-height:1.14;letter-spacing:-.03em;
+    margin:0 0 16px;font-weight:800
+  }
+  h1 em{font-style:normal;color:var(--accent)}
+  .lede{color:var(--ink2);font-size:16px;line-height:1.78;margin:0 0 22px;max-width:50ch}
+  .meta{
+    display:flex;flex-wrap:wrap;gap:6px 16px;font-size:12.5px;color:var(--muted);
+    padding-top:15px;border-top:1px solid var(--line)
+  }
+  .meta b{color:var(--ink);font-weight:600}
+
+  .toc{margin:30px 0 6px}
+  .toc-h{
+    font-size:11.5px;letter-spacing:.14em;color:var(--faint);
+    font-weight:700;text-transform:uppercase;margin:0 0 10px
+  }
+  .toc-grid{display:grid;grid-template-columns:1fr;gap:1px;background:var(--line);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+  @media (min-width:620px){ .toc-grid{grid-template-columns:repeat(2,1fr)} }
+  .toc-item{
+    background:var(--bg);padding:11px 13px;display:flex;align-items:center;justify-content:space-between;
+    gap:10px;font-size:14px;transition:background .15s
+  }
+  .toc-item:hover{background:var(--soft)}
+  .toc-item .nm{font-weight:600;letter-spacing:-.01em}
+  .toc-item .ct{font-size:11.5px;color:var(--faint);font-variant-numeric:tabular-nums;flex:none}
+
+  section{margin-top:52px;scroll-margin-top:20px}
+  .sec-h{display:flex;align-items:baseline;gap:10px;margin:0 0 8px}
+  .sec-h .idx{
+    font-size:11.5px;font-weight:800;color:var(--accent);background:var(--accent-soft);
+    border-radius:5px;padding:2.5px 7px;letter-spacing:.04em;flex:none
+  }
+  h2{font-size:22px;line-height:1.32;margin:0;font-weight:780;letter-spacing:-.025em}
+  @media (min-width:700px){ h2{font-size:27px} }
+  .sec-p{color:var(--muted);font-size:13.5px;line-height:1.7;margin:8px 0 24px;max-width:48ch}
+
+  article.item{padding:26px 0 28px;border-top:1px solid var(--line)}
+  article.item:first-of-type{border-top:0;padding-top:2px}
+  .item-top{display:flex;align-items:center;gap:9px;margin-bottom:9px}
+  .no{
+    font-size:12px;font-weight:800;color:var(--faint);font-variant-numeric:tabular-nums;
+    letter-spacing:.06em
+  }
+  .tag{
+    font-size:11px;font-weight:600;color:var(--accent);background:var(--accent-soft);
+    border-radius:4px;padding:1.5px 6px;letter-spacing:.02em
+  }
+  h3{
+    font-size:clamp(21px,5.4vw,26px);line-height:1.36;margin:0 0 12px;font-weight:780;
+    letter-spacing:-.028em
+  }
+  @media (min-width:700px){ h3{font-size:27px} }
+  h3 a{border-bottom:1px solid transparent;transition:border-color .15s}
+  h3 a:hover{border-color:var(--line-strong)}
+  h3 .ext{font-size:.55em;color:var(--faint);font-weight:400;margin-left:6px;vertical-align:.14em}
+  h3 .hl{
+    color:var(--hl-title);
+    background:linear-gradient(180deg,transparent 60%,var(--hl-title-bg) 60%);
+    padding:0 3px;border-radius:3px
+  }
+
+  .take{
+    font-size:17px;font-weight:700;color:var(--accent);line-height:1.62;
+    margin:0 0 14px;letter-spacing:-.015em
+  }
+  .take .hl{color:var(--mark)}
+
+  .sum{border-left:2px solid var(--rail);padding-left:15px;margin:0}
+  @media (min-width:700px){ .sum{padding-left:18px} }
+  .sum p{margin:0 0 11px;color:var(--ink2);font-size:15.5px;line-height:1.76}
+  .sum p:last-child{margin-bottom:0}
+  .sum b{color:var(--ink);font-weight:700}
+  .sum .hl{color:var(--mark);font-weight:700}
+  .sum code{
+    font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:.88em;
+    background:var(--soft);border:1px solid var(--line);border-radius:4px;padding:1px 5px;color:var(--ink)
+  }
+  .host{
+    margin-top:13px;font-size:11.5px;color:var(--faint);
+    display:flex;align-items:center;gap:6px;flex-wrap:wrap
+  }
+  .host a{border-bottom:1px dotted var(--line-strong)}
+  .host a:hover{color:var(--accent);border-color:var(--accent)}
+
+  footer{margin-top:46px;padding-top:16px;border-top:1px solid var(--line);font-size:12.5px;color:var(--faint);line-height:1.75}
+  footer b{color:var(--muted);font-weight:600}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <p class="kicker">Reading Digest · 12 / 07</p>
+  <h1>12 月 7 日，阅读分享</h1>
+  <p class="lede">今日阅读：AI 陪伴赛道在苹果下架潮里重开，两位创业者聊个人助理怎么做，两篇讲模型研究的前沿判断，还有一篇把找对象外包给了 AI。</p>
+  <div class="meta">
+    <span>来源 <b>12月7日-阅读</b></span>
+    <span>原文 <b>6 篇</b></span>
+    <span>分组 <b>4 类</b></span>
+    <span>速览 <b>约 4 分钟</b></span>
+  </div>
+
+  <div class="toc">
+    <p class="toc-h">本期目录</p>
+    <div class="toc-grid">
+      <a class="toc-item" href="#c1"><span class="nm">01 AI 陪伴赛道重开</span><span class="ct">1 篇</span></a>
+      <a class="toc-item" href="#c2"><span class="nm">02 做个人助理的人怎么想</span><span class="ct">2 篇</span></a>
+      <a class="toc-item" href="#c3"><span class="nm">03 模型研究的前沿判断</span><span class="ct">2 篇</span></a>
+      <a class="toc-item" href="#c4"><span class="nm">04 把找对象交给 AI</span><span class="ct">1 篇</span></a>
+    </div>
+  </div>
+
+  <!-- 01 -->
+  <section id="c1">
+    <div class="sec-h"><span class="idx">01</span><h2>AI 陪伴赛道重开</h2></div>
+    <p class="sec-p">苹果一轮下架把头部的产品清出商店，赛道没凉，接棒的人已经在排队。</p>
+
+    <article class="item">
+      <div class="item-top"><span class="no">01</span><span class="tag">赛道 · AI 陪伴</span></div>
+      <h3><a href="https://mp.weixin.qq.com/s/lIkeMdbwW3CsV3p1Nk35CQ">AI<span class="hl">陪伴产品</span>集体重开<span class="ext">↗</span></a></h3>
+      <p class="take">2026 年 11 月苹果一次下架，把头部的 AI 陪伴应用清出 App Store；赛道没凉，反而挤进上百个准备接棒的团队。</p>
+      <div class="sum">
+        <p>一个月里，Tipsy、Zeta、Talkie、Polybuzz、CHAI、Fizzz 等头部产品陆续从 App Store 下架。Tipsy 下架前 ARR 已经超过 <b>3 亿美元</b>。</p>
+        <p>导火索是苹果 11 月新规：约会交友和恋爱关系类应用必须 18+，而 Tipsy、Zeta 此前只有 13+。`Roleplay` 成了提审敏感词，封面素材也在集体整改，男主角一律穿上了高领毛衣。</p>
+        <p>接棒的人不少：作业帮的马甲包 Crushie AI 今年收入接近 <b>千万美元</b>，SLG 出身的海艺做了 SeaHaze 大举买量，国内还有上百个团队准备进场。</p>
+        <p>产品形态在换代，从「和纸片人谈恋爱」往「穿书、跑团」走。模型记忆到了几千轮，界面里开始加数值系统和场景地图。</p>
+        <p>韩国 wrtn 的 OOC 是标杆，2026 年 10 月 ARR 破 <b>6000 万美元</b>。它用单部约 500 美元的价格买断创作者作品，做成了番茄爽文的 AI 互动版。</p>
+      </div>
+      <div class="host">来源 · <a href="https://mp.weixin.qq.com/s/lIkeMdbwW3CsV3p1Nk35CQ">微信公众号</a></div>
+    </article>
+  </section>
+
+  <!-- 02 -->
+  <section id="c2">
+    <div class="sec-h"><span class="idx">02</span><h2>做个人助理的人怎么想</h2></div>
+    <p class="sec-p">两位创始人聊同一件事：个人助理这类产品，哪些地方得自己重做，哪些地方要忍住不插手。</p>
+
+    <article class="item">
+      <div class="item-top"><span class="no">02</span><span class="tag">创业 · Personal AI</span></div>
+      <h3><a href="https://mp.weixin.qq.com/s/bZP8rKBWMD8yIxPV77kC9Q">对话齐俊元：大厂都在做的 Personal AI，创业公司还有「两线生机」<span class="ext">↗</span></a></h3>
+      <p class="take">Today AI 创始人齐俊元说，Personal AI 还没到最终形态，创业公司靠「改得比别人早」和「保持中立」还有机会。</p>
+      <div class="sum">
+        <p>Personal AI 会变成入口级产品，可今天的 Today 连他自己都不满意。别人能抄此刻的样子，往后每次变化谁做得更好更早，谁就能领跑。</p>
+        <p>这方向太重要，不会有人放弃争夺，大厂也不接受一家通吃。中立的创业公司反倒能当整个生态的共同伙伴。</p>
+        <p>光做 Agent 不够，交互、执行、记忆三个 Harness 都得重做。往下要有可靠又便宜的云上基础设施，再往下得为个人助理专门重训模型。</p>
+        <p>国内环境不够 Agent-friendly，只能靠 Browser Use、Phone Use、打电话、MCP 一层层去连现实世界。数据认真标、评测认真做，这些苦活本身就是竞争力。</p>
+        <p>他给 2027 年定了三件事：交互能看能听、长程任务真的交付结果、跟硬件打通。</p>
+      </div>
+      <div class="host">来源 · <a href="https://mp.weixin.qq.com/s/bZP8rKBWMD8yIxPV77kC9Q">微信公众号</a></div>
+    </article>
+
+    <article class="item">
+      <div class="item-top"><span class="no">03</span><span class="tag">创业 · AI 产品</span></div>
+      <h3><a href="https://mp.weixin.qq.com/s/1WzEJWSvMaXp2W2GSBLekQ">对话 Manus 张涛：做 AI 产品要学会放手，<span class="hl">放手越多</span>，智能越强<span class="ext">↗</span></a></h3>
+      <p class="take">Manus 联合创始人张涛说，做 AI 产品要克制住把流程写死的冲动，放手越多，模型能长出来的智能越强。</p>
+      <div class="sum">
+        <p>Manus 拆成两条线：Manus 2.0 面向不懂技术的 Business 用户，Cue 面向个人生活。两者的上下文管理和 Harness 逻辑完全不同，硬融会互相拖累。</p>
+        <p>2024 年团队花了 7 个月、近一半研发资源做 AI 浏览器，内测时 10 个人里 8 个先问 Chrome 功能在哪，最后砍掉，免得再耗 3 到 6 个月。</p>
+        <p>官网 42 个 showcase 背后一条 Workflow 都没有，全交给模型自己规划。Claude Sonnet 3.7 发布时 Harness 没改一行代码，之前调不通的 case 全好了。</p>
+        <p>他说「套壳」这词是国内缺自信，同一套工程硅谷叫 Harness、叫 FDE。早年的 Monica 被骂得更凶，照样活得不错。</p>
+        <p>12 月 Ramp 的数据：Manus 过去一年企业付费采用率涨了 <b>72%</b>，在增长最快的 100 家软件公司里排第 28。</p>
+      </div>
+      <div class="host">来源 · <a href="https://mp.weixin.qq.com/s/1WzEJWSvMaXp2W2GSBLekQ">微信公众号</a></div>
+    </article>
+  </section>
+
+  <!-- 03 -->
+  <section id="c3">
+    <div class="sec-h"><span class="idx">03</span><h2>模型研究的前沿判断</h2></div>
+    <p class="sec-p">一位讲怎么让模型看懂物理世界，一位讲奇点前夜人类该怎么自处。</p>
+
+    <article class="item">
+      <div class="item-top"><span class="no">04</span><span class="tag">研究 · 多模态</span></div>
+      <h3><a href="https://mp.weixin.qq.com/s/IyeRWMM8FadW1DMRBare3g">阶跃首席科学家张祥雨：<span class="hl">Coding 是物理世界的一种表征</span><span class="ext">↗</span></a></h3>
+      <p class="take">阶跃首席科学家张祥雨认为，让模型写代码重建场景，是目前视觉多模态最靠谱的路，代码就是当下物理世界的一种表征。</p>
+      <div class="sum">
+        <p>视觉生成的瓶颈是拿不到有效的语义信号。代码空间天生解耦，挪一把椅子改个参数就行；像素空间一动就牵全身，背景跟着畸变。</p>
+        <p>现在靠「左脚踩右脚」自迭代：模型写代码重建原图，比对差异，自己改，达标的结果再喂回去训练。推力来自 Agent 能力，RL 只是辅助。</p>
+        <p>他把 RL 的价值说透了一层：真正值钱的是高质量的 On-policy 轨迹，拿到好轨迹，普通监督微调就够，不必迷信算法本身。</p>
+        <p>数据工程本身就是一个 SOTA 优化器。中美差距卡在 Know-how 和人工介入，提示给多给少都在跟模型的轨迹博弈。</p>
+        <p>到 1T 参数时代高质量数据不够用，只能重复训练。Loop 架构靠隐式正则化扛住过拟合，这可能是 OpenAI 押它的原因之一。</p>
+      </div>
+      <div class="host">来源 · <a href="https://mp.weixin.qq.com/s/IyeRWMM8FadW1DMRBare3g">微信公众号</a></div>
+    </article>
+
+    <article class="item">
+      <div class="item-top"><span class="no">05</span><span class="tag">前沿 · 奇点</span></div>
+      <h3><a href="https://mp.weixin.qq.com/s/iM8ldYN3aexO67kpvo3vrg">奥特曼：我们正处在<span class="hl">奇点前夜</span>，下一代 AI 将发明过去无法发明的东西<span class="ext">↗</span></a></h3>
+      <p class="take">奥特曼说奇点前夜已经到了，下一代模型会发明人类想不到的东西，快到来不及拿旧经验去判断。</p>
+      <div class="sum">
+        <p>他认为加密体系得由政府主导换代：攻击和防守同源，新算法往往先击穿旧算法。现有加密只是还没被人类破解，从来没被证明牢不可破。</p>
+        <p>机器时间跟人类时间错位了，过去一千年的发明可能压进一年。OpenAI 开始对外公开模型的困惑度指标，帮公众建立速度上的直觉。</p>
+        <p>他主张给「模型比人聪明多少」设个上限。人理解不了的东西就控制不住，这个上限也不是永久的，人自己也会跟着变聪明。</p>
+        <p>他说这波更像文艺复兴，AI 把每个人都往全才的方向推；几百年后的后代回看 2026，会觉得「还会死于癌症」很荒谬。</p>
+        <p>华尔街在按 AI 崩塌定价，旧金山在谈 RSI 前夜。他站旧金山这边，但也怀疑那些既信超级智能明年就到、又能精确预测经济走势的人。</p>
+      </div>
+      <div class="host">来源 · <a href="https://mp.weixin.qq.com/s/iM8ldYN3aexO67kpvo3vrg">微信公众号</a></div>
+    </article>
+  </section>
+
+  <!-- 04 -->
+  <section id="c4">
+    <div class="sec-h"><span class="idx">04</span><h2>把找对象交给 AI</h2></div>
+    <p class="sec-p">一款把 AI 红娘做成生意的产品，勇气和算盘都摆在明面上。</p>
+
+    <article class="item">
+      <div class="item-top"><span class="no">06</span><span class="tag">产品 · AI 婚恋</span></div>
+      <h3><a href="https://mp.weixin.qq.com/s/3v3UMFemh0JfpOPy0jl7aw">已经有人把找结婚对象这件事，外包给AI<span class="ext">↗</span></a></h3>
+      <p class="take">前 Kimi 搜索负责人曾歆勋做了款严肃婚恋产品良配 AI，用 AI 聊 30 个回合替掉刷卡片，收入全押在「结了婚」这个结果上。</p>
+      <div class="sum">
+        <p>思路是「把访谈做长，把选择关掉」：AI 红娘跟用户聊 30 个来回，按 100 档标准给两个人打分，匹配上 1v1 后系统不再推新人。</p>
+        <p>上线 3 个多月 5 万多人注册，2 万多人走完 AI 交流流程，6000 多人发起匹配。用户平均留下 2000 字左右的交流记录，相当于一份人物小传。</p>
+        <p>收费方式很另类：半年会员 608 元，2000 元包结婚，3 年不结婚就全额退款，大约是人工红娘的十分之一。</p>
+        <p>他的判断是 AI 时代用户愿意为效率直接付费，不必追求规模，解决一部分人的问题也能有回报。今日资本徐新投了 1500 万。</p>
+        <p>但数据还早：截至 10 月底付费 1060 人，买永久会员和包结婚会员的 340 人。</p>
+      </div>
+      <div class="host">来源 · <a href="https://mp.weixin.qq.com/s/3v3UMFemh0JfpOPy0jl7aw">微信公众号</a></div>
+    </article>
+  </section>
+
+  <footer>
+    <b>说明</b>　内容来自 <b>docs/笔记/12月7日-阅读</b>。每篇按笔记里摘下的部分压成一句结论加几条要点，没补外部资料；标题和链接都是原文的。几篇长访谈只取了跟判断相关的那几段，细节没法穷举。
+  </footer>
+
+</div>
+</body>
+</html>

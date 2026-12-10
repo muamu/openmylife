@@ -1,0 +1,276 @@
+<!--
+date: 2026-11-29
+tags: [阅读, 每日速览, AI, 风险]
+visibility: public
+note: 独立单页 HTML 源文件；站点发布版见 https://openmylife.xyz/articles/reading/2026-11-29-reading-digest.html；正文为他人文章的压缩转述，第三方内容不纳入 CC BY。
+-->
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="color-scheme" content="light">
+<title>40-11·29 阅读分享</title>
+<style>
+  :root{
+    --ink:#16181b; --ink2:#39424c; --muted:#69707a; --faint:#969ea8;
+    --line:#e5e8ec; --line-strong:#c3cdd8; --rail:#eef1f4;
+    --bg:#ffffff; --soft:#f7f8f9;
+    --accent:#1a4d44; --accent-soft:#e8f0ed;
+    --mark:#ad4726;
+    --hl-title:#0c6a55; --hl-title-bg:#d8ebe4;
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+  body{
+    margin:0;background:var(--bg);color:var(--ink);
+    font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+    font-size:16px;line-height:1.75;overflow-x:hidden;
+    -webkit-font-smoothing:antialiased;
+  }
+  .wrap{max-width:780px;margin:0 auto;padding:28px 18px 64px}
+  @media (min-width:700px){ .wrap{padding:56px 30px 100px} }
+  a{color:inherit;text-decoration:none}
+
+  .kicker{
+    font-size:11.5px;letter-spacing:.18em;text-transform:uppercase;
+    color:var(--accent);font-weight:700;margin:0 0 14px
+  }
+  h1{
+    font-size:clamp(30px,8.8vw,48px);line-height:1.14;letter-spacing:-.03em;
+    margin:0 0 16px;font-weight:800
+  }
+  h1 em{font-style:normal;color:var(--accent)}
+  .lede{color:var(--ink2);font-size:16px;line-height:1.78;margin:0 0 22px;max-width:50ch}
+  .meta{
+    display:flex;flex-wrap:wrap;gap:6px 16px;font-size:12.5px;color:var(--muted);
+    padding-top:15px;border-top:1px solid var(--line)
+  }
+  .meta b{color:var(--ink);font-weight:600}
+
+  .toc{margin:30px 0 6px}
+  .toc-h{
+    font-size:11.5px;letter-spacing:.14em;color:var(--faint);
+    font-weight:700;text-transform:uppercase;margin:0 0 10px
+  }
+  .toc-grid{display:grid;grid-template-columns:1fr;gap:1px;background:var(--line);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+  @media (min-width:620px){ .toc-grid{grid-template-columns:repeat(2,1fr)} }
+  .toc-item{
+    background:var(--bg);padding:11px 13px;display:flex;align-items:center;justify-content:space-between;
+    gap:10px;font-size:14px;transition:background .15s
+  }
+  .toc-item:hover{background:var(--soft)}
+  .toc-item .nm{font-weight:600;letter-spacing:-.01em}
+  .toc-item .ct{font-size:11.5px;color:var(--faint);font-variant-numeric:tabular-nums;flex:none}
+
+  section{margin-top:52px;scroll-margin-top:20px}
+  .sec-h{display:flex;align-items:baseline;gap:10px;margin:0 0 8px}
+  .sec-h .idx{
+    font-size:11.5px;font-weight:800;color:var(--accent);background:var(--accent-soft);
+    border-radius:5px;padding:2.5px 7px;letter-spacing:.04em;flex:none
+  }
+  h2{font-size:22px;line-height:1.32;margin:0;font-weight:780;letter-spacing:-.025em}
+  @media (min-width:700px){ h2{font-size:27px} }
+  .sec-p{color:var(--muted);font-size:13.5px;line-height:1.7;margin:8px 0 24px;max-width:48ch}
+
+  article.item{padding:26px 0 28px;border-top:1px solid var(--line)}
+  article.item:first-of-type{border-top:0;padding-top:2px}
+  .item-top{display:flex;align-items:center;gap:9px;margin-bottom:9px}
+  .no{
+    font-size:12px;font-weight:800;color:var(--faint);font-variant-numeric:tabular-nums;
+    letter-spacing:.06em
+  }
+  .tag{
+    font-size:11px;font-weight:600;color:var(--accent);background:var(--accent-soft);
+    border-radius:4px;padding:1.5px 6px;letter-spacing:.02em
+  }
+  h3{
+    font-size:clamp(21px,5.4vw,26px);line-height:1.36;margin:0 0 12px;font-weight:780;
+    letter-spacing:-.028em
+  }
+  @media (min-width:700px){ h3{font-size:27px} }
+  h3 a{border-bottom:1px solid transparent;transition:border-color .15s}
+  h3 a:hover{border-color:var(--line-strong)}
+  h3 .ext{font-size:.55em;color:var(--faint);font-weight:400;margin-left:6px;vertical-align:.14em}
+  h3 .hl{
+    color:var(--hl-title);
+    background:linear-gradient(180deg,transparent 60%,var(--hl-title-bg) 60%);
+    padding:0 3px;border-radius:3px
+  }
+
+  .take{
+    font-size:17px;font-weight:700;color:var(--accent);line-height:1.62;
+    margin:0 0 14px;letter-spacing:-.015em
+  }
+  .take .hl{color:var(--mark)}
+
+  .sum{border-left:2px solid var(--rail);padding-left:15px;margin:0}
+  @media (min-width:700px){ .sum{padding-left:18px} }
+  .sum p{margin:0 0 11px;color:var(--ink2);font-size:15.5px;line-height:1.76}
+  .sum p:last-child{margin-bottom:0}
+  .sum b{color:var(--ink);font-weight:700}
+  .sum .hl{color:var(--mark);font-weight:700}
+  .sum code{
+    font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:.88em;
+    background:var(--soft);border:1px solid var(--line);border-radius:4px;padding:1px 5px;color:var(--ink)
+  }
+  .host{
+    margin-top:13px;font-size:11.5px;color:var(--faint);
+    display:flex;align-items:center;gap:6px
+  }
+  .host a{border-bottom:1px dotted var(--line-strong)}
+  .host a:hover{color:var(--accent);border-color:var(--accent)}
+
+  footer{margin-top:46px;padding-top:16px;border-top:1px solid var(--line);font-size:12.5px;color:var(--faint);line-height:1.75}
+  footer b{color:var(--muted);font-weight:600}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <p class="kicker">Reading Digest · 11 / 29</p>
+  <h1>11 月 29 日，<em>阅读分享</em></h1>
+  <p class="lede">今天 7 篇：一套开源的浏览器 Agent、一场关于 AI 有没有意识的讨论、两个被上下游挤在中间的行当，然后回到人自己——怎么不把脑子整个外包出去，以及后 AI 时代的终局，最后是一份仓库清单。</p>
+  <div class="meta">
+    <span>来源 <b>11月29日-阅读</b></span>
+    <span>原文 <b>7 篇</b></span>
+    <span>分组 <b>4 类</b></span>
+    <span>速览 <b>约 5 分钟</b></span>
+  </div>
+
+  <div class="toc">
+    <p class="toc-h">本期目录</p>
+    <div class="toc-grid">
+      <a class="toc-item" href="#c1"><span class="nm">01 机器怎么干活</span><span class="ct">2 篇</span></a>
+      <a class="toc-item" href="#c2"><span class="nm">02 夹在中间的人</span><span class="ct">2 篇</span></a>
+      <a class="toc-item" href="#c3"><span class="nm">03 人在这局里怎么站</span><span class="ct">2 篇</span></a>
+      <a class="toc-item" href="#c4"><span class="nm">04 顺手收的仓库</span><span class="ct">1 篇</span></a>
+    </div>
+  </div>
+
+  <!-- 01 -->
+  <section id="c1">
+    <div class="sec-h"><span class="idx">01</span><h2>机器怎么干活</h2></div>
+    <p class="sec-p">两篇都在拆黑盒：一个把网页操作拆成快慢两套脑子，一个在问那张能说会道的脸背后究竟有没有「我」。</p>
+
+    <article class="item">
+      <div class="item-top"><span class="no">01</span><span class="tag">Agent · 开源</span></div>
+      <h3><a href="https://mp.weixin.qq.com/s/rfEfDkrVhlu1XieBbg-H4Q">Karpo开源快思考浏览器Agent：旗舰性能，两倍速度，只用<span class="hl">8%成本</span><span class="ext">↗</span></a></h3>
+      <p class="take">初创团队 Karpo 把整套浏览器 Agent 开源了，同一个网页操作任务，准确率对得上旗舰模型，钱只花零头。</p>
+      <div class="sum">
+        <p>11 月 5 日先放出原生多模态决策模型 Karpo Decision 31B 的权重，在 Decision Index 上以 <b>73.9</b> 的 Full 分排第一，单张 RTX PRO 6000 显卡就能推理，延迟 <b>95 毫秒</b>。</p>
+        <p>随后开源 karpo-browser：框架代码、专为网页操作训练的 27B Act 模型权重，连评测基准 Karpo BrowserBench（KBB）一起给。</p>
+        <p>它没把每步都丢给通用大模型。文章引 Browserbase Benchmark v2 的数据：跑完一个真实网站任务平均要 <b>21.9 个页面动作</b>、3.1 次目标交接，全量调大模型在成本和时延上扛不住。</p>
+        <p>难的地方也不在单步速度。在 300 个真实网站任务的 Online-Mind2Web 上，不少商用 Agent 的表现一度不如 2024 年初的学术基线 SeeAct，卡在状态管理、错误恢复和动态弹窗。</p>
+        <p>所以拆成「双脑分工」，借认知心理学的 System 1 / System 2：快的管操作，慢的管判断。文章还提了一句，单步提速未必提成功率，判错一次，纠错要把省下的时间还回去。</p>
+      </div>
+      <div class="host">来源 · <a href="https://mp.weixin.qq.com/s/rfEfDkrVhlu1XieBbg-H4Q">微信公众号</a></div>
+    </article>
+
+    <article class="item">
+      <div class="item-top"><span class="no">02</span><span class="tag">模型 · 意识</span></div>
+      <h3><a href="https://mp.weixin.qq.com/s/Ng2PzZOvFuxHK3AUQI9xLw">AI到底有没有意识？Anthropic说可能有，哲学家<span class="hl">没有共识</span><span class="ext">↗</span></a></h3>
+      <p class="take">Anthropic 在训练里塞了一套自我审视，让模型学会说「我不确定」；至于它有没有意识，哲学家吵到现在也没结论。</p>
+      <div class="sum">
+        <p>这套做法叫「苏格拉底式无知」，借苏格拉底那句「智慧始于知道自己无知」，在训练里让模型遇到不确定的问题主动承认局限。</p>
+        <p>它要压两件事：一是过度自信的幻觉输出，二是无底线顺着用户说话的迎合倾向（Sycophancy）。</p>
+        <p>哲学家 Nagel 打过比方：碰到一个能交流、却没法判断有没有意识的外星生命，可以先按有意识的存在对待，最终还是得弄清它有没有自己的利益。</p>
+        <p>摘录到这几段，Anthropic 那份说法的原文没记下来。</p>
+      </div>
+      <div class="host">来源 · <a href="https://mp.weixin.qq.com/s/Ng2PzZOvFuxHK3AUQI9xLw">微信公众号</a></div>
+    </article>
+  </section>
+
+  <!-- 02 -->
+  <section id="c2">
+    <div class="sec-h"><span class="idx">02</span><h2>夹在中间的人</h2></div>
+    <p class="sec-p">短剧承制方和数据公司站的位置一样：上游得按量买算力，下游被平台压价，手里的手艺保质期越来越短。</p>
+
+    <article class="item">
+      <div class="item-top"><span class="no">03</span><span class="tag">内容 · 产业链</span></div>
+      <h3><a href="https://mp.weixin.qq.com/s/wFR2tm_WjtveWBuCKTx4Yw">第一批靠 AI 短剧发财的人，<span class="hl">已经被裁员了</span><span class="ext">↗</span></a></h3>
+      <p class="take">杭州壹横壹竖第一部 AI 漫剧就霸榜八天、三个月扩到百人，一年后裁到 30 多人，爆款没能救回公司的账。</p>
+      <div class="sum">
+        <p>2025 年从真人短剧切进 AI 漫剧，第一部在红果漫剧榜连霸八天第一，团队 <b>三个月</b>从 20 多人涨到 100 多人。</p>
+        <p>今年 9 月进账 <b>50 万</b>，发工资加交算力要 <b>100 多万</b>；一个月后百人团队只剩 30 多号人。</p>
+        <p>早先的护城河是死磕出来的工作流：写提示词、稳住人物长相、拆分镜、后期补穿帮。大模型一更新，一两个人点几下就能出片，这套东西保质期不到半年。</p>
+        <p>报价跟着崩：精品剧从最高每分钟 <b>1 万元</b>砸到 500 元，走量的流水线漫剧有人报到 <b>200 元一分钟</b>。公司想守 1500 元的精良制作，市场上到处是报 300 元的团队。</p>
+        <p>成本那头没跟着降。算力 token 吃掉总成本一半，剩下的付编剧、剪辑、审核和管理。今年上半年抖音端上了 <b>22 万多部</b> AI 新剧，摸到回本线的只有 <b>1.3%</b>。</p>
+      </div>
+      <div class="host">来源 · <a href="https://mp.weixin.qq.com/s/wFR2tm_WjtveWBuCKTx4Yw">微信公众号</a></div>
+    </article>
+
+    <article class="item">
+      <div class="item-top"><span class="no">04</span><span class="tag">数据 · 供给</span></div>
+      <h3><a href="https://mp.weixin.qq.com/s/_uiFlutcZq7UT68SeWocVA">大模型数据：一场永远无法停下的<span class="hl">外包暗战</span><span class="ext">↗</span></a></h3>
+      <p class="take">模型厂一边把重心挪到后训练，一边照旧买预训练数据；国内数据供应商夹在海外直采和模厂自建产线中间。</p>
+      <div class="sum">
+        <p>需求的节奏藏在模厂内部：头部模厂重心转向见效更快的后训练，预训练数据的需求没消失，采购跟着训练计划走，对外发版频率说明不了真实需求。</p>
+        <p>总预算也不等于能吃的份额。海外直采和模厂自建产线切走一大块，本土供应商实际能摸到的市场比想象中小。</p>
+        <p>同类高质量数据，海内外报价能拉开 <b>7 到 10 倍</b>。</p>
+        <p>玩家分两类：从标注和内容服务长出来的老牌公司，海天瑞声、数据堂、标贝科技、拓尔思、云测数据、倍赛科技、澳鹏；以及从专业任务起家的新团队，智能知识、Humanlaya、UniPat AI、Evolvent AI 这些。</p>
+        <p>往后看，算力受限加反蒸馏，模厂会加钱买带完整思维链的高质量轨迹数据。常规任务贬值越来越快，数据公司只能不停挖新任务，把研发沉淀成能跨垂类复用的产线。</p>
+      </div>
+      <div class="host">来源 · <a href="https://mp.weixin.qq.com/s/_uiFlutcZq7UT68SeWocVA">微信公众号</a></div>
+    </article>
+  </section>
+
+  <!-- 03 -->
+  <section id="c3">
+    <div class="sec-h"><span class="idx">03</span><h2>人在这局里怎么站</h2></div>
+    <p class="sec-p">一篇是每天能用的自问清单，一篇把镜头拉到很远——都绕着同一件事：哪些活儿交出去，哪些得自己留着。</p>
+
+    <article class="item">
+      <div class="item-top"><span class="no">05</span><span class="tag">协作 · 思考方式</span></div>
+      <h3><a href="https://x.com/addyosmani/status/2117512471930167377">认知投降-智能体时代的<span class="hl">批判性思维危机</span><span class="ext">↗</span></a></h3>
+      <p class="take">Addy Osmani 把「开口就问 Agent 我该怎么办」叫认知投降，顺手开了一张七问清单，防止思考整个外包出去。</p>
+      <div class="sum">
+        <p>他先拿老办法做对照：卡住的时候回到 5W1H——我是否在解决正确的问题、方法对不对、有没有证据、做完了吗。现在这一步最容易被跳过，人直接去问 Agent「你觉得我该怎么做」。</p>
+        <p>第一问是「提问前我有没有先写下自己的假设」。先读 AI 那段文笔流畅的回复，脑子就被锚住，别的可能性很难再想到。对完全陌生的领域可以反过来用：把已知的信息丢给模型，让它做一次「盲点扫描」，专门挖「未知的未知」。</p>
+        <p>第二问是「我是让它帮我思考，还是替我省掉思考」。两种诉求都合理，关键在当下清醒地知道自己处在哪一档。</p>
+        <p>两个验证动作：先列出「什么情况下这个结论会错」，然后自己去做那个测试，模型对自己把握程度的口头评估不如一次真实测试；碰上持立场的开放议题，让几个不同模型站反方辩一轮，看完再自己下判断。</p>
+        <p>底线那句是「我敢不敢在未来维护它的人面前为这个结果打赌」。长期侧还有两条：看清自己正在放弃哪些技能，放弃可以，但得是自己知情的选择；每周脱离 Agent 亲手写点代码做校准，每月列一次「我已经不再亲手做的事」。</p>
+      </div>
+      <div class="host">来源 · <a href="https://x.com/addyosmani/status/2117512471930167377">X</a></div>
+    </article>
+
+    <article class="item">
+      <div class="item-top"><span class="no">06</span><span class="tag">思辨 · 分配</span></div>
+      <h3><a href="https://mp.weixin.qq.com/s/Cx4glqRTxpIbUv6MiAA-9w">后 AI 时代<span class="hl">最重要的问题</span><span class="ext">↗</span></a></h3>
+      <p class="take">文章借「恩格斯停顿」提醒一件事：产出涨、工资不涨的裂口可能再来一遍，而这回 AI 几个月就重写一代自己。</p>
+      <div class="sum">
+        <p>开篇把 AI 比成「没有手脚和生殖器官的分布式硅基物种」：它还没生出自我意识，地球上最聪明的一批人已经昼夜不停地给它买电、造芯片、修机房、喂语料。</p>
+        <p>文章翻出经济史学家 Robert C. Allen（2009）的图：工业革命早期每名工人的产出一直在涨，实际工资长期趴着不动。这段裂口有个名字，叫「恩格斯停顿」。</p>
+        <p>过去新技术铺开要二三十年，够一代人熬到退休、下一代从容转行。这回 AI 几个月重写下一代自己，人还在二十年一轮的培养周期里，「人还没上跑道，终点已经无了」。</p>
+        <p>终局猜想是两极娱乐：平台同时握着最多用户、最准的推荐和最先进的生成模型，剩下的大概只有极少数超级 IP 的集体狂欢，和 AI 绕开人类创作者现做的私人定制。</p>
+        <p>文章不认同「人类会退化成宠物」那种担心：眼下很多人被裁员、房贷、升学压着，「饱食终日无所用心」都做不到。等真领到文明分红，造飞船、写小说、晒太阳、陪家人发呆，该由个人自己定。</p>
+      </div>
+      <div class="host">来源 · <a href="https://mp.weixin.qq.com/s/Cx4glqRTxpIbUv6MiAA-9w">微信公众号</a></div>
+    </article>
+  </section>
+
+  <!-- 04 -->
+  <section id="c4">
+    <div class="sec-h"><span class="idx">04</span><h2>顺手收的仓库</h2></div>
+    <p class="sec-p">当天只存了几个链接，没来得及翻，先摆在这儿。</p>
+
+    <article class="item">
+      <div class="item-top"><span class="no">07</span><span class="tag">链接 · 仓库清单</span></div>
+      <h3><a href="https://github.com/fengyiqicoder/awesome-fable-5.2">一些<span class="hl">代码视频收录库</span><span class="ext">↗</span></a></h3>
+      <p class="take">笔记里记的是《黑神话：悟空》制作人冯骥整理的一份 GitHub 收录库，按用途分栏收 AI 做出来的游戏、3D 场景和短片。</p>
+      <div class="sum">
+        <p>fengyiqicoder/awesome-fable-5.2 的栏目和数量：游戏 <b>123</b>、3D 世界与场景 <b>56</b>、网页与工具 <b>60</b>、动画与短片（附源码）<b>19</b>、只有视频 <b>157</b>，另外开了投稿入口。</p>
+        <p>还有三个专门收视频的仓库：yihui-dev/awesome-kimi-k3-1-videos（带中文 README）、mileson/awesome-Kimi-K3.1-pro-videos、sandbase-lab/awesome-kimi-k3-1。</p>
+        <p>摘录只记到仓库名和栏目数量，里面的具体项目没往下翻。</p>
+      </div>
+      <div class="host">来源 · <a href="https://github.com/fengyiqicoder/awesome-fable-5.2">GitHub</a></div>
+    </article>
+  </section>
+
+  <footer>
+    <b>说明</b>　内容来自 <b>docs/笔记/11月29日-阅读</b>，7 条合成一页。每篇按摘下的部分压成一句结论加几条要点，没补外部资料；标题和链接都保留原文。02、07 只摘了片段和仓库名，按记下的部分写，没记的地方不猜。07 里「冯骥整理」这条沿用笔记原文，仓库归属和 star 数没有另行核对。笔记最后那条前端 UI 规范清单这次没收。
+  </footer>
+
+</div>
+</body>
+</html>

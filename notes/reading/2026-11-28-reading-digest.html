@@ -1,0 +1,366 @@
+<!--
+date: 2026-11-28
+tags: [阅读, 每日速览, AI, 编程]
+visibility: public
+note: 独立单页 HTML 源文件；站点发布版见 https://openmylife.xyz/articles/reading/2026-11-28-reading-digest.html；正文为他人文章的压缩转述，第三方内容不纳入 CC BY。
+-->
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="color-scheme" content="light">
+<title>39-11·28 阅读分享</title>
+<style>
+  :root{
+    --ink:#16181b; --ink2:#39424c; --muted:#69707a; --faint:#969ea8;
+    --line:#e5e8ec; --line-strong:#c3cdd8; --rail:#eef1f4;
+    --bg:#ffffff; --soft:#f7f8f9;
+    --accent:#1a4d44; --accent-soft:#e8f0ed;
+    --mark:#ad4726;
+    --hl-title:#0c6a55; --hl-title-bg:#d8ebe4;
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+  body{
+    margin:0;background:var(--bg);color:var(--ink);
+    font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+    font-size:16px;line-height:1.75;overflow-x:hidden;
+    -webkit-font-smoothing:antialiased;
+  }
+  .wrap{max-width:780px;margin:0 auto;padding:28px 18px 64px}
+  @media (min-width:700px){ .wrap{padding:56px 30px 100px} }
+  a{color:inherit;text-decoration:none}
+
+  .kicker{
+    font-size:11.5px;letter-spacing:.18em;text-transform:uppercase;
+    color:var(--accent);font-weight:700;margin:0 0 14px
+  }
+  h1{
+    font-size:clamp(30px,8.8vw,48px);line-height:1.14;letter-spacing:-.03em;
+    margin:0 0 16px;font-weight:800
+  }
+  h1 em{font-style:normal;color:var(--accent)}
+  .lede{color:var(--ink2);font-size:16px;line-height:1.78;margin:0 0 22px;max-width:50ch}
+  .meta{
+    display:flex;flex-wrap:wrap;gap:6px 16px;font-size:12.5px;color:var(--muted);
+    padding-top:15px;border-top:1px solid var(--line)
+  }
+  .meta b{color:var(--ink);font-weight:600}
+
+  .toc{margin:30px 0 6px}
+  .toc-h{
+    font-size:11.5px;letter-spacing:.14em;color:var(--faint);
+    font-weight:700;text-transform:uppercase;margin:0 0 10px
+  }
+  .toc-grid{display:grid;grid-template-columns:1fr;gap:1px;background:var(--line);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+  @media (min-width:620px){ .toc-grid{grid-template-columns:repeat(2,1fr)} }
+  .toc-item{
+    background:var(--bg);padding:11px 13px;display:flex;align-items:center;justify-content:space-between;
+    gap:10px;font-size:14px;transition:background .15s
+  }
+  .toc-item:hover{background:var(--soft)}
+  .toc-item .nm{font-weight:600;letter-spacing:-.01em}
+  .toc-item .ct{font-size:11.5px;color:var(--faint);font-variant-numeric:tabular-nums;flex:none}
+
+  section{margin-top:52px;scroll-margin-top:20px}
+  .sec-h{display:flex;align-items:baseline;gap:10px;margin:0 0 8px}
+  .sec-h .idx{
+    font-size:11.5px;font-weight:800;color:var(--accent);background:var(--accent-soft);
+    border-radius:5px;padding:2.5px 7px;letter-spacing:.04em;flex:none
+  }
+  h2{font-size:22px;line-height:1.32;margin:0;font-weight:780;letter-spacing:-.025em}
+  @media (min-width:700px){ h2{font-size:27px} }
+  .sec-p{color:var(--muted);font-size:13.5px;line-height:1.7;margin:8px 0 24px;max-width:48ch}
+
+  article.item{padding:26px 0 28px;border-top:1px solid var(--line)}
+  article.item:first-of-type{border-top:0;padding-top:2px}
+  .item-top{display:flex;align-items:center;gap:9px;margin-bottom:9px}
+  .no{
+    font-size:12px;font-weight:800;color:var(--faint);font-variant-numeric:tabular-nums;
+    letter-spacing:.06em
+  }
+  .tag{
+    font-size:11px;font-weight:600;color:var(--accent);background:var(--accent-soft);
+    border-radius:4px;padding:1.5px 6px;letter-spacing:.02em
+  }
+  h3{
+    font-size:clamp(21px,5.4vw,26px);line-height:1.36;margin:0 0 12px;font-weight:780;
+    letter-spacing:-.028em
+  }
+  @media (min-width:700px){ h3{font-size:27px} }
+  h3 a{border-bottom:1px solid transparent;transition:border-color .15s}
+  h3 a:hover{border-color:var(--line-strong)}
+  h3 .ext{font-size:.55em;color:var(--faint);font-weight:400;margin-left:6px;vertical-align:.14em}
+  h3 .hl{
+    color:var(--hl-title);
+    background:linear-gradient(180deg,transparent 60%,var(--hl-title-bg) 60%);
+    padding:0 3px;border-radius:3px
+  }
+
+  .take{
+    font-size:17px;font-weight:700;color:var(--accent);line-height:1.62;
+    margin:0 0 14px;letter-spacing:-.015em
+  }
+  .take .hl{color:var(--mark)}
+
+  .sum{border-left:2px solid var(--rail);padding-left:15px;margin:0}
+  @media (min-width:700px){ .sum{padding-left:18px} }
+  .sum p{margin:0 0 11px;color:var(--ink2);font-size:15.5px;line-height:1.76}
+  .sum p:last-child{margin-bottom:0}
+  .sum b{color:var(--ink);font-weight:700}
+  .sum .hl{color:var(--mark);font-weight:700}
+  .sum code{
+    font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:.88em;
+    background:var(--soft);border:1px solid var(--line);border-radius:4px;padding:1px 5px;color:var(--ink)
+  }
+  .host{
+    margin-top:13px;font-size:11.5px;color:var(--faint);
+    display:flex;align-items:center;gap:6px
+  }
+  .host a{border-bottom:1px dotted var(--line-strong)}
+  .host a:hover{color:var(--accent);border-color:var(--accent)}
+
+  footer{margin-top:46px;padding-top:16px;border-top:1px solid var(--line);font-size:12.5px;color:var(--faint);line-height:1.75}
+  footer b{color:var(--muted);font-weight:600}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <p class="kicker">Reading Digest · 11 / 28</p>
+  <h1>11 月 28 日，<em>阅读分享</em></h1>
+  <p class="lede">今天读的东西一半在讲模型厂商怎么打、应用公司怎么活，另一半是谷歌的几道新围墙、一堆做视频的工具，还有一个老人 57 年日记变成自传的故事。</p>
+  <div class="meta">
+    <span>来源 <b>11月28日-阅读</b></span>
+    <span>原文 <b>13 篇</b></span>
+    <span>分组 <b>6 类</b></span>
+    <span>速览 <b>约 7 分钟</b></span>
+  </div>
+
+  <div class="toc">
+    <p class="toc-h">本期目录</p>
+    <div class="toc-grid">
+      <a class="toc-item" href="#c1"><span class="nm">01 AI 编程的下一种做法</span><span class="ct">2 篇</span></a>
+      <a class="toc-item" href="#c2"><span class="nm">02 做东西的工具箱</span><span class="ct">2 篇</span></a>
+      <a class="toc-item" href="#c3"><span class="nm">03 应用层怎么活</span><span class="ct">2 篇</span></a>
+      <a class="toc-item" href="#c4"><span class="nm">04 模型厂商的战争</span><span class="ct">3 篇</span></a>
+      <a class="toc-item" href="#c5"><span class="nm">05 谷歌的两道墙</span><span class="ct">2 篇</span></a>
+      <a class="toc-item" href="#c6"><span class="nm">06 日子里的 AI</span><span class="ct">2 篇</span></a>
+    </div>
+  </div>
+
+  <!-- 01 -->
+  <section id="c1">
+    <div class="sec-h"><span class="idx">01</span><h2>AI 编程的下一种做法</h2></div>
+    <p class="sec-p">两篇都在讲跟 Agent 怎么配合：一个反思彻底放手之后丢掉了什么，一个把 Agent 犯过的错变成规则。</p>
+
+    <article class="item">
+      <div class="item-top"><span class="no">01</span><span class="tag">编程 · 人机协作</span></div>
+      <h3><a href="https://mp.weixin.qq.com/s/nE9DF5sLBN1NsFDG_9LjqQ">Claude Code 灵魂人物，开始<span class="hl">反思 Vibe Coding</span> 的未来了<span class="ext">↗</span></a></h3>
+      <p class="take">OpenAI 三周挖走 Claude Code 核心四人，Thariq 离职后公开推翻自己坚持一年的做法。</p>
+      <div class="sum">
+        <p>Anthropic 11 月 19 日在纳斯达克上市，发行价 <b>83 美元</b>，四个交易日就跌破发行价，11 月 25 日收在 <b>81.91 美元</b>。</p>
+        <p>OpenAI 由产品负责人 Tibo 主导挖角：产品负责人 Cat Wu、首位增长营销 Austin Lau、桌面端创始人 Anthony Morris，加上 Agent 工具设计的 Thariq，三周全收走。</p>
+        <p>Thariq 推翻了「Bash is all you need」：AI 能用 Computer Use 直接操作 Figma 之后，让人去迁就命令行就没必要了。</p>
+        <p>他建了个 <code>/human</code> 目录，规定里面的代码必须写满注释、禁用单字符变量，让文件读起来像规格说明书，跑起来还是正经代码。</p>
+        <p>下一款产品押注 System 1 决策模型：小模型秒级判断你此刻在干什么，难活才叫醒大模型。</p>
+      </div>
+      <div class="host">来源 · <a href="https://mp.weixin.qq.com/s/nE9DF5sLBN1NsFDG_9LjqQ">微信公众号</a></div>
+    </article>
+
+    <article class="item">
+      <div class="item-top"><span class="no">02</span><span class="tag">工程 · Agent</span></div>
+      <h3><a href="https://x.com/DtDt666/status/2122928202410758560">Grok 华人 98年 工程师 Lauren 当场放话：所有代码都是垃圾，除了我的。<span class="ext">↗</span></a></h3>
+      <p class="take">她让 Agent 每犯一次错就长出一条 lint rule，同样的坑再也不会踩第二次。</p>
+      <div class="sum">
+        <p>规矩很直白：Agent 犯一次错，把这个错写成一条 lint rule，下次同样的坑自动拦住。</p>
+        <p>验收也交给 Agent 自己：给视频、截图和测试，让它照着这些检查自己的产出。</p>
+        <p>结果是代码库干净到 Agent 能自己 merge，一个月有 <b>3000 个 PR</b> 进了生产。</p>
+      </div>
+      <div class="host">来源 · <a href="https://x.com/DtDt666/status/2122928202410758560">X</a></div>
+    </article>
+  </section>
+
+  <!-- 02 -->
+  <section id="c2">
+    <div class="sec-h"><span class="idx">02</span><h2>做东西的工具箱</h2></div>
+    <p class="sec-p">一条在问模型能不能直接做出好看的视觉，另一条把现成的零件摆在桌上，挑着用就行。</p>
+
+    <article class="item">
+      <div class="item-top"><span class="no">03</span><span class="tag">视觉 · 代码生成</span></div>
+      <h3><a href="https://mp.weixin.qq.com/s/37oyiomvkSeGlFAZwBY-6g">Claude Opus 5.6 做出了史上最牛的 PPT<span class="ext">↗</span></a></h3>
+      <p class="take">作者说好看的视觉不必靠视觉生成模型，写代码也能做出动画、三维场景和复杂转场。</p>
+      <div class="sum">
+        <p>作者的写法是，强大的视觉生成不一定要用视觉生成模型，大语言模型写代码同样能出片。</p>
+        <p>三维场景、动态信息图、复杂转场这几样，文章说都能靠代码拼出来。</p>
+        <p>作者把 Opus 5.6 的这类能力评价得很高，说几乎把所有人的期待值都拉满了。</p>
+        <p>摘录只到开头，具体的 PPT 案例和制作过程没有记下来。</p>
+      </div>
+      <div class="host">来源 · <a href="https://mp.weixin.qq.com/s/37oyiomvkSeGlFAZwBY-6g">微信公众号</a></div>
+    </article>
+
+    <article class="item">
+      <div class="item-top"><span class="no">04</span><span class="tag">视频 · 工具清单</span></div>
+      <h3><a href="https://x.com/nanajiang8888">Muse 做视频总觉得差点意思？可能是你还没用上这 20 个 GitHub 仓库<span class="ext">↗</span></a></h3>
+      <p class="take">有人把 20 个 GitHub 仓库串成一条视频生产线，从技能、3D 一路配到音效和导出。</p>
+      <div class="sum">
+        <p>路线分五段：技能、场景、动效、声音、成片。作者说这 20 个都在 Muse 里实测过，个别要调一下环境。</p>
+        <p>技能一块有 motion-design-skill（迪士尼动画十二法则）、Remotion 官方 skills、hairline 从 SVG 生成线稿动画。</p>
+        <p>3D 靠 Blender 绑骨骼、Three.js 摆场景，react-three-rapier 加物理，react-postprocessing 做光晕和景深。</p>
+        <p>声音和收尾用 Openverse 找免费音效、librosa 抓节拍卡点、WhisperX 对齐字幕、FFmpeg 导出。</p>
+      </div>
+      <div class="host">来源 · <a href="https://x.com/nanajiang8888">X</a></div>
+    </article>
+  </section>
+
+  <!-- 03 -->
+  <section id="c3">
+    <div class="sec-h"><span class="idx">03</span><h2>应用层怎么活</h2></div>
+    <p class="sec-p">一个创业公司三年从差点倒闭做到 3 亿美金 ARR，一条大厂业务线把决策模型塞进了线上对话。</p>
+
+    <article class="item">
+      <div class="item-top"><span class="no">05</span><span class="tag">创业 · 应用层</span></div>
+      <h3><a href="https://mp.weixin.qq.com/s/mNHH0DwNj_GbzKZ7ArVZew">对话 Liblib 陈冕：关于活下来，以及所有接近死亡的时刻<span class="ext">↗</span></a></h3>
+      <p class="take">Liblib 母公司三年做到 3 亿美金 ARR、20 亿美金估值，陈冕复盘了几次差点死掉的时刻。</p>
+      <div class="sum">
+        <p>三条产品线：图像社区 Liblib、设计 Agent Lovart、视频工具 LibTV。今年 5 月起正向现金流，3 亿美元融资对应 20 亿美元估值。</p>
+        <p>LibTV 上线后从 0 做到日收入 <b>10 万美元</b>，一个月内峰值日收入破 <b>100 万</b>，单独扛起 3 亿 ARR 的一半以上。</p>
+        <p>定价靠积分消耗率精算：用户买 100 万积分，平均只消耗 20 万，剩下 80 万积分就是平台利润。</p>
+        <p>早期跟字节系创业者做的「吐司」正面打，烧掉 300 万美元，账户最惨时只剩 <b>4000 块</b>，靠只补贴高价值设计作者赢下战役。</p>
+        <p>GPT Image 1 把图像编辑能力内化后，他把节点工具重做成 Agent 工作流，一个月内上线 Lovart。</p>
+      </div>
+      <div class="host">来源 · <a href="https://mp.weixin.qq.com/s/mNHH0DwNj_GbzKZ7ArVZew">微信公众号</a></div>
+    </article>
+
+    <article class="item">
+      <div class="item-top"><span class="no">06</span><span class="tag">对话 · 决策延迟</span></div>
+      <h3><a href="https://mp.weixin.qq.com/s/shhMZ8JvuWaky5HSqvoWEg">JEV决策模型落地QQ音乐实践：把决策延迟打到<span class="hl">25ms</span><span class="ext">↗</span></a></h3>
+      <p class="take">QQ 音乐把路由和意图判断做成 9B 小模型的决策任务，线上延迟压到 25ms。</p>
+      <div class="sum">
+        <p>27B 教师模型先对真实会话全量重标，再让 GPT-6-Astra 独立校验一遍，两边不一致的样本进人工队列。</p>
+        <p>复查高置信分歧样本时发现，其中 <b>35%~40%</b> 是原始标注就错了，这一步直接催生了三阶段数据治理流水线。</p>
+        <p>最终交付 9B 版本，效果和 27B 持平，单卡能跑、延迟够低，靠 LoRA 加 FP8 量化把训练压到双卡 H20 数小时。</p>
+        <p>同一套数据下 2B、4B、9B 的效果差不到 <b>0.5 个百分点</b>，作者由此判断瓶颈在数据质量，不在参数容量。</p>
+      </div>
+      <div class="host">来源 · <a href="https://mp.weixin.qq.com/s/shhMZ8JvuWaky5HSqvoWEg">微信公众号</a></div>
+    </article>
+  </section>
+
+  <!-- 04 -->
+  <section id="c4">
+    <div class="sec-h"><span class="idx">04</span><h2>模型厂商的战争</h2></div>
+    <p class="sec-p">三篇拼起来像一张战况图：资本、数据、算力，三条追击的路都在被收紧。</p>
+
+    <article class="item">
+      <div class="item-top"><span class="no">07</span><span class="tag">资本 · 商战</span></div>
+      <h3><a href="https://mp.weixin.qq.com/s/FfGuoWEjoLmjNKzr7rCRrQ">Anthropic做烂AI行业<span class="ext">↗</span></a></h3>
+      <p class="take">文章的说法是，Anthropic 靠上市破发压低行业估值预期，顺手堵住 OpenAI 的融资通道。</p>
+      <div class="sum">
+        <p>文章的说法是，破发直接打压了二级市场对大模型的估值预期。</p>
+        <p>还有一条更狠：参与 IPO 的投行高管被要求以个人名义签竞业协议，6 个月内不许碰 OpenAI、DeepSeek、Cursor、Hugging Face 的融资业务。</p>
+        <p>摘录只有这两段，作者怎么论证的没有记下来。</p>
+      </div>
+      <div class="host">来源 · <a href="https://mp.weixin.qq.com/s/FfGuoWEjoLmjNKzr7rCRrQ">微信公众号</a></div>
+    </article>
+
+    <article class="item">
+      <div class="item-top"><span class="no">08</span><span class="tag">模型 · 蒸馏</span></div>
+      <h3><a href="https://x.com/xingzengji/status/2125756925375811903">无法直接蒸馏后，一种在中国大厂里被普遍使用的蒸馏新策略<span class="ext">↗</span></a></h3>
+      <p class="take">直接抄答案被堵死后，国内大厂改成四步循环：自己生成、老师挑错、照着改，直到追平。</p>
+      <div class="sum">
+        <p>第一步拿美国前沿模型对同一个提示词出答案，第二步让自己的模型对同一提示词也出答案。</p>
+        <p>第三步让前沿模型审自家答案、指出问题并给修正建议，然后重复前三步，直到质量接近为止。</p>
+        <p>做法来自《The Information》的报道。</p>
+        <p>有研究者补了名字：这套叫 on-policy Generative Adversarial Distillation，适用于黑盒蒸馏，他带的团队在 EMNLP 有论文。</p>
+      </div>
+      <div class="host">来源 · <a href="https://x.com/xingzengji/status/2125756925375811903">X</a></div>
+    </article>
+
+    <article class="item">
+      <div class="item-top"><span class="no">09</span><span class="tag">开源 · 模型格局</span></div>
+      <h3><a href="https://x.com/theo/status/2124666181147881504">T3 Code 的 CEO Theo，对开源大模型<span class="hl">判了死刑</span><span class="ext">↗</span></a></h3>
+      <p class="take">Theo 用 40 分钟视频下了个判断：开源模型从没落后这么远，以后也追不上闭源。</p>
+      <div class="sum">
+        <p>他晒自家 T3 Code 的用量：开源模型只占对话轮次的 <b>0.5%</b>、token 量的 0.7%，用过一次开源的人从 16% 掉到 6%。</p>
+        <p>刷榜靠背题：把 DeepSWE 的 89 道题改一改做成 MaxBench，除了 Opus 5.5，其他模型集体掉分。</p>
+        <p>算力差距在拉大：国内实验室一年涨 1.5 到 2 倍，美国闭源大厂一年翻 2 到 4 倍。</p>
+        <p>蒸馏被堵死，还逼出黑产：黑客偷 API Key，1 美元倒卖 10 美元的额度，顺手把你跑出来的日志卖给要数据的实验室。</p>
+        <p>最后一条：Anthropic 对外发布前会抹掉「帮 AI 造更强 AI」的能力，连 OpenAI 都被拉开代差。</p>
+      </div>
+      <div class="host">来源 · <a href="https://x.com/theo/status/2124666181147881504">X</a></div>
+    </article>
+  </section>
+
+  <!-- 05 -->
+  <section id="c5">
+    <div class="sec-h"><span class="idx">05</span><h2>谷歌的两道墙</h2></div>
+    <p class="sec-p">一个把你的日常拍成剧，一个把你的邮箱圈起来收费，方向不同，动作是一套。</p>
+
+    <article class="item">
+      <div class="item-top"><span class="no">10</span><span class="tag">谷歌 · 专利</span></div>
+      <h3><a href="https://mp.weixin.qq.com/s/y1ySz44_W7IBbZ44B6O2yw">谷歌正在打造一台「AI 红果机」，把你的生活拍成24小时播放的爆款剧<span class="ext">↗</span></a></h3>
+      <p class="take">谷歌申请了一项专利：按你的观看历史和兴趣生成节目，24 小时不停播，主角是你自己。</p>
+      <div class="sum">
+        <p>专利里的提示词写得很直白：用户全程当主角，叙事按用户画像、常看内容、偏好类型定制。</p>
+        <p>素材可以来自你的照片、视频和声音，用来生成对应的数字形象和台词。</p>
+        <p>示例里观众 John 能在自己的频道看犯罪喜剧、爱情片、科幻片，主角都是他，广告也顺手定制。</p>
+        <p>文章拿《黑镜》第六季《琼糟透了》做对照：剧里女主的人生被平台拍成剧，她本人毫无控制权。</p>
+      </div>
+      <div class="host">来源 · <a href="https://mp.weixin.qq.com/s/y1ySz44_W7IBbZ44B6O2yw">微信公众号</a></div>
+    </article>
+
+    <article class="item">
+      <div class="item-top"><span class="no">11</span><span class="tag">平台 · 接口收费</span></div>
+      <h3><a href="https://x.com/JPoehnelt/status/2125529118133669982">先炒掉开源作者，再推阉割收费版！谷歌围剿外部AI，把Gmail<span class="hl">彻底锁死给Gemini</span><span class="ext">↗</span></a></h3>
+      <p class="take">谷歌 11 月 24 日上线官方 Workspace MCP，2027 年起第三方 AI 读 Gmail 得走它通道并按次付费。</p>
+      <div class="sum">
+        <p>两道期限：2027 年 2 月 1 日起第三方 AI 必须放弃直连传统接口，4 月 1 日起按量收费。</p>
+        <p>免费档每个开发者项目、每款产品每天 5000 次请求，全体用户共享。搜一次 Gmail 邮件会话按 10 次扣，等于一天搜 500 次。</p>
+        <p>AI 走 MCP 通道升级后没有免费额，从第一次成功请求起每千次 0.1 到 0.5 美元，企业自用也不豁免。</p>
+        <p>同期生效的补充协议卡住记忆：基于邮件文件生成的索引、向量、用户画像最多存 30 天，也不许拿来训模型。</p>
+        <p>官方版功能比开源版少一大截：前员工 Justin Poehnelt 今年 3 月开源的 gws 有 79、38、64 条命令，官方只有 23、9、9 条，他 4 月被谷歌解雇。</p>
+      </div>
+      <div class="host">来源 · <a href="https://x.com/JPoehnelt/status/2125529118133669982">X</a></div>
+    </article>
+  </section>
+
+  <!-- 06 -->
+  <section id="c6">
+    <div class="sec-h"><span class="idx">06</span><h2>日子里的 AI</h2></div>
+    <p class="sec-p">最后两条离生活近：一个老人把一辈子交给 AI 编书，一个教你用人民币给 ChatGPT 充值。</p>
+
+    <article class="item">
+      <div class="item-top"><span class="no">12</span><span class="tag">家庭 · 日记</span></div>
+      <h3><a href="https://mp.weixin.qq.com/s/MN1qYBPwhT4aaUEi9XASFQ">我和AI，有些私事丨故事纯享版<span class="ext">↗</span></a></h3>
+      <p class="take">74 岁的大林写了 57 年日记，儿子把 138 万字电子稿丢给 AI，当天生成了一本 7.4 万字自传。</p>
+      <div class="sum">
+        <p>大林从 1969 年 11 月上高中开始记，攒下 43 本、十多斤重，2017 年起自己敲进电脑，成了 138 万字。</p>
+        <p>AI 挖素材的方式换了方向：从找不同改成找相同，把隔着几十年的日常碎片拼出一个人反复在意的事。</p>
+        <p>书叫《我这七十三年》，序章、尾章加 9 章正文，先标 0.9 Beta，打算征得本人同意后再升 1.0，以后每年更新。</p>
+        <p>1988 年花 <b>6000 元</b>给儿子买中华学习机，1994 年拿近一年工资买 486，自学 BASIC 给孩子编数学题。</p>
+        <p>70 岁收到无人机，日记里写成「一台会飞的照相机」；现在还在学办公软件，每天照记。</p>
+      </div>
+      <div class="host">来源 · <a href="https://mp.weixin.qq.com/s/MN1qYBPwhT4aaUEi9XASFQ">微信公众号</a></div>
+    </article>
+
+    <article class="item">
+      <div class="item-top"><span class="no">13</span><span class="tag">消费 · 订阅</span></div>
+      <h3><a href="https://t.co/SnsnZTRFIu">ChatGPT代充要凉了？支付宝小程序上架官方礼品卡，官网直充Plus和Pro，但仅限美区<span class="ext">↗</span></a></h3>
+      <p class="take">支付宝小程序 Pockyt Shop 上架 OpenAI 美区礼品卡，人民币买卡密就能给 ChatGPT 充值。</p>
+      <div class="sum">
+        <p>在小程序里搜「Pockyt Shop」，搜不到就把定位切到美国，按实时汇率买 20、25、50、100 美元的卡密。</p>
+        <p>到 chatgpt.com/redeem 兑换，余额能付网页端的 Go、Plus、Pro 和个人 Business，续费升级都能用。</p>
+        <p>省掉了海外虚拟信用卡和代充那一步，限制是只能充美区账号。</p>
+      </div>
+      <div class="host">来源 · <a href="https://t.co/SnsnZTRFIu">X</a></div>
+    </article>
+  </section>
+
+  <footer>
+    <b>说明</b>　内容来自 <b>docs/笔记/11月28日-阅读</b>，13 条合成一页。每篇按摘下的部分压成一句结论加几条要点，没补外部资料；标题和链接都保留原文。01 和 07 都写到 Anthropic 上市，一篇讲团队流失和访谈，一篇讲资本手段，链接不同，分开留。03、07 只摘了开头几段，04 只有一份仓库清单，都按记下的部分写，没记的地方不猜。
+  </footer>
+
+</div>
+</body>
+</html>
