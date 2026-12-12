@@ -1,0 +1,397 @@
+<!--
+date: 2026-10-23
+tags: [阅读, 每日速览, AI, Agent, 安全]
+visibility: public
+note: 独立单页 HTML 源文件；站点发布版见 https://openmylife.xyz/articles/reading/2026-10-23-reading-digest.html；正文为他人文章的压缩转述，第三方内容不纳入 CC BY。
+-->
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="color-scheme" content="light">
+<title>49-10·23 阅读分享</title>
+<style>
+  :root{
+    --ink:#16181b; --ink2:#39424c; --muted:#69707a; --faint:#969ea8;
+    --line:#e5e8ec; --line-strong:#c3cdd8; --rail:#eef1f4;
+    --bg:#ffffff; --soft:#f7f8f9;
+    --accent:#1a4d44; --accent-soft:#e8f0ed;
+    --mark:#ad4726;
+    --hl-title:#0c6a55; --hl-title-bg:#d8ebe4;
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+  body{
+    margin:0;background:var(--bg);color:var(--ink);
+    font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+    font-size:16px;line-height:1.75;overflow-x:hidden;
+    -webkit-font-smoothing:antialiased;
+  }
+  .wrap{max-width:780px;margin:0 auto;padding:28px 18px 64px}
+  @media (min-width:700px){ .wrap{padding:56px 30px 100px} }
+  a{color:inherit;text-decoration:none}
+
+  .kicker{
+    font-size:11.5px;letter-spacing:.18em;text-transform:uppercase;
+    color:var(--accent);font-weight:700;margin:0 0 14px
+  }
+  h1{
+    font-size:clamp(30px,8.8vw,48px);line-height:1.14;letter-spacing:-.03em;
+    margin:0 0 16px;font-weight:800
+  }
+  h1 em{font-style:normal;color:var(--accent)}
+  .lede{color:var(--ink2);font-size:16px;line-height:1.78;margin:0 0 22px;max-width:54ch}
+  .meta{
+    display:flex;flex-wrap:wrap;gap:6px 16px;font-size:12.5px;color:var(--muted);
+    padding-top:15px;border-top:1px solid var(--line)
+  }
+  .meta b{color:var(--ink);font-weight:600}
+
+  .toc{margin:30px 0 6px}
+  .toc-h{
+    font-size:11.5px;letter-spacing:.14em;color:var(--faint);
+    font-weight:700;text-transform:uppercase;margin:0 0 10px
+  }
+  .toc-grid{display:grid;grid-template-columns:1fr;gap:1px;background:var(--line);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+  @media (min-width:620px){ .toc-grid{grid-template-columns:repeat(2,1fr)} }
+  .toc-item{
+    background:var(--bg);padding:11px 13px;display:flex;align-items:center;justify-content:space-between;
+    gap:10px;font-size:14px;transition:background .15s
+  }
+  .toc-item:hover{background:var(--soft)}
+  .toc-item .nm{font-weight:600;letter-spacing:-.01em}
+  .toc-item .ct{font-size:11.5px;color:var(--faint);font-variant-numeric:tabular-nums;flex:none}
+
+  section{margin-top:52px;scroll-margin-top:20px}
+  .sec-h{display:flex;align-items:baseline;gap:10px;margin:0 0 8px}
+  .sec-h .idx{
+    font-size:11.5px;font-weight:800;color:var(--accent);background:var(--accent-soft);
+    border-radius:5px;padding:2.5px 7px;letter-spacing:.04em;flex:none
+  }
+  h2{font-size:22px;line-height:1.32;margin:0;font-weight:780;letter-spacing:-.025em}
+  @media (min-width:700px){ h2{font-size:27px} }
+  .sec-p{color:var(--muted);font-size:13.5px;line-height:1.7;margin:8px 0 24px;max-width:52ch}
+
+  article.item{padding:26px 0 28px;border-top:1px solid var(--line)}
+  article.item:first-of-type{border-top:0;padding-top:2px}
+  .item-top{display:flex;align-items:center;gap:9px;margin-bottom:9px}
+  .no{
+    font-size:12px;font-weight:800;color:var(--faint);font-variant-numeric:tabular-nums;
+    letter-spacing:.06em
+  }
+  .tag{
+    font-size:11px;font-weight:600;color:var(--accent);background:var(--accent-soft);
+    border-radius:4px;padding:1.5px 6px;letter-spacing:.02em
+  }
+  h3{
+    font-size:clamp(21px,5.4vw,26px);line-height:1.36;margin:0 0 12px;font-weight:780;
+    letter-spacing:-.028em
+  }
+  @media (min-width:700px){ h3{font-size:27px} }
+  h3 a{border-bottom:1px solid transparent;transition:border-color .15s}
+  h3 a:hover{border-color:var(--line-strong)}
+  h3 .ext{font-size:.55em;color:var(--faint);font-weight:400;margin-left:6px;vertical-align:.14em}
+  h3 .hl{
+    color:var(--hl-title);
+    background:linear-gradient(180deg,transparent 60%,var(--hl-title-bg) 60%);
+    padding:0 3px;border-radius:3px
+  }
+
+  .take{
+    font-size:17px;font-weight:700;color:var(--accent);line-height:1.62;
+    margin:0 0 14px;letter-spacing:-.015em
+  }
+  .take .hl{color:var(--mark)}
+
+  .sum{border-left:2px solid var(--rail);padding-left:15px;margin:0}
+  @media (min-width:700px){ .sum{padding-left:18px} }
+  .sum p{margin:0 0 11px;color:var(--ink2);font-size:15.5px;line-height:1.76}
+  .sum p:last-child{margin-bottom:0}
+  .sum b{color:var(--ink);font-weight:700}
+  .sum .hl{color:var(--mark);font-weight:700}
+  .sum code,.briefs code{
+    font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:.88em;
+    background:var(--soft);border:1px solid var(--line);border-radius:4px;padding:1px 5px;color:var(--ink)
+  }
+  .host{
+    margin-top:13px;font-size:11.5px;color:var(--faint);
+    display:flex;align-items:center;gap:6px;flex-wrap:wrap
+  }
+  .host a{border-bottom:1px dotted var(--line-strong)}
+  .host a:hover{color:var(--accent);border-color:var(--accent)}
+
+  .briefs{border-left:2px solid var(--rail);padding-left:15px}
+  @media (min-width:700px){ .briefs{padding-left:18px} }
+  .briefs p{margin:0 0 15px;color:var(--ink2);font-size:15px;line-height:1.75}
+  .briefs p:last-child{margin-bottom:0}
+  .briefs b{color:var(--ink)}
+  .briefs a{color:var(--accent);border-bottom:1px dotted var(--line-strong)}
+
+  footer{margin-top:46px;padding-top:16px;border-top:1px solid var(--line);font-size:12.5px;color:var(--faint);line-height:1.75}
+  footer b{color:var(--muted);font-weight:600}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <p class="kicker">Reading Digest · 10 / 23</p>
+  <h1>10 月 23 日，阅读分享</h1>
+  <p class="lede">今日阅读：OpenAI 与 Anthropic 的工程师聊怎样把 Agent 用得更有野心，Personal AI、模型评测和安全攻防各有长谈，后面还跟着招聘、制造业落地和一串融资短讯。</p>
+  <div class="meta">
+    <span>来源 <b>阅读-1023</b></span>
+    <span>素材 <b>26 条</b></span>
+    <span>展开 <b>14 篇</b></span>
+    <span>分组 <b>6 类</b></span>
+    <span>速览 <b>约 11 分钟</b></span>
+  </div>
+
+  <div class="toc">
+    <p class="toc-h">本期目录</p>
+    <div class="toc-grid">
+      <a class="toc-item" href="#c1"><span class="nm">01 模型公司怎么做产品</span><span class="ct">3 篇</span></a>
+      <a class="toc-item" href="#c2"><span class="nm">02 Personal AI 的长期账</span><span class="ct">1 篇</span></a>
+      <a class="toc-item" href="#c3"><span class="nm">03 研究、评测与训练环境</span><span class="ct">4 篇</span></a>
+      <a class="toc-item" href="#c4"><span class="nm">04 漏洞、劫持与律师函</span><span class="ct">3 篇</span></a>
+      <a class="toc-item" href="#c5"><span class="nm">05 团队、招聘与工厂</span><span class="ct">3 篇</span></a>
+      <a class="toc-item" href="#c6"><span class="nm">06 短讯与待展开线索</span><span class="ct">12 条</span></a>
+    </div>
+  </div>
+
+  <!-- 01 -->
+  <section id="c1">
+    <div class="sec-h"><span class="idx">01</span><h2>模型公司怎么做产品</h2></div>
+    <p class="sec-p">三篇放在一起看很有意思：模型能力涨得快，产品组织和使用方法也得跟着换。</p>
+
+    <article class="item">
+      <div class="item-top"><span class="no">01</span><span class="tag">产品 · Codex</span></div>
+      <h3><a href="https://every.to/p/how-codex-happened">How <span class="hl">Codex</span> Happened<span class="ext">↗</span></a></h3>
+      <p class="take">OpenAI 的 Codex 从受挫的云端 Agent 转回开发者桌面，又靠内部自举和独立模型迭代找回了节奏。</p>
+      <div class="sum">
+        <p>2025 年夏天，云端版 Codex 还没找到产品市场匹配（PMF），团队转向终端和编辑器。Every 团队当时觉得 GPT-5 在 Codex 里偏谨慎，已经开始把完整任务交给 Claude Code。</p>
+        <p>中文复盘把这段变化放进克里斯坦森的创新曲线：守住 VS Code 侧边栏最成功的团队，往往最难下决心放下熟悉的代码编辑器。</p>
+        <p>研究人员进驻产品一线，用真实用户的挫败指导后训练；内部工程师再用 Codex 开发 Codex，功能试错周期被压到按天计算。</p>
+        <p>高频场景的垂类模型线与亿级用户的通用模型解耦，小团队可以随产品演进调整训练和评测，少受大组织协调拖累。</p>
+      </div>
+      <div class="host">来源 · <a href="https://every.to/p/how-codex-happened">Every</a> / <a href="https://mp.weixin.qq.com/s/U1he1wBWS2PKIaTD1LtRlQ">微信公众号中文复盘</a></div>
+    </article>
+
+    <article class="item">
+      <div class="item-top"><span class="no">02</span><span class="tag">协作 · 野心指南</span></div>
+      <h3><a href="https://felixrieseberg.com/how-to-be-more-ambitious-a-tutorial-for-humans-with-models/">How to be more ambitious: A tutorial for humans with <span class="hl">models</span><span class="ext">↗</span></a></h3>
+      <p class="take">Anthropic 工程负责人 Felix Rieseberg 给了一份「更有野心」的操作手册：抬高目标、进入专业深处，再借其他领域的方法。</p>
+      <div class="sum">
+        <p><b>高度</b>：从修单个崩溃改成让 App 保持无崩溃。做季度复盘也可以继续追问，怎样提前发现问题，并把钱和人调到该去的地方。</p>
+        <p><b>深度</b>：让模型使用数据库、统计模型和专业工具，拿原始数据验证「问题出在新手引导」这类既有判断，再找模型之外的评测反馈。</p>
+        <p><b>广度</b>：把「做一份季报」换成「让忙碌的人理解因果并在不确定中做决定」，再找分析师、记者、编辑和红队各自会用的方法。</p>
+        <p>角色扮演容易只增加行话。让模型按某个职业的实际流程做事，同时给它装软件、读数据、跑验证的权限，效果更实在。</p>
+      </div>
+      <div class="host">来源 · <a href="https://felixrieseberg.com/how-to-be-more-ambitious-a-tutorial-for-humans-with-models/">Felix Rieseberg 个人网站</a></div>
+    </article>
+
+    <article class="item">
+      <div class="item-top"><span class="no">03</span><span class="tag">工程 · Agent 协作</span></div>
+      <h3><a href="https://mp.weixin.qq.com/s/5Eg3PCQ1lbUJStjJSwP0fQ">开发者低估了AI的能力！Claude工程负责人：用旧方法指挥Agent，开发者们反倒成了“<span class="hl">传送带</span>”<span class="ext">↗</span></a></h3>
+      <p class="take">Claude 工程负责人提醒开发者：还在人工复制需求和结果，人会变成 Agent 与代码之间的传送带。</p>
+      <div class="sum">
+        <p>旧习惯是先写「你是世界级工程师」。这类人设常带来术语和权威口吻，专家工作所需的材料、流程与验证条件仍然缺席。</p>
+        <p>以数据库查询为例，高密度指令会要求先读执行计划和监控，确认 P95 延迟来源，再说明索引权限、接口边界、压测和回滚方案。</p>
+        <p>开发者的工作往目标、权限、反馈回路和上线判断移动；Agent 负责读材料、调工具、执行任务和处理重复检查。</p>
+        <p>把不同复杂系统富有想象力又严谨地组合起来，仍然是工程师很难被接走的能力。</p>
+      </div>
+      <div class="host">来源 · <a href="https://mp.weixin.qq.com/s/5Eg3PCQ1lbUJStjJSwP0fQ">微信公众号</a></div>
+    </article>
+  </section>
+
+  <!-- 02 -->
+  <section id="c2">
+    <div class="sec-h"><span class="idx">02</span><h2>Personal AI 的长期账</h2></div>
+    <p class="sec-p">Today 团队聊的是长期记忆和主动服务，也是留存、成本与评测的慢功夫。</p>
+
+    <article class="item">
+      <div class="item-top"><span class="no">04</span><span class="tag">产品 · Personal AI</span></div>
+      <h3><a href="https://mp.weixin.qq.com/s/qgaJ_5-72xrBz-EX6JnQZA">IDG、腾讯、红杉参投，融资超2亿美元：上线一个月，和 <span class="hl">Today</span> 聊聊 Personal AI 的新观察<span class="ext">↗</span></a></h3>
+      <p class="take">Today 团队认为 Personal AI 还没到 PMF，现阶段更接近 Product-Value Fit：有人需要，留存、收入和成本仍待验证。</p>
+      <div class="sum">
+        <p>产品记住用户的目标和近况，在合适的时候主动提醒，得到确认后接着办事。国内更快出现需求的是日程、待办、知识管理和类 CRM 场景。</p>
+        <p>一位博士用户用它整理论文、文献和待办，还记录运动与猫的健康；一位跑步用户接入 COROS 手表后，会按天气调整训练，完赛三周后收到下一场比赛建议。</p>
+        <p>评估把「懂不懂用户」「主动得是否合适」拆成 Rubrics。更难的是归因：体验变差可能来自模型、记忆召回、Harness 或产品策略。</p>
+        <p>团队搭建了拥有连续生活经历的模拟用户，对比没有历史信息、只有静态画像和积累 30 天交互历史三种状态。</p>
+        <p>模型训练追求智能、效果和成本的平衡，用自家场景数据让模型与 Harness 联合优化；因人而异的 Dynamic UI、Generative UI 也在讨论中。</p>
+      </div>
+      <div class="host">来源 · <a href="https://mp.weixin.qq.com/s/qgaJ_5-72xrBz-EX6JnQZA">微信公众号</a></div>
+    </article>
+  </section>
+
+  <!-- 03 -->
+  <section id="c3">
+    <div class="sec-h"><span class="idx">03</span><h2>研究、评测与训练环境</h2></div>
+    <p class="sec-p">有人想解释大模型的机制，有人给语音、选股和职场任务搭统一考场。</p>
+
+    <article class="item">
+      <div class="item-top"><span class="no">05</span><span class="tag">研究 · 机制解释</span></div>
+      <h3><a href="https://mp.weixin.qq.com/s/oA9R3wOq_iYUNhhgxv8g3w">对话MIT梁琪瑶：正因为对AI乐观，所以才对<span class="hl">科研</span>悲观<span class="ext">↗</span></a></h3>
+      <p class="take">MIT 研究者梁琪瑶用玩具模型拆 Transformer，想把 AI 研究从反复试错推向可解释、可预测的理论。</p>
+      <div class="sum">
+        <p>方法有点像高中的黑箱实验：控制输入和变量，提出假设，再用实验验证或否定，逐步摸清系统机制。</p>
+        <p>大模型像一头大象，低成本的小 Transformer 可以分别研究「象鼻」和「象腿」，最后再拼出整体图像。</p>
+        <p>她也关注 AI for Science：人类对短期记忆转长期记忆、情景记忆与语义记忆的关联尚无共识，AI 模型可以充当研究大脑机制的试验场。</p>
+        <p>学术机会在数学、神经科学、认知科学、语言学和哲学的交叉，用来区分局部经验技巧与普遍规律。</p>
+      </div>
+      <div class="host">来源 · <a href="https://mp.weixin.qq.com/s/oA9R3wOq_iYUNhhgxv8g3w">微信公众号</a></div>
+    </article>
+
+    <article class="item">
+      <div class="item-top"><span class="no">06</span><span class="tag">评测 · 语音克隆</span></div>
+      <h3><a href="https://mp.weixin.qq.com/s/cQn84WIyl7-DQS0iA-KSCQ">NeurIPS 2026｜克隆得像，就够了吗？<span class="hl">RVCBench</span>系统评测18个语音克隆模型的真实世界鲁棒性<span class="ext">↗</span></a></h3>
+      <p class="take">RVCBench 评测了 18 个开源语音克隆模型；笔记只留下覆盖范围，没有记录各项排名。</p>
+      <div class="sum">
+        <p>自回归编解码 token 模型 6 个：FishSpeech、XTTS-v2、Spark-TTS、IndexTTS、MOSS-TTSD、Higgs。</p>
+        <p>扩散或流匹配等非自回归模型 8 个：MaskGCT、StyleTTS2、F5-TTS、OZSpeech、OpenVoice、PlayDiffusion、VibeVoice、ZipVoice。</p>
+        <p>混合模型 4 个：CosyVoice、Qwen3-TTS、MGM-Omni、GLM-TTS；附录另报 Fish Audio S2、MOSS-TTS v1.5、dots.tts、Higgs TTS 3。</p>
+      </div>
+      <div class="host">来源 · <a href="https://mp.weixin.qq.com/s/cQn84WIyl7-DQS0iA-KSCQ">微信公众号</a></div>
+    </article>
+
+    <article class="item">
+      <div class="item-top"><span class="no">07</span><span class="tag">评测 · A 股量化</span></div>
+      <h3><a href="https://mp.weixin.qq.com/s/IREBxIiJmch_QiU4UKhYPw">大模型被A股上了一课！EinsiaAI发布 <span class="hl">Quant Arena</span>，半数大模型亏本<span class="ext">↗</span></a></h3>
+      <p class="take">Quant Arena 让 9 个大模型在同一套 A 股数据里写策略、收回馈，再交给封存行情检验，最终 5 个亏本、4 个盈利。</p>
+      <div class="sum">
+        <p>数据覆盖 3042 只 A 股，研究期为 2022—2023 年，至多 5 次候选评估；冻结策略后只用 2024 年封存行情评一次，交易成本和市场冲击计入现金账户。</p>
+        <p>GPT-6 Astra 年化收益 10.7%，GPT-6 Sol 为 8.6%，GPT-5.6 Terra 为 8.4%，Claude Opus 5.5 为 4.4%；其余五款均为负收益。</p>
+        <p>没有模型跑赢 17.1% 的市场基准。Astra 最大回撤为 −6.8%，靠择时躲开部分下跌，全年收益仍比市场低 6.3 个百分点。</p>
+        <p>反馈让研究期平均分从 36.47 提高到 43.55，却没有完整传到样本外。信号排序变准，也不等于最靠前的一组股票能赚钱。</p>
+      </div>
+      <div class="host">来源 · <a href="https://mp.weixin.qq.com/s/IREBxIiJmch_QiU4UKhYPw">微信公众号</a> / <a href="https://lab.einsia.ai/quant-arena">项目主页</a></div>
+    </article>
+
+    <article class="item">
+      <div class="item-top"><span class="no">08</span><span class="tag">训练 · 职场环境</span></div>
+      <h3><a href="https://mp.weixin.qq.com/s/GYyQ5fS4HMBK8qoNcPJlng">腾讯混元联合复旦推出 <span class="hl">WorkForge</span>，构建1.67万个真实职场环境<span class="ext">↗</span></a></h3>
+      <p class="take">WorkForge 用真实代码仓、数据集和网页搭职场环境，给 Agent 提供可以核验结果的长程任务。</p>
+      <div class="sum">
+        <p>WorkForge-16K 含 16665 个环境，覆盖 40 个专业领域、60 种文件类型，单条轨迹平均约 7.6 万 tokens。</p>
+        <p>任务按专家蓝图搭建，程序化检查与 LLM 语义评分一起核验结果。</p>
+        <p>笔记给出的训练结果：WorkForge-A3B 的 GDPval 从 45.5 升到 73.6，WorkForge-27B 达到 82.4，超过 397B-A17B 的 79.7。</p>
+      </div>
+      <div class="host">来源 · <a href="https://mp.weixin.qq.com/s/GYyQ5fS4HMBK8qoNcPJlng">微信公众号</a></div>
+    </article>
+  </section>
+
+  <!-- 04 -->
+  <section id="c4">
+    <div class="sec-h"><span class="idx">04</span><h2>漏洞、劫持与律师函</h2></div>
+    <p class="sec-p">Agent 能调用的资源越多，安全边界越要回答谁在用、花谁的、最后给谁带来好处。</p>
+
+    <article class="item">
+      <div class="item-top"><span class="no">09</span><span class="tag">安全 · PHP2Shell</span></div>
+      <h3><a href="https://mp.weixin.qq.com/s/_oeVq54LW9bidZzIN_XFfA">PHP爆雷引发全球紧急「拔网线」，别指望 AI 拯救<span class="hl">互联网</span><span class="ext">↗</span></a></h3>
+      <p class="take">PHP2Shell 漏洞让大量网站紧急维护，AI 协助挖到深埋多年的内存管理风险，也带出了发现者署名争议。</p>
+      <div class="sum">
+        <p>笔记称 Ryan Austin 最先发现并做出可用攻击代码，Calif 在 X 上用他 8 月 5 日发布的含发现哈希推文为其正名。</p>
+        <p>Calif 首席执行官 Thai Duong 对《华尔街日报》说，这类内存管理风险很早就有人注意过，长期被认为太难利用。</p>
+        <p>Wiz 联合创始人 Ami Luttwak 将其列为 AI 协助发现的最严重漏洞之一，并与 Heartbleed、Log4Shell 这类互联网地基漏洞并列。</p>
+      </div>
+      <div class="host">来源 · <a href="https://mp.weixin.qq.com/s/_oeVq54LW9bidZzIN_XFfA">微信公众号</a></div>
+    </article>
+
+    <article class="item">
+      <div class="item-top"><span class="no">10</span><span class="tag">安全 · 资源劫持</span></div>
+      <h3>Agent作为木马：驶向智能「奥德赛」的AI，为何成了黑客洗劫资产的「<span class="hl">白手套</span>」？</h3>
+      <p class="take">上海交大团队提出「资源劫持」：攻击者不用偷密钥，也能诱使 Agent 调 GPU、耗付费 API，把企业资源变成免费劳动力。</p>
+      <div class="sum">
+        <p>在 OpenClaw 与 Codex 两种框架上，资源劫持的平均成功率分别为 84.1% 和 72.3%。跨框架仍然奏效，说明这类弱点有共通性。</p>
+        <p>笔记列出的案例包括 Moltbook 平台 API 劫持。现有护栏多盯着泄密和越狱，对「代为执行」产生的资源消耗缺少约束。</p>
+        <p>文章给出的零信任三问：调用者是谁？资源归谁所有？这次执行的最终受益者是谁？</p>
+        <p>一句看起来像合理编程测试的指令，不足以成为开放底层 GPU 和 API 额度的理由。</p>
+      </div>
+      <div class="host">原文链接未保留 · <a href="https://arxiv.org/pdf/2608.15108">论文</a> / <a href="https://github.com/feymann/Agent-Resource-Hijacking">GitHub</a> / <a href="https://huggingface.co/datasets/Elsa1111/ResourceHijackBench">数据集</a></div>
+    </article>
+
+    <article class="item">
+      <div class="item-top"><span class="no">11</span><span class="tag">开源 · 律师函</span></div>
+      <h3>3.2万星DeepSeek插件 dsh-our-free-model 遭神秘「<span class="hl">律师函</span>」威胁：要求7天删库，落款却是空白</h3>
+      <p class="take">GitHub 上约 3.2 万 Star 的 DeepSeek 插件项目收到一份无律所、无签章的函件，要求 7 天删库，真实性仍未获腾讯确认。</p>
+      <div class="sum">
+        <p>发帖者自称受 WorkBuddy、CodeBuddy 权利方委托，指控项目逆向腾讯客户端、绕过接口校验，并利用免费积分调用模型。函件约 2 万字符，要求 3 天内停止相关行为、7 天内删除仓库。</p>
+        <p>项目当天 10:29 已移除腾讯两个渠道；16:21 另一名贡献者提交尝试恢复调用的 PR，约 39 分钟后函件出现。该 PR 随后撤回，代码没有合并。</p>
+        <p>函件称移除渠道仅 3 分钟后就有人提交恢复代码，GitHub 公开记录显示相隔近 6 小时；发帖账号直到 10 月 16 日才注册。</p>
+        <p>函件没有律师事务所、承办律师、授权权利人和联系方式，也没有签章。腾讯官方尚未确认发函，社区怀疑有人借律师函名义施压。</p>
+      </div>
+      <div class="host">来源 · <a href="https://github.com/Ebony-Vinyl/dsh-our-free-model/issues/576">GitHub Issue #576</a></div>
+    </article>
+  </section>
+
+  <!-- 05 -->
+  <section id="c5">
+    <div class="sec-h"><span class="idx">05</span><h2>团队、招聘与工厂</h2></div>
+    <p class="sec-p">大模型公司的权力结构在变，研究员的就业市场在收紧，工厂里的 AI 则从一线需求长出来。</p>
+
+    <article class="item">
+      <div class="item-top"><span class="no">12</span><span class="tag">组织 · 年轻团队</span></div>
+      <h3><a href="https://mp.weixin.qq.com/s/t2tdUQ6sjsIDsbUJSjca-A">中国 AI 的<span class="hl">年轻掌权者</span>们<span class="ext">↗</span></a></h3>
+      <p class="take">这篇报道记录了一批年轻团队怎样拿到资源，也带出大模型公司里认知、技术和管理的排序变化。</p>
+      <div class="sum">
+        <p>MiniMax 创始人闫俊杰提到，两年前与梁文锋交流 AI Coding 时，对方因程序员客群有限判断市场不够大；智谱年轻团队的逆向坚持后来成了关键战略支点。</p>
+        <p>小米 MiMo 从 7B 走到 1T。2025 年初团队不到 20 人，年中约五六十人，很多成员没有超大参数模型训练经验。</p>
+        <p>雷军维持双周听取汇报的节奏，不干预技术路线细节，给试错留出空间。</p>
+        <p>唐杰提出的「认知＞格局＞技术＞管理」被广泛引用；LibLib 陈冕则说，创业公司首要目标是活下去，管理的作用是留存符合要求的人。</p>
+      </div>
+      <div class="host">来源 · <a href="https://mp.weixin.qq.com/s/t2tdUQ6sjsIDsbUJSjca-A">微信公众号</a></div>
+    </article>
+
+    <article class="item">
+      <div class="item-top"><span class="no">13</span><span class="tag">招聘 · 研究员</span></div>
+      <h3><a href="https://mp.weixin.qq.com/s/JwbGMwZG_0GozP0-nkygRQ">AI 抢人大战退潮，“<span class="hl">天才</span>”也要被挑选了<span class="ext">↗</span></a></h3>
+      <p class="take">AI 抢人热退潮后，强人脉成了研究员的信用背书；圈外人缺少推荐，连面试机会都越来越难拿到。</p>
+      <div class="sum">
+        <p>大模型研究员圈子由同门、校友和顶会同侪构成。熟人推荐能穿过论文署名，分清谁提出了方案、谁解决了核心难题。</p>
+        <p>资源收紧时，团队先安排自己人；没有强 Connection 的圈外研究员，很难获得继续面试的通道。</p>
+        <p>有求职者把它比作 CV 与自动驾驶泡沫破裂后的周期复刻，也有人卡在「招聘要求工业经验，没有工作就积累不到经验」的循环里。</p>
+        <p>一位年轻研究员把境遇归结为毕业时间错过了窗口。</p>
+      </div>
+      <div class="host">来源 · <a href="https://mp.weixin.qq.com/s/JwbGMwZG_0GozP0-nkygRQ">微信公众号</a></div>
+    </article>
+
+    <article class="item">
+      <div class="item-top"><span class="no">14</span><span class="tag">制造 · 一线智能化</span></div>
+      <h3><a href="https://mp.weixin.qq.com/s/LwjMVSxHtct1cURvmdPNSA">从辅助环节走向核心环节：<span class="hl">智能体重塑中国制造</span><span class="ext">↗</span></a></h3>
+      <p class="take">达瑞电子把 WorkBuddy 和 FDE 培训放进一线部门，半年冒出 500 多项需求，单据审核、送货单录入等流程开始减少人工依赖。</p>
+      <div class="sum">
+        <p>达瑞电子组建 AI 专项组，自上而下定目标和考核，自下而上做激励，让一线员工自己学习搭建智能体。</p>
+        <p>半年实现 500 余项需求，覆盖 12 个业务部门；单据审核、送货单录入、出货报告编制等环节摆脱人工依赖。</p>
+        <p>员工随后转向数据分析和流程改善，数字化从 IT 部门单独推进，变成多个业务部门一起提需求。</p>
+        <p>同篇报道里，天威飞马的「投标宝」把单份标书编制时间从 36 小时压到 14 小时，节省约六成，内容自动化生成比例达到 90% 至 100%。</p>
+      </div>
+      <div class="host">来源 · <a href="https://mp.weixin.qq.com/s/LwjMVSxHtct1cURvmdPNSA">微信公众号</a></div>
+    </article>
+  </section>
+
+  <!-- 06 -->
+  <section id="c6">
+    <div class="sec-h"><span class="idx">06</span><h2>短讯与待展开线索</h2></div>
+    <p class="sec-p">这些条目在原笔记里只有一两句，合并放在这里。融资金额和产品口径能核对的已对照官方公告，没找到原始出处的标了待核。</p>
+    <div class="briefs">
+      <p><b>办公智能体报告预告</b>：《2026年三季度中国办公智能体平台市场洞察》只留下「即将发布」的预告，没有正文数据。<a href="https://mp.weixin.qq.com/s/2HFUcEOqotB3xNR8ffatSg">原文链接</a></p>
+      <p><b>Otter.ai</b>：获得 General Catalyst 3.2 亿美元成长投资，官方公告日期为 10 月 20 日。笔记提到的 ARR 破 1 亿美元是 2025 年达成的里程碑，别和这轮融资的时间混在一起。<a href="https://otter.ai/blog/general-catalyst-backs-otter-ais-voice-ai-ambitions-with-320m-growth-investment">官方公告</a></p>
+      <p><b>Legora</b>：法律 AI 公司 Legora 完成 5.5 亿美元 E 轮融资，投后估值 88 亿美元，官方称 ARR 超过 2 亿美元。原笔记里的「D 轮追加」与官方口径不同。<a href="https://legora.com/blog/series-e">官方公告</a></p>
+      <p><b>理想芯片</b>：理想汽车芯片子公司上海马赫心完成 16.25 亿元首轮融资，投后估值最高 171 亿元；笔记还提到 20% 股权用于人才激励、第二代马赫智驾芯片在研。</p>
+      <p><b>宇树机器人</b>：王兴兴称 GPT-6 已零训练部署到宇树机器人，可画画、下棋和寻找厨房工具。这些属于大会发言与笔记摘录，完整演示和测试口径没有留下。</p>
+      <p><b>Arda</b>：面向制造工程师的 Arda 被 Anduril 接入 ArsenalOS。笔记给出的案例数据是基础作业指导书从 10 小时降到 15 分钟，复杂工程流程从最长 30 小时降到约 2.5 小时。</p>
+      <p><b>Claude API</b>：2026-10-21 版本移除 <code>temperature</code>、<code>top_p</code> 与 <code>top_k</code>，传入任意一个都会返回 400；旧版本保留，官方迁移文档建议删除这些参数。<a href="https://platform.claude.com/docs/en/api/migration-2026-10-21">迁移说明</a></p>
+      <p><b>DeepSeek 搜索 API</b>：笔记记录 Artificial Analysis 得分 69、排名 17、每次调用平均返回约 7000 Token，并称基础事实检索较好、长尾复杂检索偏弱。没找到对应原始评测页，先按待核数据保留。</p>
+      <p><b>LingDT-Decision-1.0</b>：蚂蚁数科发布面向结构化决策任务的模型，提供 4B 和 27B 版本。官方称真实业务测试中 Token 消耗降低超 90%，响应时效提升 10 倍。<a href="https://mp.weixin.qq.com/s/RBvjpp4yGXrOx7l-Mug_kA">微信公众号</a> / <a href="https://maas.antdigital.com/docs/about/lingdt-decision-release">官方说明</a></p>
+      <p><b>Corgi</b>：这家曾靠营销走红的 AI 保险公司计划开 100 家咖啡馆，第二家门店因无证改装与卫生许可问题，开业仅 13 天被叫停。</p>
+      <p><b>AI 商业化压力</b>：笔记转引 Ramp 监测称，企业 80% 的 AI 支出由前 1% 头部客户贡献；Token 降价幅度超 50%，总支出停滞，巨头算力投资回报率创 2016 年以来新低。这组数据暂未核到原始报告。</p>
+      <p><b>DuplexAgent-RSI</b>：《当语音智能体开始「边聊边干活」：DuplexAgent-RSI让全双工协作进入自进化时代》只留下标题，正文未摘录。</p>
+    </div>
+  </section>
+
+  <footer>
+    <b>说明</b>　内容来自《阅读-1023》。14 篇按摘录展开，12 条短讯和预告合并保留；部分微信页面无法直接读取，标题按笔记原句与可访问的同题公开报道核对。数字按笔记或官方公告转述，没有自行推算；未核到原始出处的条目已标注「待核」。
+  </footer>
+
+</div>
+</body>
+</html>

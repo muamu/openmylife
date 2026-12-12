@@ -12,9 +12,9 @@
 
 > 每日推荐 —— 宁缺毋滥，努力日更。
 
-- **2026-12-09** · [个人助理 12 月上洞察：四扇门开了，收银台还在别人手里](https://openmylife.xyz/articles/agent/personal-agent-dec-early.html) —— Meta Muse 欧盟上线、Muse Charm 美国开售、OpenAI Dots 全球推送、京东 JoyAI 免邀请码、蚂蚁灵光与阿宝合并，四个入口同一周落地。Muse 14 日留存 32.1% 反超 ChatGPT，但黑五到网一所有 AI 代理在 Stripe Link 上只做了 2000 万美元代理购物。
-- **2026-10-25** · [Kimi 3.1 发布即翻车？比起暗广营销，真正背刺用户的是额度](https://openmylife.xyz/articles/ai/kimi-k31-pr-crisis.html) —— 三条线同时起火，硬度完全不同：额度线有官方错误码与文档可复核，营销线最致命的一条至今只有单方截图。核心不是请 KOL，而是要求把商业内容伪装成自发口碑。
-- **2026-10-24** · [推理模型的审美三层结构](https://openmylife.xyz/articles/ai/reasoning-aesthetic-three-layers.html) —— 默认代码风格、文档调节层、前端 / 3D 执行力上限；审美差距有一部分是工作流差距，让模型「看见自己的产出」比换模型收益更大。
+- **2026-12-13** · [10 月 23 日，阅读分享](https://openmylife.xyz/articles/reading/2026-10-23-reading-digest.html) —— 26 条素材分 6 组：Codex 复盘与 Agent 协作方法、Today 的 Personal AI 长期评测、梁琪瑶谈玩具模型、RVCBench 与 Quant Arena、PHP2Shell 和资源劫持、年轻 AI 团队与制造业落地，末尾是融资和产品短讯。
+- **2026-11-22** · [11 月 22 日，阅读分享](https://openmylife.xyz/articles/reading/2026-11-22-reading-digest.html) —— 一天读到的 15 篇，按 7 个主题归组：Will Wright 的 AI 原生游戏 MyMems、游戏行业的 Token 运行账、Anthropic 上市六条趋势与创始人兄妹专访、腾讯的资本开支与商汤的模型路线、Meta Muse 的产品复盘、张涛谈 Manus、Gemini 4 的研发节奏、旅行者一号的相机和电池、具身智能评测论文、剑桥词典年度词 human。每篇一句结论加几条要点，原文标题与链接都保留。
+- **2026-11-17** · [11月17日 阅读速览：12 篇，6 组](https://openmylife.xyz/articles/reading/2026-11-17-reading-digest.html) —— 一天读到的 12 篇，按 6 个主题归组：木头姐的推理成本与 GDP 判断、英伟达 33 年的股权与 Top 5 邮件、黄仁勋之后的下一个周期、模型在真实工作区的评测、百灵的分段记忆实验、腾讯 WorkBuddy 的企业落地、魏小康谈 10 人团队、Photon 的 Agent 通信基建、生成现实与信任、工作的四层意义、双智能时代。每篇一句结论加几条要点，原文标题与链接都保留。
 
 ## 我是谁
 
