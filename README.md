@@ -12,9 +12,9 @@
 
 > 每日推荐 —— 宁缺毋滥，努力日更。
 
-- **2026-12-13** · [10 月 23 日，阅读分享](https://openmylife.xyz/articles/reading/2026-10-23-reading-digest.html) —— 26 条素材分 6 组：Codex 复盘与 Agent 协作方法、Today 的 Personal AI 长期评测、梁琪瑶谈玩具模型、RVCBench 与 Quant Arena、PHP2Shell 和资源劫持、年轻 AI 团队与制造业落地，末尾是融资和产品短讯。
-- **2026-11-22** · [11 月 22 日，阅读分享](https://openmylife.xyz/articles/reading/2026-11-22-reading-digest.html) —— 一天读到的 15 篇，按 7 个主题归组：Will Wright 的 AI 原生游戏 MyMems、游戏行业的 Token 运行账、Anthropic 上市六条趋势与创始人兄妹专访、腾讯的资本开支与商汤的模型路线、Meta Muse 的产品复盘、张涛谈 Manus、Gemini 4 的研发节奏、旅行者一号的相机和电池、具身智能评测论文、剑桥词典年度词 human。每篇一句结论加几条要点，原文标题与链接都保留。
-- **2026-11-17** · [11月17日 阅读速览：12 篇，6 组](https://openmylife.xyz/articles/reading/2026-11-17-reading-digest.html) —— 一天读到的 12 篇，按 6 个主题归组：木头姐的推理成本与 GDP 判断、英伟达 33 年的股权与 Top 5 邮件、黄仁勋之后的下一个周期、模型在真实工作区的评测、百灵的分段记忆实验、腾讯 WorkBuddy 的企业落地、魏小康谈 10 人团队、Photon 的 Agent 通信基建、生成现实与信任、工作的四层意义、双智能时代。每篇一句结论加几条要点，原文标题与链接都保留。
+- **2026-12-13** · [AI 大厂招聘情报 · 2026-12-13：23 家、5948 条 AI 岗位快照](https://openmylife.xyz/articles/ai/ai-bigtech-hiring-insight.html) —— 2026-12-13 官网快照：23 家中国 AI 公司、5948 条 AI 相关岗位，逐条保留岗位名、地点、类型、方向与来源链接，可按关键词、方向、公司、置信度筛选。
+- **2026-12-02** · [《创作的阻力》18 模块拆解：先认出敌人，再谈自律](https://openmylife.xyz/articles/reading/2026-12-02-war-of-art-knowledge-tree.html) —— 普莱斯菲尔德给「不想干活」起了个名字叫阻力。18 个模块分三卷：先认敌（六张面具）、再转职（职业选手的六条纪律）、最后超越（缪斯、领地与真我）。文末附反阻力日常自检清单。
+- **2026-11-14** · [11 月 14 日，阅读分享](https://openmylife.xyz/articles/reading/2026-11-14-reading-digest.html) —— 一天读到的 5 条，按 4 个主题归组：千问、豆包、元宝抢生活入口与四家抢办公 Agent 的入口之争、Personal Agent 会不会重蹈上一代语音助手的覆辙、黄东旭谈推理速度如何改变产品形态（本地 200+ tokens/s、Fireworks 跑到 1500 tokens/s）、王铁震谈开源这门生意与 Kimi K2 的时间窗口、Agent 的壁垒为什么落在运行环境上。每篇一句结论加几条要点，原文标题与链接都保留。
 
 ## 我是谁
 

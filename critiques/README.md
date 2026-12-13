@@ -62,6 +62,8 @@ tags: []
 - `critiques/creative-industry/2026-10-推理模型与游戏工业重估/` —— `kind: report`（HTML 报告，link-only）
 - `critiques/creative-industry/2026-11-Suno音乐创作入门指南/` —— `kind: report`（HTML 指南，平台规则为 2026-11 快照，额度与商用条款以官网为准）
 - `critiques/ai-industry/2026-11-AI-Studio-Max-Mode技能复刻/` —— `kind: report`（HTML 文章，复刻 AI Studio Max Mode 的 Agent skill：六阶段、六道门禁，早期版本尚未实测）
+- `critiques/ai-industry/2026-12-AI大厂招聘情报/` —— `kind: report`（HTML 报告，23 家中国 AI 公司、5948 条岗位的 2026-12-13 官网快照）
+- `critiques/ai-industry/2026-12-AI大厂招聘对比/` —— `kind: report`（HTML 报告，22 家公司两期官网快照逐岗位对比，按岗位 ID 复核 199 组改名）
 - `critiques/dating/2027-01-dating-product-advice.md` —— `kind: advice`
 
 ## 与 `notes/insights/` 的分工
