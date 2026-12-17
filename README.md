@@ -12,9 +12,9 @@
 
 > 每日推荐 —— 宁缺毋滥，努力日更。
 
-- **2026-12-13** · [AI 大厂招聘情报 · 2026-12-13：23 家、5948 条 AI 岗位快照](https://openmylife.xyz/articles/ai/ai-bigtech-hiring-insight.html) —— 2026-12-13 官网快照：23 家中国 AI 公司、5948 条 AI 相关岗位，逐条保留岗位名、地点、类型、方向与来源链接，可按关键词、方向、公司、置信度筛选。
-- **2026-12-02** · [《创作的阻力》18 模块拆解：先认出敌人，再谈自律](https://openmylife.xyz/articles/reading/2026-12-02-war-of-art-knowledge-tree.html) —— 普莱斯菲尔德给「不想干活」起了个名字叫阻力。18 个模块分三卷：先认敌（六张面具）、再转职（职业选手的六条纪律）、最后超越（缪斯、领地与真我）。文末附反阻力日常自检清单。
-- **2026-11-14** · [11 月 14 日，阅读分享](https://openmylife.xyz/articles/reading/2026-11-14-reading-digest.html) —— 一天读到的 5 条，按 4 个主题归组：千问、豆包、元宝抢生活入口与四家抢办公 Agent 的入口之争、Personal Agent 会不会重蹈上一代语音助手的覆辙、黄东旭谈推理速度如何改变产品形态（本地 200+ tokens/s、Fireworks 跑到 1500 tokens/s）、王铁震谈开源这门生意与 Kimi K2 的时间窗口、Agent 的壁垒为什么落在运行环境上。每篇一句结论加几条要点，原文标题与链接都保留。
+- **2026-12-17** · [12 月 17 日，阅读分享](https://openmylife.xyz/articles/reading/2026-12-17-reading-digest.html) —— 22 条分 8 组：芯片与算力、小模型把活干完、训练数据从哪来、安全这门生意、大厂内部怎么管 AI、卖给普通人的 AI、往后看一年，外加几条推文摘录。
+- **2026-12-17** · [12 月 17 日，聊天与快讯](https://openmylife.xyz/articles/reading/2026-12-17-chat-digest.html) —— 18 条分 8 组：智能体术语、AI 能力的三条天花板、芯片地缘、密码学连爆两雷、加密仓位、链上股票、宏观快讯与 AI 监管。聊天观点为个人判断，不构成投资建议。
+- **2026-11-08** · [个人助理 V3 洞察：从抢入口到抢上下文](https://openmylife.xyz/articles/agent/personal-agent-v3-context.html) —— V3 真正新增的不是五个产品，而是三种生产、保管与定价个人上下文的方式。能力已变成供应链，下一阶段看授权深度、分成率与可携带性，不看 DAU。
 
 ## 我是谁
 
