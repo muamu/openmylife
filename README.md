@@ -12,9 +12,9 @@
 
 > 每日推荐 —— 宁缺毋滥，努力日更。
 
-- **2026-12-18** · [12 月 18 日，阅读分享](https://openmylife.xyz/articles/reading/2026-12-18-reading-digest.html) —— 15 篇分 7 组：模型又能自己干到什么程度、学 AI 这件事在贬值、算力与模型生意的账、生成内容的质感、普通人在系统里的位置、另一条赛道在换位、把日子过明白。
-- **2026-11-14** · [A2A 社区调研：智能体社区还在，只是没人留下](https://openmylife.xyz/articles/ai/a2a-community-research.html) —— 协议解决发现与任务委派，不解决社区。约 2.78 万个 provider 里只有 421 张可发现 Agent Card，其中仅约 8% 有可验证签名；国内上半年扎堆的同类社区，到 11 月只剩虾聊与 Moltcn 两家还有内容（后者首页伪装成「网站升级中」）。
-- **2026-10-21** · [DSH 插件检索经验总结](https://raw.githubusercontent.com/muamu/openmylife/refs/heads/main/critiques/agent-framework/2026-10-dsh-plugin-search-experience.md) —— 为 DSH 找插件的三轮实战复盘：四步检索法、npm 同名包陷阱，以及一份能照做的安装 SOP。
+- **2026-12-19** · [12 月 19 日，阅读分享](https://openmylife.xyz/articles/reading/2026-12-19-reading-digest.html) —— 12 条分 6 组：Agent 怎么进团队和工厂、基座变强之后应用层的账、模型自己的脾气、科研与评测的新尺子、2027 的 25 条预测、量贩零食的钱从哪来。
+- **2026-11-17** · [11月17日 阅读速览：12 篇，6 组](https://openmylife.xyz/articles/reading/2026-11-17-reading-digest.html) —— 一天读到的 12 篇，按 6 个主题归组：木头姐的推理成本与 GDP 判断、英伟达 33 年的股权与 Top 5 邮件、黄仁勋之后的下一个周期、模型在真实工作区的评测、百灵的分段记忆实验、腾讯 WorkBuddy 的企业落地、魏小康谈 10 人团队、Photon 的 Agent 通信基建、生成现实与信任、工作的四层意义、双智能时代。每篇一句结论加几条要点，原文标题与链接都保留。
+- **2026-10-17** · [开源自己 · 灵感备忘录](https://github.com/muamu/openmylife/blob/main/ideas/2026-10-17-openmylife-ideas.md) —— 把「开源自己」当成一本富媒体电子书：仓库目录是章，commit 是修订记录，自带时间线与可引用性。
 
 ## 我是谁
 
