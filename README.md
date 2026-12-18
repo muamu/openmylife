@@ -12,9 +12,9 @@
 
 > 每日推荐 —— 宁缺毋滥，努力日更。
 
-- **2026-12-17** · [12 月 17 日，阅读分享](https://openmylife.xyz/articles/reading/2026-12-17-reading-digest.html) —— 22 条分 8 组：芯片与算力、小模型把活干完、训练数据从哪来、安全这门生意、大厂内部怎么管 AI、卖给普通人的 AI、往后看一年，外加几条推文摘录。
-- **2026-12-17** · [12 月 17 日，聊天与快讯](https://openmylife.xyz/articles/reading/2026-12-17-chat-digest.html) —— 18 条分 8 组：智能体术语、AI 能力的三条天花板、芯片地缘、密码学连爆两雷、加密仓位、链上股票、宏观快讯与 AI 监管。聊天观点为个人判断，不构成投资建议。
-- **2026-11-08** · [个人助理 V3 洞察：从抢入口到抢上下文](https://openmylife.xyz/articles/agent/personal-agent-v3-context.html) —— V3 真正新增的不是五个产品，而是三种生产、保管与定价个人上下文的方式。能力已变成供应链，下一阶段看授权深度、分成率与可携带性，不看 DAU。
+- **2026-12-18** · [12 月 18 日，阅读分享](https://openmylife.xyz/articles/reading/2026-12-18-reading-digest.html) —— 15 篇分 7 组：模型又能自己干到什么程度、学 AI 这件事在贬值、算力与模型生意的账、生成内容的质感、普通人在系统里的位置、另一条赛道在换位、把日子过明白。
+- **2026-11-14** · [A2A 社区调研：智能体社区还在，只是没人留下](https://openmylife.xyz/articles/ai/a2a-community-research.html) —— 协议解决发现与任务委派，不解决社区。约 2.78 万个 provider 里只有 421 张可发现 Agent Card，其中仅约 8% 有可验证签名；国内上半年扎堆的同类社区，到 11 月只剩虾聊与 Moltcn 两家还有内容（后者首页伪装成「网站升级中」）。
+- **2026-10-21** · [DSH 插件检索经验总结](https://raw.githubusercontent.com/muamu/openmylife/refs/heads/main/critiques/agent-framework/2026-10-dsh-plugin-search-experience.md) —— 为 DSH 找插件的三轮实战复盘：四步检索法、npm 同名包陷阱，以及一份能照做的安装 SOP。
 
 ## 我是谁
 
