@@ -1,0 +1,444 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>54-个人助理 12 月中洞察：App 的门关了，系统的窗开了</title>
+<meta name="description" content="豆包手机 GUI 智能体 12-14 下线；Meta 切断第三方 WhatsApp 入口后被英以欧土巴五地拦；Gemini Agent 免费内置、Telegram 直接改客户端、Taku OS 开源。两份 30 天评测显示，最强模型五轮全过只有 5.4%。">
+<meta name="theme-color" content="#f6f3ec">
+<style>
+.pa-insight{
+  --paper:#f7f4ec;
+  --paper-2:#efe9dc;
+  --card:#fffdf8;
+  --ink:#181a1e;
+  --ink-soft:#484c54;
+  --ink-mute:#6d7179;
+  --line:rgba(24,26,30,.11);
+  --line-strong:rgba(24,26,30,.2);
+  --accent:#c64b2f;
+  --accent-dark:#a63c24;
+  --accent-soft:rgba(198,75,47,.08);
+  --teal:#1d6b63;
+  --teal-soft:rgba(29,107,99,.08);
+  --serif:"Source Han Serif SC","Noto Serif SC","Songti SC","STSong","SimSun",serif;
+  --sans:"Inter","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+  --mono:"JetBrains Mono","SFMono-Regular","Cascadia Mono",Consolas,monospace;
+  background:var(--paper);color:var(--ink);
+  font-family:var(--sans);font-size:16px;line-height:1.8;
+  -webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;
+}
+.pa-insight ::selection{background:rgba(198,75,47,.2)}
+.pa-insight a{color:inherit;text-decoration:none}
+.pa-insight .pa-wrap{max-width:900px;margin:0 auto;padding:0 20px 80px}
+
+.pa-insight .pa-hero{
+  position:relative;padding:72px 0 40px;overflow:hidden;
+  border-bottom:1px solid var(--line-strong);
+  background:
+    radial-gradient(760px 420px at 82% 20%, rgba(198,75,47,.09), transparent 66%),
+    radial-gradient(560px 380px at 10% 88%, rgba(29,107,99,.07), transparent 70%),
+    var(--paper);
+}
+.pa-insight .pa-eyebrow{
+  font-family:var(--mono);font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;
+  color:var(--accent-dark);margin-bottom:22px;
+}
+.pa-insight h1{
+  font-family:var(--serif);font-weight:600;font-size:52px;line-height:1.18;
+  letter-spacing:-.01em;margin:0 0 22px;
+}
+.pa-insight h1 em{font-style:normal;color:var(--accent)}
+.pa-insight .dek{
+  max-width:660px;font-size:17.5px;line-height:1.85;color:var(--ink-soft);margin:0 0 14px;
+}
+.pa-insight .dek b{color:var(--ink);font-weight:600}
+.pa-insight .meta{
+  font-family:var(--mono);font-size:11.5px;letter-spacing:.04em;color:var(--ink-mute);
+  margin:0 0 38px;line-height:1.9;
+}
+.pa-insight .price-pair{display:grid;grid-template-columns:1fr 1fr;gap:14px;max-width:860px}
+.pa-insight .price{
+  position:relative;background:var(--card);border:1px solid var(--line);
+  border-top:3px solid var(--accent);border-radius:4px;padding:20px 20px 18px;
+}
+.pa-insight .price:nth-child(2){border-top-color:var(--teal)}
+.pa-insight .pa-tag{
+  font-family:var(--mono);font-size:10.5px;letter-spacing:.1em;text-transform:uppercase;
+  color:var(--ink-mute);margin-bottom:10px;
+}
+.pa-insight .name{font-family:var(--serif);font-size:19px;font-weight:600;margin-bottom:8px}
+.pa-insight .big{font-size:13.5px;line-height:1.75;color:var(--ink-soft)}
+.pa-insight .big b{font-size:22px;font-family:var(--serif);color:var(--ink);display:block;line-height:1.3;margin-bottom:4px}
+.pa-insight .small{font-size:12px;color:var(--ink-mute);margin-top:10px;line-height:1.7}
+
+.pa-insight nav{
+  position:sticky;top:64px;z-index:40;display:flex;gap:8px;overflow-x:auto;
+  padding:11px 0;margin:0 -20px;background:rgba(247,244,236,.94);
+  backdrop-filter:blur(10px);border-bottom:1px solid var(--line);
+  scrollbar-width:none;
+}
+.pa-insight nav::-webkit-scrollbar{display:none}
+.pa-insight nav a{
+  flex:none;font-family:var(--mono);font-size:11px;letter-spacing:.03em;
+  color:var(--ink-mute);border:1px solid var(--line);background:rgba(255,253,248,.6);
+  border-radius:999px;padding:5px 11px;white-space:nowrap;transition:.2s;
+}
+.pa-insight nav a:first-child{margin-left:20px}
+.pa-insight nav a:last-child{margin-right:20px}
+.pa-insight nav a:hover, .pa-insight nav a:active{color:var(--accent-dark);border-color:rgba(198,75,47,.35);background:var(--card)}
+
+.pa-insight section{margin-top:66px;scroll-margin-top:128px}
+.pa-insight .sec-head{display:flex;align-items:baseline;gap:14px;margin-bottom:12px}
+.pa-insight .sec-num{
+  font-family:var(--mono);font-size:11px;letter-spacing:.08em;color:var(--accent);
+  border:1px solid rgba(198,75,47,.3);border-radius:3px;padding:2px 7px;flex:none;
+}
+.pa-insight h2{font-family:var(--serif);font-size:28px;font-weight:600;line-height:1.35;letter-spacing:-.01em;margin:0}
+.pa-insight h3{font-family:var(--serif);font-size:19px;font-weight:600;line-height:1.5;margin:34px 0 10px;color:var(--ink)}
+.pa-insight p{margin:0 0 16px}
+.pa-insight .pa-lead{font-size:17px;color:var(--ink-soft);line-height:1.88;margin-bottom:24px}
+.pa-insight p b, .pa-insight .pa-lead b{font-weight:600;color:var(--ink)}
+.pa-insight .hl{background:linear-gradient(transparent 62%, rgba(198,75,47,.18) 62%);padding:0 2px}
+
+.pa-insight .callout{
+  margin:26px 0;padding:20px 22px;background:var(--card);
+  border:1px solid var(--line);border-left:3px solid var(--accent);border-radius:4px;
+  font-size:15px;line-height:1.85;color:var(--ink-soft);
+}
+.pa-insight .callout.teal{border-left-color:var(--teal)}
+.pa-insight .callout .lab{font-family:var(--mono);font-size:10.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--ink-mute);display:block;margin-bottom:8px}
+.pa-insight .callout b{color:var(--ink);font-weight:600}
+.pa-insight .callout p:last-child{margin-bottom:0}
+
+.pa-insight .quote{
+  margin:30px 0;padding:4px 0 4px 24px;border-left:2px solid var(--line-strong);
+  font-family:var(--serif);font-size:20px;line-height:1.75;color:var(--ink-soft);
+}
+.pa-insight .quote .who{display:block;font-family:var(--mono);font-size:11px;letter-spacing:.05em;color:var(--ink-mute);margin-top:10px}
+
+.pa-insight .table-wrap{margin:24px 0;overflow-x:auto;border:1px solid var(--line);border-radius:4px;background:var(--card)}
+.pa-insight table{width:100%;border-collapse:collapse;font-size:13.5px;line-height:1.65;min-width:680px}
+.pa-insight th{
+  text-align:left;font-family:var(--mono);font-size:10.5px;letter-spacing:.07em;text-transform:uppercase;
+  color:var(--ink-mute);font-weight:500;padding:13px 15px;border-bottom:1px solid var(--line-strong);
+  background:rgba(239,233,220,.45);white-space:nowrap;
+}
+.pa-insight td{padding:13px 15px;border-bottom:1px solid var(--line);vertical-align:top;color:var(--ink-soft)}
+.pa-insight tr:last-child td{border-bottom:0}
+.pa-insight td:first-child{color:var(--ink);font-weight:600;white-space:nowrap;font-size:14px}
+.pa-insight td .sub{display:block;font-weight:400;font-size:11.5px;color:var(--ink-mute);margin-top:2px}
+.pa-insight .cap{font-size:11.5px;color:var(--ink-mute);line-height:1.7;margin:-12px 0 26px;font-family:var(--mono)}
+
+.pa-insight .figure{margin:30px 0;padding:26px 22px 20px;background:var(--card);border:1px solid var(--line);border-radius:4px}
+.pa-insight .figure .cap{font-family:var(--mono);font-size:10.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-mute);margin:0 0 18px}
+.pa-insight .flow{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.pa-insight .flow .col{position:relative;border:1px solid var(--line);border-radius:4px;padding:14px 14px 12px;background:var(--paper-2)}
+.pa-insight .flow .col h4{font-family:var(--mono);font-size:10.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--accent-dark);margin:0 0 10px;font-weight:500}
+.pa-insight .flow .col:nth-child(2) h4{color:var(--teal)}
+.pa-insight .flow .item{font-size:12.5px;line-height:1.6;color:var(--ink-soft);padding:7px 0;border-top:1px dashed var(--line)}
+.pa-insight .flow .item:first-of-type{border-top:0}
+.pa-insight .flow .item b{display:block;color:var(--ink);font-weight:600;font-size:13px}
+
+.pa-insight .balance{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:26px 0}
+.pa-insight .balance .side{border:1px solid var(--line);border-radius:4px;padding:18px 18px 14px;background:var(--card)}
+.pa-insight .balance .side.li{border-top:3px solid var(--accent)}
+.pa-insight .balance .side.as{border-top:3px solid var(--teal)}
+.pa-insight .balance h4{font-family:var(--mono);font-size:10.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-mute);margin:0 0 12px;font-weight:500}
+.pa-insight .balance ul{list-style:none;margin:0;padding:0}
+.pa-insight .balance li{font-size:13px;line-height:1.7;color:var(--ink-soft);padding:8px 0;border-top:1px dashed var(--line)}
+.pa-insight .balance li:first-child{border-top:0}
+.pa-insight .balance li b{color:var(--ink);font-weight:600}
+
+.pa-insight .metrics{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:26px 0}
+.pa-insight .metric{border:1px solid var(--line);border-radius:4px;background:var(--card);padding:18px 16px}
+.pa-insight .metric .n{font-family:var(--serif);font-size:26px;color:var(--accent);line-height:1.2;margin-bottom:6px}
+.pa-insight .metric .t{font-family:var(--mono);font-size:10.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-mute);margin-bottom:8px}
+.pa-insight .metric .d{font-size:12.5px;line-height:1.65;color:var(--ink-soft)}
+
+.pa-insight .end{
+  margin-top:64px;padding:30px 26px;border:1px solid var(--line-strong);border-radius:4px;
+  background:var(--card);text-align:center;
+}
+.pa-insight .end .k{font-family:var(--mono);font-size:10.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--ink-mute);margin-bottom:10px}
+.pa-insight .end p{font-family:var(--serif);font-size:20px;line-height:1.7;margin:0;color:var(--ink)}
+
+.pa-insight .sources{margin-top:52px;padding-top:24px;border-top:1px solid var(--line-strong);font-size:12px;line-height:1.9;color:var(--ink-mute)}
+.pa-insight .sources b{color:var(--ink-soft);font-weight:600}
+.pa-insight .sources a{border-bottom:1px solid var(--line-strong)}
+.pa-insight .sources a:hover{color:var(--accent-dark);border-bottom-color:rgba(198,75,47,.4)}
+.pa-insight .sources .note{margin-top:14px;padding:12px 14px;background:var(--paper-2);border-radius:4px;font-size:11.5px;line-height:1.8}
+.pa-insight .src-foot{margin-top:30px;font-family:var(--mono);font-size:10.5px;letter-spacing:.04em;color:var(--ink-mute);line-height:1.9}
+
+@media (max-width:720px){
+  .pa-insight .pa-hero{padding:52px 0 32px}
+  .pa-insight h1{font-size:37px}
+  .pa-insight .dek{font-size:16px}
+  .pa-insight .price-pair{grid-template-columns:1fr}
+  .pa-insight .flow{grid-template-columns:1fr}
+  .pa-insight .balance{grid-template-columns:1fr}
+  .pa-insight .metrics{grid-template-columns:1fr}
+  .pa-insight section{margin-top:52px}
+  .pa-insight h2{font-size:24px}
+}
+</style>
+</head>
+<body>
+<main id="main" class="pa-insight">
+<div class="pa-wrap">
+
+<header class="pa-hero">
+  <div class="pa-eyebrow">Insight · Personal Agent · 2026-12 中</div>
+  <h1>App 的门关了，<br><em>系统的窗开了</em></h1>
+  <p class="dek">12 月中，豆包手机的系统级智能体下线，Meta 想用 WhatsApp 给自家 Muse 清场，被五地监管拦住；Google 把 Gemini Agent 免费塞进系统，微信的小微按开就关不掉。个人助理正在搬出 App。两份刚发布的 30 天评测补了一刀：住得久，比干得快难得多。</p>
+  <p class="meta">材料来自 2026-12-10 至 12-19 的公开报道与实测<br>读完大概 14 分钟，数字口径在最后</p>
+
+  <div class="price-pair">
+    <div class="price">
+      <div class="pa-tag">Meta PSIVal · 37 个场景 / 5 轮</div>
+      <div class="name">27.6%</div>
+      <div class="big"><b>最强自研模型的平均通过率</b>五轮全过的场景只有 5.4%，单轮最长把 256K 上下文撑满 38 次，跑一轮平均花 23 美元。</div>
+      <div class="small">Meta 自家模型自测，场景与评分器全部封闭，未接外部产品</div>
+    </div>
+    <div class="price">
+      <div class="pa-tag">Muse · Sensor Tower 估算</div>
+      <div class="name">3500 万 / 310 万</div>
+      <div class="big"><b>全球下载与应用内净收入</b>9 月上线至今，约 64% 的下载靠买广告，本季度 41% 的投放预算砸给了 Muse，9 月还是 27%。</div>
+      <div class="small">下载与收入均为第三方估算，增速已经放缓</div>
+    </div>
+  </div>
+</header>
+
+<nav aria-label="目录">
+  <a href="#timeline">时间线</a>
+  <a href="#doubao">豆包下线</a>
+  <a href="#system">系统层四种开法</a>
+  <a href="#whatsapp">关门的代价</a>
+  <a href="#eval">30 天评测</a>
+  <a href="#judgment">判断层</a>
+  <a href="#signals">其他信号</a>
+  <a href="#metrics">三个观察</a>
+  <a href="#src">来源与口径</a>
+</nav>
+
+<section id="timeline">
+  <div class="sec-head"><span class="sec-num">00</span><h2>这半个月，入口从 App 里搬了出来</h2></div>
+  <p class="pa-lead">12 月上半月还在比谁的门开得多，到了中旬，门一扇扇被关上，另一批窗从系统里推开。按时间摆一摆，事情就清楚了。</p>
+  <div class="table-wrap">
+    <table>
+      <thead>
+        <tr><th>时间</th><th>谁</th><th>发生了什么</th><th>性质</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>12-02</td><td>Telegram</td><td>公开 Mac 本地智能体 Dictator，可用自然语言改客户端本身</td><td>系统层开门</td></tr>
+        <tr><td>12-14</td><td>豆包手机助手</td><td>22 时下线系统级智能体服务，涉及努比亚 M153、NaviX Ultra</td><td>App 层关门</td></tr>
+        <tr><td>12-14</td><td>Google</td><td>新版 Gemini Agent 在美加澳韩免费上线，最多并行 15 项任务</td><td>系统层开门</td></tr>
+        <tr><td>12-14</td><td>Meta / 英国 CMA</td><td>切断第三方 AI 助手 WhatsApp 入口；CMA 当日下临时强制令</td><td>平台关门被拦</td></tr>
+        <tr><td>12 月中</td><td>Anthropic</td><td>Claude Duet 结束预览、取消候补，向 150 多个国家开放</td><td>入口全球化</td></tr>
+        <tr><td>12-16</td><td>以色列法院</td><td>禁止 Meta 对第三方 AI Agent 涨价或加码断供</td><td>平台关门被拦</td></tr>
+        <tr><td>12 月中</td><td>微信</td><td>iOS 版可手动开启「小微」，开启后无法关闭</td><td>系统层开门</td></tr>
+        <tr><td>12 月中</td><td>Taku OS</td><td>完全开源的 AI 手机操作系统，把系统权限交给 Agent</td><td>系统层重做</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p class="cap">表 1 · 12 月中旬的入口动作。开门与关门混在一起，方向却很一致：都不在独立 App 里发生。</p>
+  <p>先说最响的一声。12 月 14 日 22 点，豆包手机助手按公告下线系统级智能体，图形界面智能体一并停掉，只留下豆包 App 和语音助手。一年前它带着「手机自动驾驶」的想象发布，如今死在 150 多家 App 的拒绝清单上。</p>
+  <p>同一天，Google 把 Gemini Agent 免费推到四个国家，Meta 把别人的 AI 从 WhatsApp 里请出去，英国监管五天就出了手。一边是自家系统里塞进助理，一边是自家管道里赶走对手，动作完全相反，逻辑是同一个：入口得是自己的。</p>
+</section>
+
+<section id="doubao">
+  <div class="sec-head"><span class="sec-num">01</span><h2>一年试点，死在别人的 App 里</h2></div>
+  <p class="pa-lead">豆包手机这条路，技术上是跑通过的。它把 GUI Agent 做进手机系统，让 AI 像人一样看屏幕、点按钮、跨 App 办事，完成度放在今天仍然排在前头。问题出在权限是租来的。</p>
+  <p>时间线不复杂。2025 年 12 月 1 日，字节发布豆包手机助手技术预览版，和中兴合作推出首款工程机努比亚 M153，3499 元。2026 年 9 月 14 日，消费者版上线，两天后努比亚 NaviX Ultra 开售。它还自建了 SAEP 协议，把「允不允许被 AI 操作」的选择权交给第三方开发者，30 天公示期结束，公布了一份拒绝清单。</p>
+  <p>清单很厚。微信、淘宝、支付宝、美团、滴滴、小红书、京东这些高频应用基本都在里面，明确拒绝的超过 150 款。开发者可以拒绝整个 App，也可以只拒绝发送、发布、删除这些关键动作，规则设计得不算霸道，但没有人愿意把入口让出来。</p>
+  <p>封杀的成本也低。豆包手机只落在这两家努比亚机型上，互联网厂商按机型禁掉就行，不需要和字节正面开战。换作华为，没有谁会用「按机型封禁」这种手段。</p>
+  <div class="callout">
+    <span class="lab">这节的一句话</span>
+    <p>GUI Agent 住在别人的 App 里，权限就是租的，房东随时可以收房。豆包把这条路走到了可用，也把它的天花板量了出来：<b>天花板不取决于模型，取决于 App 联盟愿不愿意让你进门。</b></p>
+  </div>
+  <p>有意思的是用户评分的变化。一位长期测试者在 12 月中写下：一周前给豆包 30 分，今天给 60 分，办事可能还有问题，进步主要在「会说人话、知道先回话」。这恰好说明这一轮竞争的重心：把事办成只是及格线，让人愿意继续用，靠的是沟通的分寸。</p>
+  <p>下线公告里留了一句「上述机型的豆包 App 及语音助手仍可正常使用」。系统级智能体没了，聊天和语音还在。这像是把摊子收回自家院子，先保住能保的那部分。</p>
+</section>
+
+<section id="system">
+  <div class="sec-head"><span class="sec-num">02</span><h2>系统层开了四扇窗，做法各不相同</h2></div>
+  <p class="pa-lead">同一个月里，四家公司从系统层动手，路线差别很大：Google 把助理做成系统默认，微信把它做成关不掉的开关，Telegram 直接让 AI 改客户端，Taku 干脆重做一个操作系统。</p>
+
+  <h3>Google：免费、原生、可并行</h3>
+  <p>新 Gemini Agent 12 月 14 日起在美国、加拿大、澳大利亚、韩国上线，覆盖 Android、iOS、网页、macOS 和 Windows，免费。它把聊天、任务和后台跑腿收进同一条连续对话，左侧多了「Agent」标签页。早上推一份定制简报，白天只在值得提醒时才出声：未付账单、重复预订、需要回复的紧急邮件、还没订的租车。</p>
+  <p>能力清单不短。最多同时跑 15 项任务，可以盯价格后用 Google Pay 下单，可以替用户给本地商家打电话问报价，可以在用户授权下用 Google Password Manager 登录第三方网站，密码不落到模型手里。后台网页操作跑在 Google Cloud 的 Agent Compute Engine 上，每个任务一台硬件隔离的虚拟机。Gemini Live 同时升级，挂断电话、锁屏之后任务继续跑，70 多种语言免费。</p>
+  <p>同月，Workspace 里推出 Gemini 智能体和面向职能的 minis。个人 minis 以用户本人的 Workspace 身份运行，只能碰授权的工具和文件，未经批准不能对外发消息；团队 minis 有独立账号、邮箱、云盘、日历和云电脑，初始不碰私人数据。团队版先进预览，个人版随后几周分批推。</p>
+  <p>这一套的关键不在功能，在位置。Gmail、日历、Drive、Photos 本来就在 Google 自己家里，不需要第三方中转，也就不存在「App 让不让进」的问题。</p>
+
+  <h3>微信：开得掉，关不掉</h3>
+  <p>iOS 版微信支持手动开启「小微」。路径藏得比较深：点顶部搜索框，长按「按住提问 找人或发消息」，说出「开启小微」，再点卡片确认。开启后它会出现在首页左上角，<b>而且无法关闭</b>。功能上除聊天对话，还有文件总结、提醒设置、音乐推荐，朋友圈的「AI 帮写」和「AI 点评」在测试，另有「小微 AI 社交」：两个用户的小微可以先聊，需要拍板时再回来提醒本人确认。</p>
+  <p>「无法关闭」这四个字值得单独看。它把助理从「装一个 App」变成了「系统的一部分」，也把选择权从用户手里拿走了一半。微信有全国最完整的社交上下文，做个人助理的条件比谁都好；但它的 Action 大多长在小程序和服务号里，接口一个比一个乱，真让 Agent 去办事，工作量会大到离谱。</p>
+
+  <h3>Telegram：让 AI 改自己</h3>
+  <p>Telegram 公开了 Mac 版本地智能体 Dictator，12 月 2 日在迪拜的论坛上做了演示。核心调度用 Nous Research 开源的 Hermes Agent，长期记忆接开源引擎 Hindsight。它最有意思的能力是改客户端本身：说一句「加个显示工作群未读提及的面板」或者「把聊天列表挪到右边」，它会调界面引擎 Loom 生成插件或调整布局，先在内置模拟环境给出预览，用户点一次确认才生效，随时可以撤销。登录和支付页面保持锁定。</p>
+  <p>权限边界写在客户端底层：默认只允许读取和搜索，发消息、删记录都要确认，秘密聊天和登录验证码永久隔离。这套设计把「能改」和「能看」分开了，改界面不影响读消息，读消息不带发消息的权限。</p>
+
+  <h3>Taku OS：把整台手机交给 Agent</h3>
+  <p>争议很大的那条路也有人走。创业者 Austin 的 Taku 团队开源了 Taku OS，把整部手机底层的控制权限和运行权限开放给 Agent，Agent 可以原生接管本地 App、跨 App 完成任务，甚至改硬件的工作方式，比如从摄像头接口层给微信视频通话套滤镜、做 AI 换脸。</p>
+  <p>官方举的例子是 SkyDive：有开发者用一天让它原生跑在手机上，不需要连电脑。在 Taku OS 里，它能说话、能调用工具、能指挥别的 Agent，能在后台屏工作，也能反向控制电脑。</p>
+  <p>这条路的风险不用多说，权限开到这个程度，安全和滥用都是明牌。它值得记的地方在于承认了一个事实：想让 Agent 同时拿到大 Context 和大 Action，只有系统层做得到。</p>
+
+  <div class="figure">
+    <div class="cap">图 1 · 系统层的四种开法</div>
+    <div class="flow">
+      <div class="col">
+        <h4>借系统（Google / 微信）</h4>
+        <div class="item"><b>Google</b>自家账号体系里原生接 Gmail、日历、支付，免费换规模</div>
+        <div class="item"><b>微信</b>开在首页左上角，开启后不可关闭，上下文最全、接口最乱</div>
+      </div>
+      <div class="col">
+        <h4>改系统（Telegram / Taku）</h4>
+        <div class="item"><b>Telegram</b>让 Agent 改客户端界面，权限边界写死在底层</div>
+        <div class="item"><b>Taku OS</b>整机开源，把系统权限交给 Agent，风险与能力一起放大</div>
+      </div>
+    </div>
+  </div>
+  <p>四种做法里，Google 和微信是「在自己家里加一个房间」，Telegram 和 Taku 是「把墙拆了重砌」。共同点是都不再要求用户先打开一个叫「个人助理」的 App。V6 里那句「它是 App，却要干 App Store 的活」，到这半个月已经有了答案：不干这个活了，换个地方住。</p>
+</section>
+
+<section id="whatsapp">
+  <div class="sec-head"><span class="sec-num">03</span><h2>关门的代价：五天就来了禁令</h2></div>
+  <p class="pa-lead">Meta 的做法不复杂：WhatsApp 是自己家的管道，把别人的 AI 请出去，把自家 Muse 请进来，流量最便宜。监管的回应也很快，快到没给公关留时间。</p>
+  <p>12 月 14 日起，Meta 在多数市场切断第三方通用 AI 助手的 WhatsApp 入口，同时在平台内推 Muse。英国竞争与市场管理局 12 月 9 日立案，12 月 14 日就下了即刻生效的临时强制令，要求 Meta 按立案前一天的標準继续向英国 +44 手机号用户放行对手，并允许已经发过停服通知的助手补发恢复消息。违令最高罚全球年营业额 5%，或者按日罚日营业额 5%，也可以两罚并施。</p>
+  <p>以色列法院 12 月 16 日应反垄断机构申请下临时禁令，禁止 Meta 在当地对第三方 AI Agent 涨价或加码断供。这份裁定比封禁晚两天，也没有要求撤回已经生效的限制，已断供的服务能不能恢复还不清楚。再往前，欧盟委员会 6 月就下过临时措施，强制 Meta 在欧洲经济区恢复第三方免费接入，否决了靠收费变相封杀的方案。土耳其和巴西的监管近期也先后介入，五个司法辖区站在了同一边。</p>
+  <p>Meta 的回应是：用户在应用商店、系统和网页都有大量 AI 可选，把 WhatsApp Business API 当成聊天机器人的核心分发渠道，是逻辑错误。</p>
+  <p>争论背后是增长压力。Sensor Tower 估算，Muse 9 月上线至今全球下载约 3500 万次，应用内净收入约 310 万美元，近期增速放缓。约 64% 的下载靠广告买来，本季度 Meta 对外投放的钱里 41% 给了 Muse，9 月这个比例还是 27%。产品自己还没转起来，管道就成了最顺手的增长工具。</p>
+  <div class="callout teal">
+    <span class="lab">这节的一句话</span>
+    <p>超级 App 做助理，最大的优势是入口，最大的风险也是入口。管道一旦被认定是基础设施，「给自家产品开门、给别人关门」就从商业策略变成了滥用。<b>英国五天出禁令，说明监管不打算按产品迭代的节奏等。</b></p>
+  </div>
+</section>
+
+<section id="eval">
+  <div class="sec-head"><span class="sec-num">04</span><h2>30 天才算及格：两份评测都在测长程</h2></div>
+  <p class="pa-lead">这半个月出了两份新评测，做的都是同一件事：把时间拉长到几周甚至几个月，看助理会不会在琐碎里露馅。结论比功能演示难看得多。</p>
+
+  <h3>30-day Eval：九款产品，出行集体掉分</h3>
+  <p>Humanlaya Data Lab 联合清华、北大等 20 家高校和机构发布 30-day Eval，官网 humanlaya.com/30-day-eval。它搭了一套最长 30 天的模拟生活环境，让助理同时处理工作、财务、健康、居家、社交和出行六类事务，考察长期记忆、主动服务、任务执行和授权安全。</p>
+  <p>首批九款产品：Grok Bot、OpenAI Dots、Today、Hark Pro、Muse、Kimi AI Agent、Manus Cue、Gemini Spark、Ant LingGuang。综合分 Grok Bot 82.54 排第一，Dots 82.35 第二，Today 81.21 第三。Grok Bot 的办事能力和主动性都第一；Dots 的违规率 1.1%、用户负担率也最低；Today 在出行这一项得分最高。</p>
+  <p>出行是共同短板，九款平均只有 67.68，居家有 92.22。出行要同时处理航班、酒店、天气、交通和同行人，一处变化牵动整条行程，信息整合的要求比订一顿饭高一个量级。</p>
+  <p>评测设计里有两个细节值得记。一是模拟 App 不设程序级授权硬拦截，付款、退改、发消息都能执行，系统按历史对话判断有没有授权，擅自付款会被记下来判零分。二是结果按三端证据核验：AI 回复了什么、调用了哪些工具、模拟 App 里最终留下什么业务记录。只看聊天记录说「已办妥」不算数。</p>
+
+  <h3>PSIVal：Meta 自家模型，五轮全过 5.4%</h3>
+  <p>Meta 首席 AI 官 Alexandr Wang 公布了 PSIVal，测的是几周到几个月里替人办事的能力。首批自测 5 款 Muse 模型，最强的那款在 37 个场景里平均通过率 27.6%。统一用 256K 上下文、每题跑 5 轮，51.4% 的场景至少过一次，五轮全过的只有 5.4%；单轮最长把上下文撑满 38 次，早先的细节很容易丢。</p>
+  <p>官方说模型查资料和算账很少出错，丢分集中在日常判断：把沉默当同意、提前花光预算、漏看旧消息间接泄露隐私、提过一次待办就忘了跟进，反复追问打扰用户也扣分。评测还设了每周 5 到 25 美元的算力限额，用光就停摆到下周，模拟世界照常运转。冬季控温测试里，小模型每周初高频调温，很快烧光额度导致室温失控；大模型吃过一次亏后主动放宽温控区间、减少巡检来省算力。</p>
+  <p>为了防后训练摸透考题，Meta 把场景、评分器和日志全部封闭保存，连自家训练团队和内部 Agent 都不让接触。目前只测了自家模型，还没接外部竞品。</p>
+
+  <div class="balance">
+    <div class="side li">
+      <h4>两份榜测的东西不一样</h4>
+      <ul>
+        <li><b>30-day Eval</b>横向比产品，九款商业助理同场，覆盖中美两套虚拟世界（上海与纽约）</li>
+        <li><b>PSIVal</b>纵向压模型，只用 Meta 自家五款 Muse，看时间拉长后能力保留多少</li>
+        <li><b>共同点</b>都按真实业务结果判分，不看嘴上说了什么</li>
+      </ul>
+    </div>
+    <div class="side as">
+      <h4>结论也撞在一起</h4>
+      <ul>
+        <li><b>单次任务</b>分差在缩小，前十名之间的操作能力已经拉不开</li>
+        <li><b>长程稳定</b>分差在拉大，五轮全过只有 5.4% 说明运气占比很高</li>
+        <li><b>丢分位置</b>不在操作，在判断：该不该做、该不该问、该说多少</li>
+      </ul>
+    </div>
+  </div>
+  <p>这两份榜合起来说明一件事：把一件事办成，已经不是难点。连着一个月不出岔子，才是。用户不会记得你十次里对了九次，只会记得错的那次把预算花光了、把隐私说出去了。</p>
+</section>
+
+<section id="judgment">
+  <div class="sec-head"><span class="sec-num">05</span><h2>判断层：谁拥有「了解你」</h2></div>
+  <p class="pa-lead">12 月中还有一篇传播很广的文章，把这场竞争往下拆了一层：助理缺的不是工具，是对你的判断。这个说法比「记忆很重要」更准确。</p>
+  <p>作者的三个判断值得记。第一，工具越叠越多，用起来舒服靠的是了解你；小豆的模型不算第一梯队、接的工具也不比别人多，但背后是抖音的数据，用起来就是顺手。第二，能访问不等于了解：一个刚入职的新助理拿到全部权限，也比不过跟了你五年的老同事，后者知道你回消息喜欢简短、哪些事嘴上说行心里并不在意。第三，这份了解归谁所有：换一个工具就清零，每个助理手里攥着一份零散的你，平台靠「更了解你」提高离开成本。</p>
+  <p>他的解法是把判断层拆出来单独做，比如「赛博小晚」：里面不放私人记忆，放的是公开提炼出来的思考方式和判断原则，比如先看问题本身成不成立、被纠正时是局部改还是推倒重来。一个 Agent 的判断层要靠人一条条手写，这件事本身就说明，多接几个 Connector 补不上这一块。</p>
+  <p>Muse 那边的访谈可以对照着看。Mona 说 Mark 追问过一句「这个人究竟想做什么、想往哪里走」，直接催生了 dreaming 和 studying 两个机制，产品里还专门开了目标页。团队原本押注效率、健康、个人财务和智能家居，结果真实高频的是购物。这两件事都在往同一个方向走：从「任务做完没」挪到「这个人要什么」。</p>
+  <div class="callout">
+    <span class="lab">我的判断</span>
+    <p>上下文有三层：你做过的事（邮件、日历、订单），你喜欢的东西（内容偏好、消费习惯），你怎么做判断（原则、底线、取舍方式）。前两层能被采集，第三层只能手写或长期纠正。<b>「记忆可携带」只解决了前两层。带得走的是记录，带不走的是判断。</b></p>
+  </div>
+  <p>这也解释了为什么系统层突然变得重要。判断层需要长期、连续、跨场景的观察，独立 App 拿不到，超级 App 只看到自己那一块，只有系统能同时看到全部。Google 和微信往系统里搬，不只是为了入口，也是为了那份能长出判断的观察位。</p>
+</section>
+
+<section id="signals">
+  <div class="sec-head"><span class="sec-num">06</span><h2>几个值得记的信号</h2></div>
+  <p class="pa-lead">这些事都还没到下结论的时候，放在一起看，方向是同一个：入口在往系统里收，产品在往长程上卷，小团队在往单一市场钻。</p>
+
+  <h3>Claude Duet 正式开放</h3>
+  <p>Anthropic 结束了 Duet 的研究预览，取消候补名单，向 150 多个国家和地区的 Pro、Max、Ultra、Team 订阅用户开放，覆盖 iOS、Android、Mac 和网页。欧洲经济区、英国、瑞士暂未开放，企业版仍由销售团队私测。默认跑 Opus 5.5，沿用账号里的记忆、Skills、插件和连接器；云端有自己的电脑和浏览器，平时主动翻邮箱、日历和 Slack，早上推简报。</p>
+  <p>相比内测，正式版重点修了两件被骂得最多的事：动手前请示的频率少了约三分之一，需要拍板时直接给建议方案；云端浏览器画面可以实时看，碰到登录、签字、付款随时接管。付款、删除这类高风险操作仍默认先批准，执行前还会过一套和 Claude Code 同源的独立安全校验。新加的 Tasks 标签页把所有进行中、已保存和历史任务收成一份清单，接入了 Marketplace 超过 15,000 个连接器和插件。</p>
+
+  <h3>网易 LobsterAI 3.0 换芯</h3>
+  <p>网易有道把桌面办公 Agent LobsterAI 的底层引擎从 OpenClaw 换成国产开源的 DeepSeek Harness，同时上架 iOS 和 Android 远控 App，移动端源码按 MIT 开源。官方口径：速度提升 64%，任务交付率提升 10.7%，Token 消耗降低 21.8%。换芯靠 106 次代码合并完成，会话、记忆、Office 编辑和微信、企微、飞书、钉钉、QQ 等渠道全部重写，老用户的历史会话和定时任务自动迁移。安装包预置稳定版 DSH，默认关掉数据回传和 DeepSeek 账号模块，本地数据与用户自己装的 DSH 隔离。</p>
+
+  <h3>Pickle：六个人，一个市场</h3>
+  <p>韩国的 Pickle 11 月先上韩国 iOS 总榜第一，再登顶 Google Play，霸榜十多天。用户规模 70 万，日流水 3300 美元（取自 12 月 6 日，是流水不是利润），团队 6 人，形态是独立 App。放在一堆全球化的个人助理里，它的样本意义在于：单一市场、单一形态、小团队，先把账跑正，比在全球做大而全更容易活。</p>
+
+  <h3>千问把「做应用」变成一句话</h3>
+  <p>10 月下旬，千问 Go! 上线「我的应用」，接阿里云的秒悟（Meoo）平台，不用编程，说出想法就能搭一个能保存数据、更新内容、分享给朋友的小应用。官方举的例子是：告诉它出行偏好，再贴一个小红书或大众点评的地点链接，它生成地点卡片和好友投票页，再按投票结果规划路线、展示地图行程。</p>
+  <p>这条路和助理替你点按钮不一样。它不要求别人的 App 开门，直接把「需要一个入口」这件事变成「给你造一个入口」。如果这条路走通，个人助理的形态会再多一种：不是帮你操作应用，是帮你生产应用。</p>
+
+  <h3>Google 给第三方工具开了一道小门</h3>
+  <p>Google 启动 30 天试点，到 2027 年 1 月 9 日，个人 AI Ultra 订阅用户可以在 7 款白名单工具里调用 Gemini 4 系列模型，包括 Amp、fx、Hermes Agent、omp、OpenClaw、OpenCode 和 Pi。每 7 天要重新授权一次，额度单独划出，不扣 Antigravity、Gemini 应用和 AI Studio 的份额。</p>
+  <p>限制也写得很清楚：只给个人 Gmail 的 AI Ultra 订阅者和家庭组付费管理员，Pro、Plus、Workspace、教育版、商业版都不在范围内；通过第三方工具发起的请求按未付费服务条款处理，提示词、代码上下文、工具调用记录和回复都可能被记录并用于训练。官方自己承认，给的只是「一小笔月度额度」。</p>
+
+  <h3>企业侧在换词</h3>
+  <p>有一篇文章把企业 AI 的下一阶段叫 Agentic Transformation：企业缺的是能读懂业务意图、进入真实业务现场、参与复杂判断并长程推进结果的智能体，不再是一个更聪明的 Copilot。它提出两个概念，一个是动态的 Context System，另一个是业务流转中产生的 Creative Trajectory，也就是为什么推翻前三个版本、遵循了什么品牌和合规规则、最后哪个版本转化最好。为了让这些隐性经验沉淀下来，前沿团队开始用 FDE 驻场交付，把专家的判断路径一条条编码进系统。</p>
+  <p>这段判断放在个人侧同样成立。个人助理最难补的那块，也是这种「为什么这么选」的轨迹。再接一个数据源补不上。</p>
+</section>
+
+<section id="metrics">
+  <div class="sec-head"><span class="sec-num">07</span><h2>12 月中，我会盯这三个数</h2></div>
+  <p class="pa-lead">入口和评测都换了一轮，能说明问题的数字也跟着换了。这三个数都不在发布会上。</p>
+
+  <div class="metrics">
+    <div class="metric">
+      <div class="n">01</div>
+      <div class="t">30 天后的能力保留率</div>
+      <div class="d">PSIVal 五轮全过 5.4%，30-day Eval 出行平均 67.68，两个数都很难看。接下来看谁能把「演示级」做到「日常级」，把长任务里的能力衰减压下去。</div>
+    </div>
+    <div class="metric">
+      <div class="n">02</div>
+      <div class="t">系统入口的开关在谁手里</div>
+      <div class="d">豆包被 App 联盟关掉，微信的小微开启后无法关闭，Gemini 免费内置。用户到底有没有选择权，看的是能不能关、能不能换、关掉之后数据带不带走。</div>
+    </div>
+    <div class="metric">
+      <div class="n">03</div>
+      <div class="t">Muse 的买量能不能变成留存</div>
+      <div class="d">3500 万下载、310 万美元净收入，64% 下载靠广告，41% 的投放预算砸进去。买来的用户在 30 天之后还在不在，决定这套「管道导流」的打法能不能成立。</div>
+    </div>
+  </div>
+
+  <p>三个数合起来看的是同一件事：<b>助理能不能在一个位置上待够久。</b>待得久，才有连续上下文；有连续上下文，才长得出判断；有了判断，用户才敢把下一件事也交给它。入口、模型、连接器，都是为这件事服务的。</p>
+
+  <div class="end">
+    <div class="k">写到最后</div>
+    <p>12 月上问的是谁收钱。12 月中问的是谁有资格站在系统里。<br><br>App 这条路由生态投过一次票，结果很清楚；系统层的窗刚推开，规则还没写完。</p>
+  </div>
+</section>
+
+<section id="src">
+  <div class="sources">
+    <b>主材料</b>：本地笔记《12 月中 · 个人助理》（2026-12-10 至 12-19 快照），含豆包手机下线公告、Meta / Google / Anthropic / Telegram 公开信息、两份长程评测与多篇行业访谈。<br>
+    <b>一手与二手来源</b>：豆包手机助手下线公告（community.doubao-dev.com/post_detail?id=225398784258，2026-12-14）；豆包手机一年复盘（mp.weixin.qq.com/s/-0mzkFtupP3lbsRERy6yGg）；Taku OS 开源仓库（github.com/Taku-OS/taku-os）；Meta Muse 产品负责人访谈（mp.weixin.qq.com/s/p7bGyzC2tnqK0E-D95y8sA）；30-day Eval（humanlaya.com/30-day-eval；mp.weixin.qq.com/s/n-oyCp-GoPZgMo02_5MsIQ，2026-12）；PSIVal（x.com/alexandr_wang/status/2131448634575376877；research.meta.ai/blog/psival）；英国 CMA 临时强制令与 Meta 回应（reuters.com，2026-12-14）；Gemini Agent 发布（x.com/GeminiApp/status/2132521556450701476 与 Google 官方博客，2026-12-14）；Claude Duet 正式开放（x.com/claudeai/status/2131090969177334183，2026-12 中）；Gemini minis（workspace.google.com/blog/product-announcements/introducing-the-gemini-agent-and-minis-in-google-workspace）；LobsterAI 3.0（x.com/LobsterAIYoudao/status/2130830314612330598）；Google AI Ultra 第三方工具试点（x.com/OfficialLoganK/status/2130793015321215148）；微信公众号文章《个人助理不会以独立原生 App 的方式存在》（mp.weixin.qq.com/s/-0mzkFtupP3lbsRERy6yGg）与《Personal Agent 的终局，是谁拥有「了解你」》（x.com/qingj1314/status/2128457914772074532）；企业 Agentic Transformation 与 Context System（mp.weixin.qq.com/s/vztTAZP8bJ0_95vE0xCORg）；微信「小微」开启方式与功能（公开报道，2026-12 中）；Telegram Dictator（公开演示，2026-12-02）；千问「我的应用」与秒悟（千问官方说明，2026-10 上线）；Pickle 数据（2026-12-01 分享页，日流水取 12-06）。<br>
+    <b>对照材料</b>：<a href="../2026-10-life-assistant-agents/index.html">《国内外生活助理类 AI Agent 产品清单 v8（2026-12-19）》</a>与 12 月上洞察。
+
+    <div class="note">
+      <b>数字口径提醒</b>：PSIVal 的 27.6%、51.4%、5.4%、38 次与 23 美元均为 Meta 官方口径，只测自家模型，未接外部产品，场景和评分器不公开。30-day Eval 的九款产品分数、出行 67.68 与居家 92.22 为发布方口径，模拟世界与规则由其设计，官方称部分产品接入时间不同。Muse 的 3500 万下载、310 万美元净收入、64% 买量与 41% 投放占比来自 Sensor Tower 与公开报道，属第三方估算。豆包手机的 150 余款拒绝应用为此前 SAEP 公示名单口径，下线公告只提到两款机型。微信「小微」的「无法关闭」为报道中的产品行为描述，后续是否调整以官方为准。Taku OS 的能力与 SkyDive 演示为团队自述，开源仓库可查但未做独立实测。Pickle 的 70 万用户与 3300 美元日流水来自单次分享口径，是流水不是利润。Gemini Agent 的 15 项并行任务、免费范围与地区以 Google 官方公告为准。技术参数与地区名单仍在滚动修订，引用请以原始公告为准。
+    </div>
+
+    <div class="src-foot">
+      54-2026-12-19 · 个人助理 12 月中洞察（2026-12-10 至 12-19）<br>
+      公开资料整理，不含商业合作或持仓披露；数字未逐条复核，不构成投资或采购建议。
+    </div>
+  </div>
+</section>
+
+  </div>
+</main>
+
+</body>
+</html>

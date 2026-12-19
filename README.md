@@ -12,9 +12,9 @@
 
 > 每日推荐 —— 宁缺毋滥，努力日更。
 
-- **2026-12-18** · [12 月 18 日（02），阅读分享](https://openmylife.xyz/articles/reading/2026-12-18-02-reading-digest.html) —— 12 条分 6 组：Agent 怎么进团队和工厂、基座变强之后应用层的账、模型自己的脾气、科研与评测的新尺子、2027 的 25 条预测、量贩零食的钱从哪来。
-- **2026-12-07** · [12 月 7 日，阅读分享](https://openmylife.xyz/articles/reading/2026-12-07-reading-digest.html) —— 6 篇分 4 组：苹果下架潮后的 AI 陪伴赛道重开、齐俊元与张涛聊个人助理怎么做、张祥雨讲 Coding 作为物理世界的表征、奥特曼谈奇点前夜，以及把找对象外包给 AI 的良配。
-- **2026-11-14** · [11 月 14 日，阅读分享](https://openmylife.xyz/articles/reading/2026-11-14-reading-digest.html) —— 一天读到的 5 条，按 4 个主题归组：千问、豆包、元宝抢生活入口与四家抢办公 Agent 的入口之争、Personal Agent 会不会重蹈上一代语音助手的覆辙、黄东旭谈推理速度如何改变产品形态（本地 200+ tokens/s、Fireworks 跑到 1500 tokens/s）、王铁震谈开源这门生意与 Kimi K2 的时间窗口、Agent 的壁垒为什么落在运行环境上。每篇一句结论加几条要点，原文标题与链接都保留。
+- **2026-12-19** · [AI 接管交易，我推着推着自己喊停](https://openmylife.xyz/articles/finance/ai-trading-overreach.html) —— 上午在群里把 AI 接管交易一路推到底，推到「人类只剩承担后果」，我自己发了句「好像有点过了」。盖瑞回两个字：复杂了。后半段是个真实案例，Agent 提醒挂止损，判断还是人做。
+- **2026-11-17** · [11月17日 阅读速览：12 篇，6 组](https://openmylife.xyz/articles/reading/2026-11-17-reading-digest.html) —— 一天读到的 12 篇，按 6 个主题归组：木头姐的推理成本与 GDP 判断、英伟达 33 年的股权与 Top 5 邮件、黄仁勋之后的下一个周期、模型在真实工作区的评测、百灵的分段记忆实验、腾讯 WorkBuddy 的企业落地、魏小康谈 10 人团队、Photon 的 Agent 通信基建、生成现实与信任、工作的四层意义、双智能时代。每篇一句结论加几条要点，原文标题与链接都保留。
+- **2026-10-17** · [开源自己 · 灵感备忘录](https://github.com/muamu/openmylife/blob/main/ideas/2026-10-17-openmylife-ideas.md) —— 把「开源自己」当成一本富媒体电子书：仓库目录是章，commit 是修订记录，自带时间线与可引用性。
 
 ## 我是谁
 
