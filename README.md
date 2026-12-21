@@ -12,9 +12,9 @@
 
 > 每日推荐 —— 宁缺毋滥，努力日更。
 
-- **2026-12-19** · [AI 接管交易，我推着推着自己喊停](https://openmylife.xyz/articles/finance/ai-trading-overreach.html) —— 上午在群里把 AI 接管交易一路推到底，推到「人类只剩承担后果」，我自己发了句「好像有点过了」。盖瑞回两个字：复杂了。后半段是个真实案例，Agent 提醒挂止损，判断还是人做。
-- **2026-11-17** · [11月17日 阅读速览：12 篇，6 组](https://openmylife.xyz/articles/reading/2026-11-17-reading-digest.html) —— 一天读到的 12 篇，按 6 个主题归组：木头姐的推理成本与 GDP 判断、英伟达 33 年的股权与 Top 5 邮件、黄仁勋之后的下一个周期、模型在真实工作区的评测、百灵的分段记忆实验、腾讯 WorkBuddy 的企业落地、魏小康谈 10 人团队、Photon 的 Agent 通信基建、生成现实与信任、工作的四层意义、双智能时代。每篇一句结论加几条要点，原文标题与链接都保留。
-- **2026-10-17** · [开源自己 · 灵感备忘录](https://github.com/muamu/openmylife/blob/main/ideas/2026-10-17-openmylife-ideas.md) —— 把「开源自己」当成一本富媒体电子书：仓库目录是章，commit 是修订记录，自带时间线与可引用性。
+- **2026-12-20** · [12 月 20 日，阅读分享](https://openmylife.xyz/articles/reading/2026-12-20-reading-digest.html) —— 10 篇分 6 组：数字人开始像人、订阅背后那本账、人被分成几层、五十万人怎么看 AI、车间里的进口替代、八年解一道题。
+- **2026-12-03** · [12 月 3 日，阅读分享](https://openmylife.xyz/articles/reading/2026-12-03-reading-digest.html) —— 5 篇分 3 组：亚马逊 re:Invent 的智能体全家桶、谷歌 CEO 的 Personal Agent 长线布局、跳出图灵陷阱、一位年轻数学家的 taste 自白，以及阅文在短剧时代的 IP 生意。
+- **2026-11-11** · [罗永浩与交个朋友：七年成长史与招牌股东](https://openmylife.xyz/articles/finance/luoyonghao-jiaogepengyou-01450.html) —— 从「真还传」到「去罗永浩化」：一个不持股的创始人、一家在港交所挂牌的公司，以及 2026 年规模、品控与股价的同时转向。
 
 ## 我是谁
 
