@@ -12,9 +12,9 @@
 
 > 每日推荐 —— 宁缺毋滥，努力日更。
 
-- **2026-12-20** · [12 月 20 日，阅读分享](https://openmylife.xyz/articles/reading/2026-12-20-reading-digest.html) —— 10 篇分 6 组：数字人开始像人、订阅背后那本账、人被分成几层、五十万人怎么看 AI、车间里的进口替代、八年解一道题。
-- **2026-12-03** · [12 月 3 日，阅读分享](https://openmylife.xyz/articles/reading/2026-12-03-reading-digest.html) —— 5 篇分 3 组：亚马逊 re:Invent 的智能体全家桶、谷歌 CEO 的 Personal Agent 长线布局、跳出图灵陷阱、一位年轻数学家的 taste 自白，以及阅文在短剧时代的 IP 生意。
-- **2026-11-11** · [罗永浩与交个朋友：七年成长史与招牌股东](https://openmylife.xyz/articles/finance/luoyonghao-jiaogepengyou-01450.html) —— 从「真还传」到「去罗永浩化」：一个不持股的创始人、一家在港交所挂牌的公司，以及 2026 年规模、品控与股价的同时转向。
+- **2026-12-23** · [12 月 23 日，阅读分享](https://openmylife.xyz/articles/reading/2026-12-23-reading-digest.html) —— 20 条分 7 组：一周之内三家交卷、账算下来不太对、AI 自己改自己、Token 的两种说法、回答变成界面、门槛塌了之后、表演玄学与解药。
+- **2026-12-15** · [12 月 15 日，阅读分享](https://openmylife.xyz/articles/reading/2026-12-15-reading-digest.html) —— 16 篇分 6 组：美图和无限谷把 AI 藏进产品、EigenFlux 想做 Agent 之间的一张网、Astra 6.3 与 Nano Banana 3 的能力信号、谁来定义好模型、云与终端上的安全事故，外加几条行业杂讯。
+- **2026-11-26** · [个人助理 V6 洞察：会办事之后，难的是分寸](https://openmylife.xyz/articles/agent/personal-agent-v6-judgment.html) —— 小豆公测证明存量上下文有多值钱，MiuLifeBench 证明操作层已经饱和：23 道题、236 个 Agent 友好接口，没有一个模型因命令写错丢分，丢分都出在判断。该不该做、该不该问、该说多少，成了新的分水岭。
 
 ## 我是谁
 
