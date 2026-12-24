@@ -12,9 +12,9 @@
 
 > 每日推荐 —— 宁缺毋滥，努力日更。
 
-- **2026-12-23** · [12 月 23 日，阅读分享](https://openmylife.xyz/articles/reading/2026-12-23-reading-digest.html) —— 20 条分 7 组：一周之内三家交卷、账算下来不太对、AI 自己改自己、Token 的两种说法、回答变成界面、门槛塌了之后、表演玄学与解药。
-- **2026-12-15** · [12 月 15 日，阅读分享](https://openmylife.xyz/articles/reading/2026-12-15-reading-digest.html) —— 16 篇分 6 组：美图和无限谷把 AI 藏进产品、EigenFlux 想做 Agent 之间的一张网、Astra 6.3 与 Nano Banana 3 的能力信号、谁来定义好模型、云与终端上的安全事故，外加几条行业杂讯。
-- **2026-11-26** · [个人助理 V6 洞察：会办事之后，难的是分寸](https://openmylife.xyz/articles/agent/personal-agent-v6-judgment.html) —— 小豆公测证明存量上下文有多值钱，MiuLifeBench 证明操作层已经饱和：23 道题、236 个 Agent 友好接口，没有一个模型因命令写错丢分，丢分都出在判断。该不该做、该不该问、该说多少，成了新的分水岭。
+- **2026-12-24** · [12 月 24 日，阅读分享](https://openmylife.xyz/articles/reading/2026-12-24-reading-digest.html) —— 20 条分 7 组：机器人开始自己练、造世界的三条路、模型公司的账本、Agent 进旧软件、创业现场与 2027、工具的上新与退场、行动者约饭与底牌。
+- **2026-11-28** · [11 月 28 日，阅读分享](https://openmylife.xyz/articles/reading/2026-11-28-reading-digest.html) —— 13 篇，按 6 个主题归组：Claude Code 核心四人被 OpenAI 三周挖走、Thariq 推翻自己的 Vibe Coding 做法、Lauren 用 lint rule 管 Agent、Opus 5.6 用代码做 PPT、Muse 的 20 个视频仓库、Liblib 陈冕复盘三次生死、QQ 音乐把决策延迟打到 25ms、Anthropic 的资本手法、国内大厂的四步蒸馏循环、Theo 判开源死刑、谷歌的私人电视台专利与 Gmail 接口收费、57 年日记变成自传、支付宝买 ChatGPT 美区礼品卡。每篇一句结论加几条要点，原文标题与链接都保留。
+- **2026-11-26** · [国内外生活助理类 AI Agent 清单（v6）](https://openmylife.xyz/articles/agent/personal-agent.html) —— 国际 27 个、国内 23 个、开源 6 个、手机厂商自带 5 家、硬件 5 个 + 边界样本 1 个，附三份实测榜、基础设施、形态速查与九条判断。v6 新增小豆 / Akasi / Linger / AirJelly / Cola / STEPX Neo、「办公与工作台」「开源类」分类、MiuLifeBench 与「旧手机加底座」形态。
 
 ## 我是谁
 
