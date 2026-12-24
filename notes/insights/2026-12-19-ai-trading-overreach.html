@@ -1,0 +1,123 @@
+<!--
+date: 2026-12-19
+tags: [AI交易, Agent协作, 人机分工, 复盘]
+visibility: public
+note: 独立单页 HTML 源文件；站点发布版见 https://openmylife.xyz/articles/finance/ai-trading-overreach.html
+-->
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AI 未来会接管金融市场么？</title>
+<meta name="description" content="把群聊丢给 AI，它顺着话往上拔出三层人机分工，我推到一半自己喊停。有当天的真实案例，也有 2026 年底代理交易的行业进展核对。">
+<style>
+  :root{
+    --ink:#141414; --ink2:#45464a; --ink3:#6b6b63;
+    --line:#e4dfd3; --soft:#fbf8f1; --paper:#fffdf8;
+    --orange:#e8590c; --orange-ink:#b9470a; --orange-soft:#f7e3d3;
+    --mono:ui-monospace,"Cascadia Mono",Consolas,"Liberation Mono",monospace;
+    --serif:"Noto Serif SC","Source Han Serif SC","Songti SC",SimSun,Georgia,serif;
+    --sans:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei","Noto Sans SC",sans-serif;
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{
+    margin:0;background:var(--paper);color:var(--ink);
+    font-family:var(--sans);font-size:16px;line-height:1.9;
+    -webkit-font-smoothing:antialiased;
+  }
+  .wrap{max-width:700px;margin:0 auto;padding:38px 18px 76px}
+  a{color:var(--orange-ink)}
+
+  .kicker{font-family:var(--mono);font-size:11px;letter-spacing:.12em;color:var(--orange-ink);margin:0 0 12px}
+  h1{font-family:var(--serif);font-size:30px;line-height:1.3;font-weight:700;letter-spacing:-.01em;margin:0 0 16px}
+  .meta{font-family:var(--mono);font-size:11.5px;color:var(--ink3);border-top:1px solid var(--line);padding-top:13px;display:flex;flex-wrap:wrap;gap:6px 16px;margin-bottom:34px}
+
+  .quick{margin:0 0 40px;padding:20px 22px;background:var(--soft);border:1px solid var(--line)}
+  .quick h2{font-family:var(--mono);font-size:12px;font-weight:600;letter-spacing:.16em;color:var(--orange-ink);margin:0 0 12px}
+  .quick p{font-size:15px;line-height:1.7;color:var(--ink2);margin:0 0 9px;padding-left:16px;position:relative}
+  .quick p::before{content:"·";position:absolute;left:4px;color:var(--orange);font-weight:700}
+  .quick p:last-child{margin-bottom:0}
+
+  h2{font-family:var(--serif);font-size:22px;line-height:1.4;font-weight:700;margin:52px 0 20px;letter-spacing:-.01em}
+  h2 .n{font-family:var(--mono);font-size:12px;color:var(--orange);letter-spacing:.16em;display:block;margin-bottom:6px;font-weight:400}
+
+  p{margin:0 0 26px;color:var(--ink2);font-size:16.5px;line-height:1.92}
+  strong{
+    font-weight:600;color:var(--ink);
+    background:linear-gradient(to top, var(--orange-soft) 0, var(--orange-soft) .5em, transparent .5em);
+    -webkit-box-decoration-break:clone;box-decoration-break:clone;
+    padding:0 .12em;
+  }
+
+  .end{margin-top:50px;padding-top:22px;border-top:1px solid var(--line);font-size:13px;line-height:1.8;color:var(--ink3)}
+
+  @media(max-width:560px){
+    .wrap{padding:28px 16px 60px}
+    h1{font-size:26px}
+    h2{font-size:20px;margin:42px 0 16px}
+    .quick{padding:16px 16px}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <p class="kicker">2026.12.19 · 群聊复盘</p>
+  <h1>AI 未来会接管金融市场么？</h1>
+  <div class="meta">
+    <span>2026-12-19</span>
+    <span>观点 · 群聊随记</span>
+    <span>不构成投资建议</span>
+  </div>
+
+  <div class="quick">
+    <h2>1 分钟速览</h2>
+    <p>把群聊丢给 AI，它顺着我的话拔出一套三层人机分工：看拐点、管仓位、控情绪。</p>
+    <p>真实的分工不是三层架构，是它递材料、我按确认。</p>
+    <p>能不能拿住，比想得对不对更重要；它提醒止损你敢不敢挂，跟模型聪不聪明关系不大。</p>
+  </div>
+
+  <p>12 月 19 号上午十一点多，群里和朋友聊起 AI 未来会接管金融市场么。聊着聊着我顺手把对话丢给 AI，让它帮着捋一捋，顺带扒了圈 2026 年底的行业进展。AI 接话接得特起劲，顺着我的话一路往上拔，直接从「看拐点、管仓位、控情绪」推到个人升级当基金经理、Agent 当「首席风控官加参谋长」，最后还总结了一句挺像样的话：人类只剩承担后果和定义边界。</p>
+  <p>看完 AI 分析，我突然觉得不太对劲，在群里发了句：「我这个逻辑……好像有点过了。」</p>
+  <p>朋友回得更省事：「复杂了。」</p>
+
+  <h2><span class="n">01</span>顺得没磕绊，多半在纸面上</h2>
+
+  <p>回过头看，AI 总结的那几条单独拎出来挑不出毛病——它帮我量化情绪拥挤度，我判逻辑有没有证伪；它算赔率做压力测试，我对齐自己能扛多少；它当面冷镜子，我负责听劝。</p>
+  <p>可真放到每天盯盘的日子里，谁也不这么干活。平时真实情况就是，它弹条提醒，我扫一眼，觉得有道理就动一下，觉得扯就随手关掉。<strong>推演顺得一点磕绊都没有的时候，多半还在纸面上飘着。</strong></p>
+
+  <h2><span class="n">02</span>十年前我押对了半边</h2>
+
+  <p>我十年前觉得金融市场，肯定是 AI 最先打穿的地方（DeepSeek 的量化幻方也算一个例子）。十年下来算兑现了一半，高频、做市、统计套利这些拼速度和算力的活，机器确实把人挤得差不多了。</p>
+  <p>但另一半没照着剧本来。我原以为会卡在算力或模型精度，结果围棋规则是死的，市场不是。真要一堆代理都用差不多的模型、盯着同一拨新闻源，同一条消息出来大家一起往一个方向挤，踩踏和闪涨闪跌就是瞬间的事，弄不好还是给跑得更快的对手盘送流动性。更别说真亏了钱算谁的，这种事光靠模型变聪明也解不开。</p>
+
+  <h2><span class="n">03</span>2026 年底：线接通了，权限没给</h2>
+
+  <p>翻了翻 AI 搜出来的 2026 年底报道，现实也确实挺拧巴。去年 12 月还有媒体喊加密交易 AI 快到临界点了，今年接线倒是真接通了不少。按公开报道的说法，MT5、cTrader 在内的十来家经纪商已经走 MCP 协议把代理接进客户账户；Robinhood 的代理账户几周进了 5 万多人，日交易额到了数百万美元量级；加密那边，Coinbase 移交给 Linux 基金会的 x402 协议，据称处理了超 1.38 亿笔代理链上交易。<strong>以前还得会写代码才能接，现在会提问就行。</strong></p>
+  <p>可往下看就骨感了。CoinDesk 12 月的一篇报道补了一刀，说加密 AI 代理今年跑得最欢的其实是微支付，比如调一次 API 付个平均 5 美分，远不是大家想象的大资金自主博弈。</p>
+  <p>券商给的权限也抠得很紧，账户隔离、钱转不出去，多数就放它做研究和监控，真要下单还得人拿通行密钥点确认（Finance Magnates 的年度复盘也是这个口径）。四季度欧盟 ESMA、澳洲 ASIC、英国 FCA 都陆续启动了对代理交易的审查。再看那些实测口径，说法更是直接：<strong>主流前沿模型自主交易普遍亏得厉害</strong>，散户机器人那边也有超八成用户亏钱的统计。</p>
+  <p>方向盘都还没交到它手里，我跟着 AI 在那儿大谈「人类只剩承担后果」，<strong>确实说早了。</strong></p>
+
+  <h2><span class="n">04</span>它真帮了我一把</h2>
+
+  <p>不过我后来补的那句「Agent 辅助还是挺好的」，也不是圆场。那天上午它真帮了我一把，提醒我手里那笔仓位利润不错，该挂分批止损先保一部分。</p>
+  <p>我没照搬，自己多琢磨了一层：同类里领头的那个要是见顶，我手里这个多半跟着跌；可万一它先逼空，我死板挂在现价下面的止损压根不会触发。最后这组单子还是按自己的判断挂的。</p>
+  <p>捋到底也就这么点事：它负责翻研报、盯异动、在我犯糊涂的时候把当初买入的理由原样摊回面前，顺带提一嘴该动了；具体挂哪儿、挂多少、这消息算不算拐点、听不听劝，还是我来拍板。硬说成三层架构太抬举了，<strong>平时就是它递材料，我按确认。</strong></p>
+
+  <h2><span class="n">05</span>朋友的冷水更顶用</h2>
+
+  <p>比起前面那一大套，群里朋友泼的冷水反而更顶用。一位朋友先回了句「交易有很多因素」，后面又补了句「交给 Agent，我进步难了」。顺着往下想确实是这么回事，你要把搜集、盯盘、判断全甩出去，哪天市场切了风格，AI 还顺着老数据硬扛，自己没体感的话，连什么时候该拔电源都不知道。</p>
+  <p>另外群里也提到两句更扎心的：<strong>能不能拿住，比想得对不对更重要</strong>；还有一句就是对 AI 信任不够。坐桌前推演不花钱，真把钱压进去，它提醒止损你不敢挂，它说没事你心里发毛还是割了，这跟模型聪不聪明关系真不大。</p>
+
+  <h2><span class="n">06</span>最后剩一句土话</h2>
+
+  <p>那天聊完，什么「赛博竞技场」、「人机共生」、「双层市场」都没落到地上，最后剩句挺土的话：<strong>AI 提醒，我按。</strong></p>
+  <p>利润得自己落袋，跌下来还得自己敢买，这两样东西 Agent 暂时还替不了。以后要再顺着 AI 推演出什么听着特周全的分层，我大概会先问自己一句，这玩意儿到底落得上哪笔单子。落不上，就当闲聊翻篇了。</p>
+
+  <p class="end">涉及个人持仓的标的、日期、价位已隐去。行业数据取自 2026 年 12 月公开报道的搜索整理，各家统计口径不一，量级供参考，精确数字以原文为准。</p>
+
+</div>
+</body>
+</html>
