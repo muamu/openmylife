@@ -12,9 +12,9 @@
 
 > 每日推荐 —— 宁缺毋滥，努力日更。
 
-- **2026-12-24** · [12 月 24 日，阅读分享](https://openmylife.xyz/articles/reading/2026-12-24-reading-digest.html) —— 20 条分 7 组：机器人开始自己练、造世界的三条路、模型公司的账本、Agent 进旧软件、创业现场与 2027、工具的上新与退场、行动者约饭与底牌。
-- **2026-11-28** · [11 月 28 日，阅读分享](https://openmylife.xyz/articles/reading/2026-11-28-reading-digest.html) —— 13 篇，按 6 个主题归组：Claude Code 核心四人被 OpenAI 三周挖走、Thariq 推翻自己的 Vibe Coding 做法、Lauren 用 lint rule 管 Agent、Opus 5.6 用代码做 PPT、Muse 的 20 个视频仓库、Liblib 陈冕复盘三次生死、QQ 音乐把决策延迟打到 25ms、Anthropic 的资本手法、国内大厂的四步蒸馏循环、Theo 判开源死刑、谷歌的私人电视台专利与 Gmail 接口收费、57 年日记变成自传、支付宝买 ChatGPT 美区礼品卡。每篇一句结论加几条要点，原文标题与链接都保留。
-- **2026-11-26** · [国内外生活助理类 AI Agent 清单（v6）](https://openmylife.xyz/articles/agent/personal-agent.html) —— 国际 27 个、国内 23 个、开源 6 个、手机厂商自带 5 家、硬件 5 个 + 边界样本 1 个，附三份实测榜、基础设施、形态速查与九条判断。v6 新增小豆 / Akasi / Linger / AirJelly / Cola / STEPX Neo、「办公与工作台」「开源类」分类、MiuLifeBench 与「旧手机加底座」形态。
+- **2026-12-27** · [12 月 27 日，阅读分享](https://openmylife.xyz/articles/reading/2026-12-27-reading-digest.html) —— 15 条分 6 组：模型的能力与路线、Agent 有了自己的算盘、新硬件与造东西、撞墙之后换了活法、创作者的账、玄学、福利与吐槽。
+- **2026-11-30** · [三份 2026 观察：街头、算力、股市](https://openmylife.xyz/articles/finance/three-observations-2026.html) —— 街头四个现象、电信的国产万卡、股市的政策底，三份笔记凑一块儿看到的是同一个大环境：卖溢价的生意在退，硬能力在长。
+- **2026-11-16** · [Suno 音乐创作入门指南：把 Suno 当成一台点歌唱片机](https://openmylife.xyz/articles/ai/suno-music-guide.html) —— 写给第一次用 Suno 的人：一句话出歌、Style 与 Lyrics 两个框的分工、五段式风格描述、免费额度边界与变现现实。附工具箱、存疑与来源。
 
 ## 我是谁
 
