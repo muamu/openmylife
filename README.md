@@ -12,9 +12,9 @@
 
 > 每日推荐 —— 宁缺毋滥，努力日更。
 
-- **2026-12-27** · [12 月 27 日，阅读分享](https://openmylife.xyz/articles/reading/2026-12-27-reading-digest.html) —— 15 条分 6 组：模型的能力与路线、Agent 有了自己的算盘、新硬件与造东西、撞墙之后换了活法、创作者的账、玄学、福利与吐槽。
-- **2026-11-30** · [三份 2026 观察：街头、算力、股市](https://openmylife.xyz/articles/finance/three-observations-2026.html) —— 街头四个现象、电信的国产万卡、股市的政策底，三份笔记凑一块儿看到的是同一个大环境：卖溢价的生意在退，硬能力在长。
-- **2026-11-16** · [Suno 音乐创作入门指南：把 Suno 当成一台点歌唱片机](https://openmylife.xyz/articles/ai/suno-music-guide.html) —— 写给第一次用 Suno 的人：一句话出歌、Style 与 Lyrics 两个框的分工、五段式风格描述、免费额度边界与变现现实。附工具箱、存疑与来源。
+- **2026-12-29** · [12 月 29 日，阅读分享](https://openmylife.xyz/articles/reading/2026-12-29-reading-digest.html) —— 24 条分 8 组：模型、评测与路线、写代码与做工程的人、用 Agent 的方法、新产品与新硬件、公司、钱与政策、安全与攻防、人物、长文与观点、AI 游戏这一摊。
+- **2026-10-29** · [前沿编码模型榜与代际对照：五十六个模型，四套不相通的口径](https://openmylife.xyz/articles/ai/frontier-coding-model-benchmarks.html) —— 补录 5 个模型后，TB 4.0 的头把交椅换了人：Kimi K3.1 Pro 以 AA 复跑的 67.2 登顶，开源第一次站到这个位置。前三名 3 分差距仍在 harness 摆幅内。
+- **2026-10-26** · [OpenAI 日更到第 20 天：为什么 88% 的票押它「今天别交了」？](https://openmylife.xyz/articles/ai/openai-28-day-sprint.html) —— 10 天交付、10 次重置，88% 的票押它交不出来。拿额度当赌注的军令状，撞上 Google Labs 那句「你不能微波好点子」。
 
 ## 我是谁
 
