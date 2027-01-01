@@ -12,9 +12,9 @@
 
 > 每日推荐 —— 宁缺毋滥，努力日更。
 
-- **2026-12-31** · [AI 大厂招聘情报 · 2026-12-31：23 家、5602 条 AI 岗位快照](https://openmylife.xyz/articles/ai/ai-bigtech-hiring-insight.html) —— 2026-12-31 官网快照：23 家中国 AI 公司、5602 条 AI 相关岗位，逐条保留岗位名、地点、类型、方向与来源链接，可按关键词、方向、公司、置信度筛选。
-- **2026-12-16** · [12 月 16 日，阅读分享](https://openmylife.xyz/articles/reading/2026-12-16-reading-digest.html) —— 15 篇分 8 组：多智能体怎么把规矩立住、业务 Agent 怎么才不胡说、视频生成往工业化走、这周的新模型新工具，还有几篇在问 AI 把人变成了什么样。
-- **2026-11-30** · [三份 2026 观察：街头、算力、股市](https://openmylife.xyz/articles/finance/three-observations-2026.html) —— 街头四个现象、电信的国产万卡、股市的政策底，三份笔记凑一块儿看到的是同一个大环境：卖溢价的生意在退，硬能力在长。
+- **2027-01-02** · [个人助理 12 月下洞察：钱包开了，限额先立好](https://openmylife.xyz/articles/agent/personal-agent-dec-late.html) —— 美团小美重做并推出 500 元封顶的 AI 钱包，腾讯小元打通全量微信小程序，Elys 更名 Neo，李笛的小团子用一群克隆人做群聊。亚马逊只放推荐不放下单，Meta 的 Muse Network 让两个 Agent 互连却只许子 Agent 写草稿。
+- **2026-12-20** · [12 月 20 日，阅读分享](https://openmylife.xyz/articles/reading/2026-12-20-reading-digest.html) —— 10 篇分 6 组：数字人开始像人、订阅背后那本账、人被分成几层、五十万人怎么看 AI、车间里的进口替代、八年解一道题。
+- **2026-11-04** · [慢下来，把时间浪费在这里：AI 时代的推荐系统](https://openmylife.xyz/articles/ai/slow-down-ai-recommendation.html) —— 算力涨了百万倍，我们却还是在周五晚上滑两个小时也没挑出一部电影。推荐系统缺的不是语义理解，而是你的情节记忆；解法或许不是超级 App，而是一个安静住在设备里的个人 Agent。
 
 ## 我是谁
 

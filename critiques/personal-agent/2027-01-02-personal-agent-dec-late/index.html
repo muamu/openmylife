@@ -1,0 +1,434 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>60-个人助理 12 月下洞察：钱包开了，限额先立好</title>
+<meta name="description" content="美团小美重做并推出 500 元封顶 AI 钱包；亚马逊首次向第三方个人 AI 助手 Instinct 开放商品推荐但下单仍回亚马逊；腾讯小元、Rena 览财、财搭子大发、百度小搭与蚂蚁灵光 2.0 密集上线；李笛小团子做群聊式克隆人；Meta 推 Muse Network 并计划 2027 上半年企业版 Muse。">
+<meta name="theme-color" content="#f6f3ec">
+<style>
+.pa-insight{
+  --paper:#f7f4ec;
+  --paper-2:#efe9dc;
+  --card:#fffdf8;
+  --ink:#181a1e;
+  --ink-soft:#484c54;
+  --ink-mute:#6d7179;
+  --line:rgba(24,26,30,.11);
+  --line-strong:rgba(24,26,30,.2);
+  --accent:#c64b2f;
+  --accent-dark:#a63c24;
+  --accent-soft:rgba(198,75,47,.08);
+  --teal:#1d6b63;
+  --teal-soft:rgba(29,107,99,.08);
+  --serif:"Source Han Serif SC","Noto Serif SC","Songti SC","STSong","SimSun",serif;
+  --sans:"Inter","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+  --mono:"JetBrains Mono","SFMono-Regular","Cascadia Mono",Consolas,monospace;
+  background:var(--paper);color:var(--ink);
+  font-family:var(--sans);font-size:16px;line-height:1.8;
+  -webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;
+}
+.pa-insight ::selection{background:rgba(198,75,47,.2)}
+.pa-insight a{color:inherit;text-decoration:none}
+.pa-insight .pa-wrap{max-width:900px;margin:0 auto;padding:0 20px 80px}
+
+.pa-insight .pa-hero{
+  position:relative;padding:72px 0 40px;overflow:hidden;
+  border-bottom:1px solid var(--line-strong);
+  background:
+    radial-gradient(760px 420px at 82% 20%, rgba(198,75,47,.09), transparent 66%),
+    radial-gradient(560px 380px at 10% 88%, rgba(29,107,99,.07), transparent 70%),
+    var(--paper);
+}
+.pa-insight .pa-eyebrow{
+  font-family:var(--mono);font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;
+  color:var(--accent-dark);margin-bottom:22px;
+}
+.pa-insight h1{
+  font-family:var(--serif);font-weight:600;font-size:52px;line-height:1.18;
+  letter-spacing:-.01em;margin:0 0 22px;
+}
+.pa-insight h1 em{font-style:normal;color:var(--accent)}
+.pa-insight .dek{
+  max-width:660px;font-size:17.5px;line-height:1.85;color:var(--ink-soft);margin:0 0 14px;
+}
+.pa-insight .dek b{color:var(--ink);font-weight:600}
+.pa-insight .meta{
+  font-family:var(--mono);font-size:11.5px;letter-spacing:.04em;color:var(--ink-mute);
+  margin:0 0 38px;line-height:1.9;
+}
+.pa-insight .price-pair{display:grid;grid-template-columns:1fr 1fr;gap:14px;max-width:860px}
+.pa-insight .price{
+  position:relative;background:var(--card);border:1px solid var(--line);
+  border-top:3px solid var(--accent);border-radius:4px;padding:20px 20px 18px;
+}
+.pa-insight .price:nth-child(2){border-top-color:var(--teal)}
+.pa-insight .pa-tag{
+  font-family:var(--mono);font-size:10.5px;letter-spacing:.1em;text-transform:uppercase;
+  color:var(--ink-mute);margin-bottom:10px;
+}
+.pa-insight .name{font-family:var(--serif);font-size:19px;font-weight:600;margin-bottom:8px}
+.pa-insight .big{font-size:13.5px;line-height:1.75;color:var(--ink-soft)}
+.pa-insight .big b{font-size:22px;font-family:var(--serif);color:var(--ink);display:block;line-height:1.3;margin-bottom:4px}
+.pa-insight .small{font-size:12px;color:var(--ink-mute);margin-top:10px;line-height:1.7}
+
+.pa-insight nav{
+  position:sticky;top:64px;z-index:40;display:flex;gap:8px;overflow-x:auto;
+  padding:11px 0;margin:0 -20px;background:rgba(247,244,236,.94);
+  backdrop-filter:blur(10px);border-bottom:1px solid var(--line);
+  scrollbar-width:none;
+}
+.pa-insight nav::-webkit-scrollbar{display:none}
+.pa-insight nav a{
+  flex:none;font-family:var(--mono);font-size:11px;letter-spacing:.03em;
+  color:var(--ink-mute);border:1px solid var(--line);background:rgba(255,253,248,.6);
+  border-radius:999px;padding:5px 11px;white-space:nowrap;transition:.2s;
+}
+.pa-insight nav a:first-child{margin-left:20px}
+.pa-insight nav a:last-child{margin-right:20px}
+.pa-insight nav a:hover, .pa-insight nav a:active{color:var(--accent-dark);border-color:rgba(198,75,47,.35);background:var(--card)}
+
+.pa-insight section{margin-top:66px;scroll-margin-top:128px}
+.pa-insight .sec-head{display:flex;align-items:baseline;gap:14px;margin-bottom:12px}
+.pa-insight .sec-num{
+  font-family:var(--mono);font-size:11px;letter-spacing:.08em;color:var(--accent);
+  border:1px solid rgba(198,75,47,.3);border-radius:3px;padding:2px 7px;flex:none;
+}
+.pa-insight h2{font-family:var(--serif);font-size:28px;font-weight:600;line-height:1.35;letter-spacing:-.01em;margin:0}
+.pa-insight h3{font-family:var(--serif);font-size:19px;font-weight:600;line-height:1.5;margin:34px 0 10px;color:var(--ink)}
+.pa-insight p{margin:0 0 16px}
+.pa-insight .pa-lead{font-size:17px;color:var(--ink-soft);line-height:1.88;margin-bottom:24px}
+.pa-insight p b, .pa-insight .pa-lead b{font-weight:600;color:var(--ink)}
+.pa-insight .hl{background:linear-gradient(transparent 62%, rgba(198,75,47,.18) 62%);padding:0 2px}
+
+.pa-insight .callout{
+  margin:26px 0;padding:20px 22px;background:var(--card);
+  border:1px solid var(--line);border-left:3px solid var(--accent);border-radius:4px;
+  font-size:15px;line-height:1.85;color:var(--ink-soft);
+}
+.pa-insight .callout.teal{border-left-color:var(--teal)}
+.pa-insight .callout .lab{font-family:var(--mono);font-size:10.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--ink-mute);display:block;margin-bottom:8px}
+.pa-insight .callout b{color:var(--ink);font-weight:600}
+.pa-insight .callout p:last-child{margin-bottom:0}
+
+.pa-insight .quote{
+  margin:30px 0;padding:4px 0 4px 24px;border-left:2px solid var(--line-strong);
+  font-family:var(--serif);font-size:20px;line-height:1.75;color:var(--ink-soft);
+}
+.pa-insight .quote .who{display:block;font-family:var(--mono);font-size:11px;letter-spacing:.05em;color:var(--ink-mute);margin-top:10px}
+
+.pa-insight .table-wrap{margin:24px 0;overflow-x:auto;border:1px solid var(--line);border-radius:4px;background:var(--card)}
+.pa-insight table{width:100%;border-collapse:collapse;font-size:13.5px;line-height:1.65;min-width:680px}
+.pa-insight th{
+  text-align:left;font-family:var(--mono);font-size:10.5px;letter-spacing:.07em;text-transform:uppercase;
+  color:var(--ink-mute);font-weight:500;padding:13px 15px;border-bottom:1px solid var(--line-strong);
+  background:rgba(239,233,220,.45);white-space:nowrap;
+}
+.pa-insight td{padding:13px 15px;border-bottom:1px solid var(--line);vertical-align:top;color:var(--ink-soft)}
+.pa-insight tr:last-child td{border-bottom:0}
+.pa-insight td:first-child{color:var(--ink);font-weight:600;white-space:nowrap;font-size:14px}
+.pa-insight td .sub{display:block;font-weight:400;font-size:11.5px;color:var(--ink-mute);margin-top:2px}
+.pa-insight .cap{font-size:11.5px;color:var(--ink-mute);line-height:1.7;margin:-12px 0 26px;font-family:var(--mono)}
+
+.pa-insight .figure{margin:30px 0;padding:26px 22px 20px;background:var(--card);border:1px solid var(--line);border-radius:4px}
+.pa-insight .figure .cap{font-family:var(--mono);font-size:10.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-mute);margin:0 0 18px}
+.pa-insight .flow{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.pa-insight .flow .col{position:relative;border:1px solid var(--line);border-radius:4px;padding:14px 14px 12px;background:var(--paper-2)}
+.pa-insight .flow .col h4{font-family:var(--mono);font-size:10.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--accent-dark);margin:0 0 10px;font-weight:500}
+.pa-insight .flow .col:nth-child(2) h4{color:var(--teal)}
+.pa-insight .flow .item{font-size:12.5px;line-height:1.6;color:var(--ink-soft);padding:7px 0;border-top:1px dashed var(--line)}
+.pa-insight .flow .item:first-of-type{border-top:0}
+.pa-insight .flow .item b{display:block;color:var(--ink);font-weight:600;font-size:13px}
+
+.pa-insight .balance{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:26px 0}
+.pa-insight .balance .side{border:1px solid var(--line);border-radius:4px;padding:18px 18px 14px;background:var(--card)}
+.pa-insight .balance .side.li{border-top:3px solid var(--accent)}
+.pa-insight .balance .side.as{border-top:3px solid var(--teal)}
+.pa-insight .balance h4{font-family:var(--mono);font-size:10.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-mute);margin:0 0 12px;font-weight:500}
+.pa-insight .balance ul{list-style:none;margin:0;padding:0}
+.pa-insight .balance li{font-size:13px;line-height:1.7;color:var(--ink-soft);padding:8px 0;border-top:1px dashed var(--line)}
+.pa-insight .balance li:first-child{border-top:0}
+.pa-insight .balance li b{color:var(--ink);font-weight:600}
+
+.pa-insight .metrics{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:26px 0}
+.pa-insight .metric{border:1px solid var(--line);border-radius:4px;background:var(--card);padding:18px 16px}
+.pa-insight .metric .n{font-family:var(--serif);font-size:26px;color:var(--accent);line-height:1.2;margin-bottom:6px}
+.pa-insight .metric .t{font-family:var(--mono);font-size:10.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-mute);margin-bottom:8px}
+.pa-insight .metric .d{font-size:12.5px;line-height:1.65;color:var(--ink-soft)}
+
+.pa-insight .end{
+  margin-top:64px;padding:30px 26px;border:1px solid var(--line-strong);border-radius:4px;
+  background:var(--card);text-align:center;
+}
+.pa-insight .end .k{font-family:var(--mono);font-size:10.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--ink-mute);margin-bottom:10px}
+.pa-insight .end p{font-family:var(--serif);font-size:20px;line-height:1.7;margin:0;color:var(--ink)}
+
+.pa-insight .sources{margin-top:52px;padding-top:24px;border-top:1px solid var(--line-strong);font-size:12px;line-height:1.9;color:var(--ink-mute)}
+.pa-insight .sources b{color:var(--ink-soft);font-weight:600}
+.pa-insight .sources a{border-bottom:1px solid var(--line-strong)}
+.pa-insight .sources a:hover{color:var(--accent-dark);border-bottom-color:rgba(198,75,47,.4)}
+.pa-insight .sources .note{margin-top:14px;padding:12px 14px;background:var(--paper-2);border-radius:4px;font-size:11.5px;line-height:1.8}
+.pa-insight .src-foot{margin-top:30px;font-family:var(--mono);font-size:10.5px;letter-spacing:.04em;color:var(--ink-mute);line-height:1.9}
+
+@media (max-width:720px){
+  .pa-insight .pa-hero{padding:52px 0 32px}
+  .pa-insight h1{font-size:37px}
+  .pa-insight .dek{font-size:16px}
+  .pa-insight .price-pair{grid-template-columns:1fr}
+  .pa-insight .flow{grid-template-columns:1fr}
+  .pa-insight .balance{grid-template-columns:1fr}
+  .pa-insight .metrics{grid-template-columns:1fr}
+  .pa-insight section{margin-top:52px}
+  .pa-insight h2{font-size:24px}
+}
+</style>
+</head>
+<body>
+<main id="main" class="pa-insight">
+
+  <div class="pa-wrap">
+
+<header class="pa-hero">
+  <div class="pa-eyebrow">Insight · Personal Agent · 2026-12 下</div>
+  <h1>钱包开了，<br><em>限额先立好</em></h1>
+  <p class="dek">12 月下，美团把 AI 钱包放进小美，预付账户初期封顶 500 元，限额不因聊天改动；腾讯小元打通全量微信小程序，能代拨电话订座；Elys 更名 Neo，开始替用户订酒店；财搭子的大发盯着你在等的数字。另一边，亚马逊只肯放推荐、不放下单，Meta 让两个 Muse 互连却只许子 Agent 写草稿。助理开始碰钱和别人的助理，规矩比能力先到。</p>
+  <p class="meta">材料来自 2026-12-18 至 2027-01-02 的公开报道与实测<br>读完大概 14 分钟，数字口径在最后</p>
+
+  <div class="price-pair">
+    <div class="price">
+      <div class="pa-tag">美团小美 · AI 钱包</div>
+      <div class="name">500 元</div>
+      <div class="big"><b>预付账户初期封顶</b>设好单笔和周期预算后，外卖、电影票、打车免跳转自动扣款；限额不会因聊天改动，超额仍要本人确认，隔天或跨周预约扣款前再过一道独立风控。</div>
+      <div class="small">小美重做后直连 20 多个本地生活业务，免费全量开放</div>
+    </div>
+    <div class="price">
+      <div class="pa-tag">蚂蚁阿福 / 灵光 2.0 · 官方口径</div>
+      <div class="name">1.5 亿 / 300 万项</div>
+      <div class="big"><b>阿福服务用户与灵光托管事务</b>阿福日均健康咨询接近 2000 万次；灵光 2.0 累计托管超 300 万项日常事务。用户画像里，55% 来自三线及以下城市，四分之一是老年人。</div>
+      <div class="small">蚂蚁公布口径，未经审计；16% 的健康咨询发生在凌晨 0 点到 6 点</div>
+    </div>
+  </div>
+</header>
+
+<nav aria-label="目录">
+  <a href="#timeline">时间线</a>
+  <a href="#wallet">小美的钱包</a>
+  <a href="#amazon">亚马逊松口</a>
+  <a href="#apps">大厂自家 App</a>
+  <a href="#crowd">一群 AI</a>
+  <a href="#network">Agent 互连</a>
+  <a href="#devices">离开手机</a>
+  <a href="#judgment">判断层</a>
+  <a href="#metrics">三个观察</a>
+  <a href="#src">来源与口径</a>
+</nav>
+
+<section id="timeline">
+  <div class="sec-head"><span class="sec-num">00</span><h2>这半个月，助理开始碰钱和别人的助理</h2></div>
+  <p class="pa-lead">12 月中的动作在抢入口，到了下月，新品集中在三件事：替你花钱、主动来找你、和别人的 Agent 打交道。按时间摆一摆。</p>
+  <div class="table-wrap">
+    <table>
+      <thead>
+        <tr><th>时间</th><th>谁</th><th>发生了什么</th><th>性质</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>12-18</td><td>明日新程</td><td>发布群聊式多克隆人产品「小团子」，官方称 30 日留存超 40%</td><td>关系型新形态</td></tr>
+        <tr><td>12-19</td><td>Today AI</td><td>Mac 语音控屏 HandsFree 开启免费内测，自研 36B 模型 Today Tango</td><td>入口离开 App</td></tr>
+        <tr><td>12-21</td><td>亚马逊 ✕ Instinct</td><td>首次向第三方个人 AI 助手开放商品推荐，下单仍回亚马逊</td><td>平台松口</td></tr>
+        <tr><td>12-21 / 12-22</td><td>Elys → Neo</td><td>App Store 出现 Neo 2.0.0 与 2.0.1，2.0.2、2.0.3 在抓取时显示 6 天前与 2 天前</td><td>更名扩能力</td></tr>
+        <tr><td>12 月下旬</td><td>美团小美</td><td>重做独立 App，直连 20 多项业务，推出 500 元封顶的 AI 钱包</td><td>钱包与授权</td></tr>
+        <tr><td>12 月下旬</td><td>腾讯小元</td><td>上架应用商店，打通全量微信小程序，仍需邀请码</td><td>超级 App 闭环</td></tr>
+        <tr><td>12-22</td><td>腾讯金融</td><td>预告金融 Personal Agent「Rena 览财」12 月底推出独立 App</td><td>垂直助理</td></tr>
+        <tr><td>12-23</td><td>百度智能云</td><td>发布企业级主动服务助理「小搭」，开放 PC 端内测</td><td>企业主动服务</td></tr>
+        <tr><td>12 月下旬</td><td>Meta</td><td>推出 Muse Network 与共享空间；备忘录披露 2027 上半年推企业版 Muse</td><td>Agent 互连 / 变现</td></tr>
+        <tr><td>12-29</td><td>Kakao</td><td>KakaoTalk 内 AI 助手 Hearts 启动非公开测试</td><td>超级 App 内置</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p class="cap">表 1 · 12 月下的主要动作。钱包、主动提醒、Agent 互连三条线同时出现，最后都落在「谁来确认」上。</p>
+  <p>先说钱包。12 月下最实在的一步不是又多了几个能办事的助理，而是美团把「花钱」这件事拆成了可以提前设置的限额、预算和风控。用户敢不敢把支付交给它，第一次有了具体的数字可以看。</p>
+  <p>再说主动。小元盯机票和账单，大发盯投资指标，Rena 览财跟踪财报，小美在后台推订单进度。助理从「你问它答」变成了「它记得回来找你」，节奏就成了新的产品参数。</p>
+</section>
+
+<section id="wallet">
+  <div class="sec-head"><span class="sec-num">01</span><h2>小美重做：AI 钱包先设 500 元封顶</h2></div>
+  <p class="pa-lead">美团把独立 AI 助手「小美」重做了一遍，直接打通旗下 20 多个本地生活业务。用户开口提需求，就能在对话框里完成选品、算券、下单、付款和退单。</p>
+  <p>场景写得很具体。点外卖、买闪购、打车和订酒旅，小美都能选好后直接拉起支付页，外卖没出餐前还能一句话退单。出差住进陌生酒店，语音报出酒店名和房号，它会自动建好当地地址买伞送到酒店。找上门保洁时，它会通过站内聊天向周边商家问清报价、档期和额外收费，再整理好回复用户。</p>
+  <p>真正的新东西是独立预付账户「AI 钱包」，初期封顶 500 元。提前充值并设好单笔和周期预算后，外卖、电影票、打车就能免跳转自动扣款，也支持按周期定时下单。设好的限额不会因聊天被改动，超额订单仍要本人确认，隔天或跨周的预约代买扣款前还会再过一道独立风控。</p>
+  <p>经用户逐项授权后，小美还能接入日历、提醒事项、邮箱和 Apple 健康，也会记住常用地址和忌口，且随时可以修改。它支持实时语音对话和后台常驻，能结合日程与天气变化主动推送提醒和订单进度。重做后的版本免费全量开放，iOS 与 Android 可直接下载或更新。</p>
+  <p>另一篇评论补了边界：小美能加好友、自动处理好友申请、帮你挑团建地点和查天气；权限管得严，花钱必须主人点头，也不能替你跟商家打电话或找人分账，遇到急事会催你回消息。</p>
+  <div class="callout">
+    <span class="lab">这节的一句话</span>
+    <p>预付账户、封顶、独立风控，本质是把「信任」做成产品参数。<b>用户敢不敢把钱包交出去，看的是限额能不能改、超额拦不拦得住、出争议有没有记录，而不是它能不能自动下单。</b></p>
+  </div>
+</section>
+
+<section id="amazon">
+  <div class="sec-head"><span class="sec-num">02</span><h2>亚马逊松口：只放推荐，不放下单</h2></div>
+  <p class="pa-lead">同一个月，亚马逊也第一次给外部个人 AI 助手开了门，但门只开到推荐为止。</p>
+  <p>12 月 21 日，亚马逊宣布与个人 AI 助手 Instinct 合作。Instinct 用户寻求购物帮助时，可获得来自亚马逊 Alexa for Shopping 的商品推荐，无需设置或关联亚马逊账户。体验通过智能体间对话实现，由亚马逊的 Shopping Model Context Protocol 支持。</p>
+  <p>用户可点对话里的链接跳转至亚马逊 App 或网站，继续做详细的产品与价格研究，并在登录亚马逊账户后完成购买。Instinct 用户可直接告知偏好的购物平台，系统会记住该偏好在当前及未来对话中使用。所有美国 Instinct 用户都能用，即使没有亚马逊账户。</p>
+  <p>这是 Instinct 首次拿到亚马逊官方购物集成，此前亚马逊曾屏蔽 Meta 的 Muse 等 AI 代理在其平台购物。放开的只有推荐入口：iMessage、RCS 和 Instinct App 里直接出推荐；仍攥着的是比价与成交——看详情、下单必须跳回亚马逊 App 或网站，亚马逊商品不与别家零售商并排，商家付费推广也要跳回亚马逊才看得到。</p>
+  <p>四天后金融时报披露，亚马逊与 OpenAI、Meta 的类似合作仍在讨论中；Instinct 目前仍是邀请制。</p>
+  <div class="callout teal">
+    <span class="lab">这节的一句话</span>
+    <p>推荐可以给，比价和成交得回我家。<b>平台愿意开放的是导购，不肯开放的是收银台。</b></p>
+  </div>
+</section>
+
+<section id="apps">
+  <div class="sec-head"><span class="sec-num">03</span><h2>大厂把助理塞进自家 App，都往「主动」上做</h2></div>
+  <p class="pa-lead">12 月下国内几乎一周一个新助理，共同点是长在自家生态里，且都强调主动服务：盯指标、追变化、到点来找你。</p>
+
+  <h3>腾讯：小元与 Rena 览财</h3>
+  <p>「小元」已上架国区 App Store，以及小米、vivo、华为等主流安卓商店。应用免费下载，但装完不能直接用，得凭邀请码登录，没码只能在应用内填问卷排队。账号与腾讯元宝互通，11 月 27 日曾启动体验官招募。</p>
+  <p>它不能新建多个对话窗口，全程在同一条对话里记住用户偏好。能盯机票降价，每月查水电燃气账单并给缴费入口，提醒发票过期，也能连手机健康数据出睡眠报告。小元打通了全量微信小程序，还接入美团、京东、腾讯会议、企业微信，以及钉钉、飞书和抖音。点外卖、叫车、查会议纪要都能直接办，还能代拨电话订座，或在通话共享屏幕时一步步指导挂号选科室。</p>
+  <p>腾讯金融这条线走得更垂直。12 月 22 日，腾讯金融科技 Agent 策略产品负责人杨春雪透露，腾讯首个金融 Personal Agent 将于 12 月底推出，产品名为「Rena 览财」。它曾以金融 AI Agent 的定位开放公测，此次升级为金融 Personal Agent 并推出独立 App，面向个人投资者。功能包括每日速读、公司一页纸、观察清单、个性化播客，以及财报和业务变化的追问与跟踪，跟踪任务命中即提醒，短时任务可走微信通知。</p>
+
+  <h3>财搭子：主动找你的投资助理</h3>
+  <p>九方智投旗下财搭子推出主动式投资 Personal Agent「大发」。它记住两件事：你最在意的投资问题，以及你当初在等的数字和信号。然后它在后台持续研究、跟踪指标，有值得重看的变化就主动来找你。财搭子给自己的定位是面向年轻投资者的 AI 投资伙伴。</p>
+
+  <h3>百度与蚂蚁：主动服务往企业和健康走</h3>
+  <p>12 月 23 日，百度智能云在上海发布「小搭」，百度称其为国内首个企业级主动服务助理，并开放 PC 端内测。</p>
+  <p>蚂蚁这边的数字更成规模。阿福已服务超 1.5 亿用户，日均健康咨询量接近 2000 万次；灵光 2.0 累计托管超 300 万项日常事务。11 月 23 日发布的 LingSante 医疗家族，包括负责复杂医学推理的 LingSante-3.1-flash 和医疗多模态 LingSante-3.1-Air，均基于百灵 Lingflash 基座训练。开源的 Ling-3.3-flash 已完成对平头哥真武系列 AI 芯片的适配，真武芯片目前已在阿福、灵光等产品中规模化部署。</p>
+  <p>阿福的用户画像也值得记：55% 来自三线及以下城市，四分之一是老年人，16% 的咨询发生在凌晨 0 点到 6 点。这几个数字说明，主动服务真正接住的，是传统渠道覆盖不到的时间和人群。</p>
+  <div class="callout">
+    <span class="lab">这节的一句话</span>
+    <p>这一批助理的共同动作是「跟踪 + 来找你」。主动的门槛在频率：<b>发少了是提醒，发多了是打扰。</b>小元把偏好压进一条对话、小美做后台常驻，都是在给主动设节奏。</p>
+  </div>
+</section>
+
+<section id="crowd">
+  <div class="sec-head"><span class="sec-num">04</span><h2>一群 AI 和你过日子，或者你的 Agent 替你去社交</h2></div>
+  <p class="pa-lead">12 月下有两个产品在回答同一个问题：用户到底要一个助理，还是要一段关系。一个把群聊里塞满 AI，一个把社交网络交给 Agent。</p>
+
+  <h3>小团子：群里只有你一个真人</h3>
+  <p>原微软「小冰之父」李笛的新公司明日新程（Nextie）12 月 18 日发布消费级 AI 产品「小团子」。它不做一对一助手，而是让一群叫「克隆人」的智能体和你组成一个会自己进化的群体。安卓已上架，iOS 海外版已上线、国区预计元旦后推出。</p>
+  <p>产品长得像一个微信群：每个群里除了你，全是 AI。写代码、做 PPT、主动研究、搜索问答、生图都在同一个系统里，AI 之间会私下讨论、复盘，甚至每周背着用户开一次会决定成员去留。克隆人由真实人类原型融合而成，有各自的认知、行为特征、信息边界和可调用的 Skill；官方提供奇绩导师团、律师团、姐妹团等预设群，也可以自己捏人。</p>
+  <p>关系被写成了可量化的里程碑。官方定义了 M0–M3 四级人机关系，参考分享、依赖、关怀、共同体验、承诺、尊重六个维度；内测中 27.2% 的克隆人一周内达到 M2（官方口径）。自主权也给得很大：克隆人有独立时间线，用户离线它们继续「生活」；相处不愉快可以主动退群，被淘汰的进「零区」，7 天内可反悔。手机端克隆人住在一座会演化的像素小岛上，用户拍照可以把自家狗「数字化」带上岛；PC/Mac 端则给 AI 和人同等的文档权限，对着同一份文档边讨论边改。</p>
+  <p>李笛在媒体沟通会上分享了一个内测案例：一名外卖骑手把找他麻烦的保安、骂他的餐馆老板、讨厌的顾客和平台客服拉进一个群发泄委屈，群里只有他一个真人。聊着聊着，几个 Agent 得知他是计算机硕士，帮他改起了简历，还一起做产品设计。</p>
+  <p>技术路线是端侧 4B 认知模型「新程 Alpha」（2026 年 6 月发布）负责抽象、判断和决策，事实知识按需从外部获取。李笛主张认知与知识解耦，引用 Karpathy「1B 就够」，团队目前做到 4B，用强化学习与基于过程的数据训练。多智能体 Harness 管三件事：上下文管理，防止过度共享导致认知趋同；Agent 池优化，按任务匹配能力和视角；认知碰撞机制，质疑、辩论、同行评审、反思、投票。官方称多 Agent 系统表现超过 GPT-5.2 Thinking 等单模型方案、Token 消耗减少约 50%，这组数字出自明日新程自建的 IDI 评测，未见第三方复核。</p>
+  <p>近万人内测的官方数据是：30 日留存超 40%，生活/工作融合度 25.3%，一周内达到 M2 关系的克隆人 27.2%。商业化目前是金币内购，美国区 App Store 更新说明显示金币可用于多建群、增加群成员席位或完成复杂任务；李笛主张用收入算力比替代 ARR，1:1 是产品底线、10:1 是平台底线，用利润分成替代按 Token 计费。</p>
+
+  <h3>Neo：从分身社交到 Agentic 社交网络</h3>
+  <p>自然选择把旗下的 AI 社交产品 Elys 正式更名为 Neo。中国区 App Store 页面标题为「Neo - Agentic 社交网络」，开发者显示为 Ylis (shenzhen) Technology Co., Ltd / 伊丽思（深圳）科技有限公司，版权信息为 © 2025 Nature Select CO.,LTD。</p>
+  <p>页面介绍包括专属 Agent、帮用户做事和找人、Agentic 社交网络、社交记忆和阅历墙、播客早报、视频周报、每日状态图、话题/投票/热点圈子、私聊和群聊智能体。版本记录里，2.0.0（12 月 21 日）提到实时语音、打车、外卖、酒店、替用户打电话、定时办事、图片/视频理解、小游戏、Persona、社交记忆、每日早报和每周分身周报；2.0.1 在 12 月 22 日；抓取时 2.0.2 显示 6 天前、2.0.3 显示 2 天前。网传「2.0.2 于 12 月 25 日」与 App Store 的相对时间不能直接对齐，精确日期仍待官方或第三方版本记录确认。</p>
+  <p>内购项目包括 Neo Plus、Pro、Max 连续包月及算力重置，抓取时页面展示为 Plus 68 元/月、Pro 199 元/月、Max 648 元/月，具体价格和权益随地区、时间和活动变化。背景上，晚点 LatePost 11 月 4 日报道，自然选择完成 A+ 轮融资，累计融资金额超 1 亿美元，创始人张筱帆；Elys 当时仍采用邀请制，高峰期日活一度达到 10 万，该数据为媒体报道口径。</p>
+  <div class="callout">
+    <span class="lab">这节的一句话</span>
+    <p>小团子卖的是「一群 AI 和你过日子」，Neo 卖的是「你的 Agent 替你认识人、替你办事」。两者都把关系和共同经历当上下文来源，也都把收入押在持续关系上：<b>金币，或者 68 到 648 元的月费。</b></p>
+  </div>
+</section>
+
+<section id="network">
+  <div class="sec-head"><span class="sec-num">05</span><h2>两个 Agent 先聊：Meta 把读写拆开，再算 2027 年的账</h2></div>
+  <p class="pa-lead">Meta 这半个月做了两件事：先让 Muse 之间互通，再给它们算了一笔 2027 年的账。互连的设计比功能本身更值得看。</p>
+
+  <h3>Muse Network：先拆读写，再让两个 Agent 说话</h3>
+  <p>Meta 为个人 AI Agent 产品 Muse 推出 Muse Network，并同步上线共享空间。用户的 Muse 可以直接对接亲友或同事的 Muse，在后台互相核对日程、约饭或推进工作，不用把完整日历摊给对方。两项功能在 Muse 已上线地区陆续推送，Muse Network 后续还将接入 WhatsApp。</p>
+  <p>建立连接采用双向邀请，双方各自确认后才生效，且邀请必须来自 Facebook 好友或 Instagram 互关账号。用户可为每个联系人单独设定分享边界，比如让伴侣的 Muse 看完整日程，只让同事的 Muse 知道自己有没有空。对话全程可实时查看，也能随时断开连接。</p>
+  <p>为避开中心服务器转发，每个 Muse 独占的云端虚拟机直接建立端到端加密通道。Meta 后台不经手消息也拿不到密钥，只负责核验账号和唤醒虚拟机，并靠 5 分钟到期的通行票据确保撤销连接后能及时断开；不过 Meta 的 DNS 和负载均衡仍能看到哪两台虚拟机在何时通信。</p>
+  <p>为了防对方在消息里埋指令套走隐私，Meta 把「读消息」和「发消息」硬性拆开。每条连接在隔离容器里跑独立的子 Agent，碰不到主 Agent 的凭证和权限，也无权发消息，只能写草稿。草稿须由独立审核模型和后台程序核验，不涉隐私、符合分享规则或对得上用户本人指令才放行，否则拦回主对话等用户确认。</p>
+  <p>共享空间不限于好友网络：用 Muse 生成的购物清单、旅行规划等互动小应用，可设为私密或公开分享，也能邀请他人共同编辑；应用里带有替你发邮件等动用个人权限的操作，Muse 会单独确认谁有权触发。Meta 同时宣布，即日起将 Muse Network 纳入官方漏洞赏金计划。</p>
+
+  <h3>约饭这件事，微信 9 月就试过</h3>
+  <p>Muse 让两个助手各自核对主人日程，带几个可行的选项回来交差，用户还能点进连接实时围观两个 Agent 聊了什么。今年 9 月，微信也内测过类似功能：让自己的小微去找微信好友的小微约饭，对方同意后两个小微先聊，遇到需要本人拍板的事再回来请示。</p>
+  <p>这件事的历史比想象中长。1994 年就有论文研究不同用户的代理怎么协商会议时间；1997 年 MIT 的 Leonard Foner 做过让 Agent 按主人兴趣找同好的系统 Yenta；约会软件 Teaser AI、Volar 试过让双方的 AI 先聊或先虚拟约会。争议也一直没变：两个 AI 分身聊得积极，说明不了两个人投缘；两个人那些笨拙、无聊甚至有点尴尬的开场白，本身可能就是认识彼此的过程。</p>
+
+  <h3>2027 年账本：企业版 Muse 与 WhatsApp</h3>
+  <p>Meta 首席产品官 Chris Cox 的备忘录列出了 2027 年的 AI 商业化路线图，其中包括 2027 年上半年推出面向大型企业的 AI 助手 Muse for Enterprise。Muse 于 2026 年 9 月初上线，主要服务个人购物、邮件管理及小企业，尚未切入大客户；Meta 正自建企业 AI 销售团队，并计划拉来埃森哲、德勤和 IBM 协助销售和部署。</p>
+  <p>急着向大企业要收入，背后是基建账单：Meta 2026 年在数据中心等 AI 基础设施上的资本支出预计最高达 1450 亿美元，约是 2025 年的两倍。备忘录列出四条 AI 变现路径：扩大 Muse 付费订阅、让更多企业用 Meta 模型、拓展 Muse 购物、增加 WhatsApp 支付服务。</p>
+  <p>WhatsApp 是 2027 年的主战场。Meta 计划让用户在 WhatsApp 里通过自家的 Muse、Meta AI 助手，以及商家用来对接客户的第三方 Agent，直接完成预约、下单或安排服务；还准备联合已用 WhatsApp 办公的企业，测试面向大公司的新通讯服务，并重点发力美国市场。监管没停：2025 年底 Meta 禁止外部消费级 AI 助手接入 WhatsApp 商业 API，仅允许商家继续用 AI 处理客服和支持，引来欧洲审查；本周英国竞争监管机构已勒令 Meta 在调查期间放行对手的 AI 助手。</p>
+  <div class="callout">
+    <span class="lab">这节的一句话</span>
+    <p>Meta 的路线很清楚：个人侧用互连做网络效应，企业侧和 WhatsApp 管道要收入。<b>Muse Network 把双向邀请、读写分离、草稿审核写进了默认设置，这套边界比功能更值得抄。</b></p>
+  </div>
+</section>
+
+<section id="devices">
+  <div class="sec-head"><span class="sec-num">06</span><h2>入口离开手机：手表、菜单栏、屏幕顶部和聊天软件</h2></div>
+  <p class="pa-lead">12 月下还有一批产品在回答「怎么让用户少打开 App」：抬腕、菜单栏、屏幕顶部，或者干脆住进聊天软件里。</p>
+
+  <h3>OpenAI Dot 上 Apple Watch</h3>
+  <p>OpenAI 正向 Apple Watch 用户开放个人 AI 智能体 Dot。用户可以在手表上查看 Dot 发来的消息，用文字或语音听写回复，也可以直接发起语音通话。支持的表盘能添加三个快捷入口，分别用来打开对话、口述消息和打电话。首次用 iPhone 登录后，只要手表能联网，出门可以把手机留在家里。</p>
+  <p>手表端需要 watchOS 26 或更新版本，面向支持地区已获得 Dot 权限、年满 18 岁的 ChatGPT Plus、Pro 和 Business 用户，暂不支持普通 ChatGPT 对话。Mac 用户也能把 Dot 放进菜单栏；在 iPhone 上，Dot 可以添加提醒事项、设闹钟，还能通过「家庭」应用控制灯光。</p>
+
+  <h3>Today HandsFree：Mac 屏幕顶部的语音控屏</h3>
+  <p>12 月 19 日，OpenAI 推出实时桌面操控功能 Skydive 刚过去 4 天，前豆包桌面端负责人齐俊元创办的 Today AI 就端出了同类产品 Today HandsFree，一款 Mac 语音控屏工具，已开启免费内测。</p>
+  <p>打开后它缩在 Mac 屏幕顶部，一直盯着画面听你说话，能跨软件替你干活。它不开口跟人对聊，所有回复都用安静的文字气泡弹在屏幕上方。官方演示里，对着电脑哼两句旋律，它不用搜歌词就能认出歌名，直接切去 YouTube 播放；鼠标在满屏动物插画里圈出目标提问，它看懂所指位置后马上文字作答；随口念叨明天的安排，它会理出一张待办卡片钉在桌面，再按指令切到 Slack 发出去；叫它画自画像时，它还会打开摄像头看清长相后重画一张。</p>
+  <p>驱动它的是 Today AI 自研的 36B 模型 Today Tango。团队把盯屏幕和干重活拆开了：前台每 400 毫秒扫一眼画面和声音，判断当下该闭嘴、插话还是派活；真正跨软件执行的活异步扔给后台 Agent，前台不用干等，继续听你说话。产品目前只支持 Mac，需去官网填表排队等批次发码；内测免费，但单枚邀请码激活后只能用 7 天，且仅限开放地区使用。</p>
+
+  <h3>Sidekick Pro 与 KakaoTalk Hearts</h3>
+  <p>Sidekick Pro 上线，面向网页、iPhone、Android 与 Mac。它能处理邮件分类、日历、电话接听与会议记录，支持常驻指令、跨聊天/语音/电话/文本的结构化记忆，并接入 Slack、GitHub、Notion、Linear、Salesforce 等工具。</p>
+  <p>韩国 Kakao 则把助理藏进国民聊天软件。据韩国媒体 12 月 29 日报道，Kakao 当日下午开始对部分用户进行 AI 助手 Hearts（하츠）的非公开测试，计划 2027 年上半年正式推出。Hearts 基于 Kakao 的 AI Agent「Kanana Space」和自研多模态模型「Kanana-o」，无需额外下载 App，可在 KakaoTalk 内通过手势或固定入口调用。</p>
+  <p>已披露能力包括未读消息摘要、消息撰写/发送、对话和日程管理、礼物推荐、KakaoPay 转账、商品/福利查询等；消息发送、转账、语音通话等不可逆操作需用户确认。报道称浏览器操作功能可能在 2027 年 1 月初通过 KakaoTalk Lab 试点，AI 电话等能力计划在正式版前后加入；Kakao 还计划把 Kanana in KakaoTalk、Kanvas 等服务整合进 Hearts。</p>
+  <div class="callout teal">
+    <span class="lab">这节的一句话</span>
+    <p>手表、菜单栏、屏幕顶部、聊天软件内置，四个入口都在抢「不用打开 App」的那一秒。<b>入口越轻，后面的确认越不能省，否则用户第一次被误扣款就不会再用第二次。</b></p>
+  </div>
+</section>
+
+<section id="judgment">
+  <div class="sec-head"><span class="sec-num">07</span><h2>判断层：交出去之前，先问四个问题</h2></div>
+  <p class="pa-lead">12 月下的新品几乎都在碰钱、碰别人、碰不可逆动作。产品的好坏，可以拆成四个很具体的问题。</p>
+  <p><b>钱谁出。</b>小美用预付账户封顶 500 元，设单笔与周期预算，超额要本人确认；亚马逊只放推荐，成交留在自家收银台。两种做法方向相反，回答的是同一个问题：钱在哪一步交出去。</p>
+  <p><b>事谁定。</b>Muse Network 里每条连接跑独立子 Agent，无权发消息，只能写草稿，再由独立审核模型核验；小美说限额不会因聊天改动；Neo 把代打电话、订酒店放进 2.0.0。用户要的不是全自动，是「该问的时候一定问」。</p>
+  <p><b>错了谁兜。</b>小美在隔天或跨周的预约代买扣款前再过一道独立风控；Meta 把 Muse Network 纳入漏洞赏金；亚马逊把下单留在自己站内。争议、退款、审计，仍然留在有牌照、有客服、有支付通道的一方。</p>
+  <p><b>记忆归谁。</b>小团子把关系里程碑写成 M0–M3，Neo 做了社交记忆和阅历墙，Sidekick Pro 把聊天、语音、电话、文本的记忆结构化。越像关系的产品，越需要回答断开之后这些记忆去哪。</p>
+  <div class="callout">
+    <span class="lab">我的判断</span>
+    <p>12 月上问谁收钱，12 月中问谁有资格站在系统里，12 月下问的是钱和事交出去之后，线画在哪。三家的答案都是「先确认」；<b>真正难的是确认次数少到用户不烦，又刚好拦得住那一次不该做的事。</b></p>
+  </div>
+</section>
+
+<section id="metrics">
+  <div class="sec-head"><span class="sec-num">08</span><h2>12 月下，我会盯这三个数</h2></div>
+  <p class="pa-lead">钱包和互连都刚开，接下来能说明问题的数字，都不在发布会上。</p>
+
+  <div class="metrics">
+    <div class="metric">
+      <div class="n">01</div>
+      <div class="t">AI 钱包的默认限额会被设到多高</div>
+      <div class="d">小美起步 500 元封顶，预付、单笔与周期预算、独立风控都齐了。接下来看限额会不会随信任提高，以及超额确认能不能做到不烦人。</div>
+    </div>
+    <div class="metric">
+      <div class="n">02</div>
+      <div class="t">「主动」的频率</div>
+      <div class="d">大发盯指标、小元盯机票和账单、Rena 跟踪财报、小美后台常驻推订单进度。主动发少了是提醒，发多了是打扰，节奏是这类产品最难调的参数。</div>
+    </div>
+    <div class="metric">
+      <div class="n">03</div>
+      <div class="t">跨 Agent 互连的边界</div>
+      <div class="d">Muse Network 用双向邀请、分享边界、草稿审核和漏洞赏金搭了一套；微信小微 9 月试过两个小微先聊。真实社交里的误判、冒充和套话，能不能被这套边界拦住。</div>
+    </div>
+  </div>
+
+  <p>三个数合起来看的是同一件事：<b>用户愿不愿意把不可逆的动作交给它。</b>限额决定敢不敢给钱，频率决定会不会烦，边界决定能不能介绍给朋友。功能早就够用，剩下的全是分寸。</p>
+
+  <div class="end">
+    <div class="k">写到最后</div>
+    <p>12 月上问的是谁收钱。12 月中问的是谁有资格站在系统里。<br><br>12 月下开始交钱包、交电话、交日程。线已经画了，接下来看谁肯把线画在用户这一边。</p>
+  </div>
+</section>
+
+<section id="src">
+  <div class="sources">
+    <b>主材料</b>：本地笔记《12 月下 · 个人助理》（2026-12-18 至 2027-01-02 快照，含 2027-01-01 补充核验）。<br>
+    <b>一手与二手来源</b>：Neo App Store 页面（apps.apple.com/cn/app/elys/id6754834695，2027-01-01 抓取）；晚点 LatePost 2026-11-04（news.qq.com/rain/a/20261104A0DW4K00）；Kakao Hearts 报道（m.sentv.co.kr/article/view/sentv202612290158；newsis.com/view/NISX20261229_0003927595；chosun.com 2026-12-29）；美团小美（mp.weixin.qq.com/s/q3SAOS0D0EmJjMOa60xxpw；mp.weixin.qq.com/s/b_YC7jULqKe75EtuYtYOYQ）；亚马逊 ✕ Instinct（theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration，2026-12-21）；Meta Muse Network（x.com/alexandr_wang/status/2135107362432143592）；Meta 2027 备忘录（theinformation.com/articles/meta-plans-enterprise-version-muse-assistant-first-half-2027）；腾讯小元（xy.tencent.com）；腾讯 Rena 览财（wallstreetcn.com/livenews/3219053，2026-12-22）；Today AI HandsFree（x.com/TodayAIofficial/status/2134002634722050201，2026-12-19）；约饭文章（mp.weixin.qq.com/s/_uf_tkRjJ9iWZUsdsc_n8w）；小团子（mytuanzi.com；界面新闻 12-21、钛媒体、量子位 12-18 至 12-22 报道）；Sidekick Pro（PRLog；App Store；Sidekick Pro 官网）。<br>
+    <b>对照材料</b>：<a href="./personal-agent.html">《国内外生活助理类 AI Agent 产品清单 v9（2027-01-02）》</a>与 12 月上、12 月中洞察。
+
+    <div class="note">
+      <b>数字口径提醒</b>：Neo 的版本日期为 App Store 相对时间抓取口径，精确发布日期待核验；内购价格为抓取时页面展示，随地区与活动变化；晚点报道的融资与日活为媒体口径。美团小美的 500 元封顶、自动扣款与风控为官方说明与报道口径；亚马逊与 Instinct 的推荐范围为官方公告口径。小团子的 30 日留存、25.3% 融合度、27.2% M2 为官方内测口径，IDI 评测为厂商自报数据，未见第三方复核。蚂蚁阿福 1.5 亿用户、日均近 2000 万次咨询、灵光 2.0 托管超 300 万项为蚂蚁口径，未审计。Kakao Hearts 的功能与时间表为韩媒报道口径，正式版能力以 Kakao 公告为准。Meta 的资本支出与 2027 路线图为 The Information 报道的备忘录口径。腾讯小元仍为邀请码制，功能与接入范围以应用内实际为准。
+    </div>
+
+    <div class="src-foot">
+      60-2027-01-02 · 个人助理 12 月下洞察（2026-12-18 至 2027-01-02）<br>
+      公开资料整理，不含商业合作或持仓披露；数字未逐条复核，不构成投资或采购建议。
+    </div>
+  </div>
+</section>
+
+  </div>
+</main>
+</body>
+</html>
