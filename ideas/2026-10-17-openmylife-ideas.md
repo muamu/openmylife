@@ -29,4 +29,4 @@ visibility: public
 
 ---
 
-*© 2026 openmylife · 文字 CC BY 4.0*
+*© 2026 openmylife · 文字与代码 MITNC-1.1*

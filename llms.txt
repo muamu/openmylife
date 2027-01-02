@@ -21,4 +21,4 @@
 
 ## 协议
 
-文字 CC BY 4.0 · 代码 MIT。
+文字与代码 MITNC-1.1（MIT + No Capture，非 OSI 开源协议）。

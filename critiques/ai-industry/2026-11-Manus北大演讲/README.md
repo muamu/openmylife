@@ -21,5 +21,5 @@ tags:
 - **核心判断**：为 6 个月后的模型能力做产品；拒绝 Chatbot 与免费补贴；坚持 General 抢占品牌心智；为非技术用户重构异步云端体验
 - **原始出处**：[fomalhaut647.com/posts/lecture-zhang-tao/](https://fomalhaut647.com/posts/lecture-zhang-tao/)
 - **线上版本**：[张涛北大分享：Manus 的诞生与 AI 时代的产品创新](https://openmylife.xyz/articles/agent/manus-zhangtao-pku-talk.html)
-- **说明**：文中时间、金额、TPM、ARR、用户量等数字来自讲者口述与现场记录，未独立核验；第三方演讲内容不纳入 CC BY 4.0
+- **说明**：文中时间、金额、TPM、ARR、用户量等数字来自讲者口述与现场记录，未独立核验；第三方演讲内容不纳入本仓协议授权
 - **利益相关**：公开演讲整理，不含商业合作或持仓披露
