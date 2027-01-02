@@ -58,6 +58,8 @@
 
 - [`systematic-self-diagnosis`](./fun/systematic-self-diagnosis.md) —— 系统性自我诊断提示词：先问三个问题补全认知，再给出 3–5 年轨迹建议。
 - [`token-yearbook`](./fun/token-yearbook.md) —— 许愿式开发指令实例：把年度 AI 用量数据许愿成带 BGM、双语旁白与 3D 奇观的交互影片页面。
+- [`life-vision-anti-vision`](./fun/life-vision-anti-vision.md) —— 人生愿景与反愿景的逐条提问清单：用一整天从「绝不想过的人生」问到愿景、一年目标和明天能做的小事。
+- [`dev-task-system-prompt`](./fun/dev-task-system-prompt.md) —— 开发任务系统提示词五条：独立判断、完成任务、进度更新、为他人撰写内容、用代码生成动画。
 - [`skill-evolution`](./skills/skill-evolution/SKILL.md) —— 把刚完成的工作流提炼为可复用技能，并按使用反馈持续进化。
 - [`orchestrate-mode`](./skills/orchestrate-mode/SKILL.md) —— 复杂任务先分级，再决定直接做、派一个 agent 还是多 agent 编排。
 - [`reading-digest`](./skills/reading-digest/SKILL.md) —— 把原始阅读记录压成可分享的 HTML 速览：分组、每篇一句结论加几条要点、去 AI 味。
@@ -76,4 +78,4 @@
 
 ---
 
-*文字 CC BY 4.0 · 代码与脚本 MIT（见仓库根目录协议文件）*
+*文字与代码 MITNC-1.1（见仓库根目录 [LICENSE](../LICENSE)）*

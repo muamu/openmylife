@@ -12,9 +12,9 @@
 
 > 每日推荐 —— 宁缺毋滥，努力日更。
 
-- **2027-01-02** · [个人助理 12 月下洞察：钱包开了，限额先立好](https://openmylife.xyz/articles/agent/personal-agent-dec-late.html) —— 美团小美重做并推出 500 元封顶的 AI 钱包，腾讯小元打通全量微信小程序，Elys 更名 Neo，李笛的小团子用一群克隆人做群聊。亚马逊只放推荐不放下单，Meta 的 Muse Network 让两个 Agent 互连却只许子 Agent 写草稿。
-- **2026-12-20** · [12 月 20 日，阅读分享](https://openmylife.xyz/articles/reading/2026-12-20-reading-digest.html) —— 10 篇分 6 组：数字人开始像人、订阅背后那本账、人被分成几层、五十万人怎么看 AI、车间里的进口替代、八年解一道题。
-- **2026-11-04** · [慢下来，把时间浪费在这里：AI 时代的推荐系统](https://openmylife.xyz/articles/ai/slow-down-ai-recommendation.html) —— 算力涨了百万倍，我们却还是在周五晚上滑两个小时也没挑出一部电影。推荐系统缺的不是语义理解，而是你的情节记忆；解法或许不是超级 App，而是一个安静住在设备里的个人 Agent。
+- **2027-01-02** · [提示词与技能收录：4 份提示词 + 4 个 skill](https://openmylife.xyz/articles/ai/agents-prompts-and-skills.html) —— 把个人仓 agents/ 里能直接拿来用的东西收在一页：4 份提示词（自我诊断、人生愿景、许愿式开发、开发任务系统提示词）和 4 个 skill（技能进化、编排模式、阅读速览、去 AI 味）。
+- **2026-12-02** · [《创作的阻力》18 模块拆解：先认出敌人，再谈自律](https://openmylife.xyz/articles/reading/2026-12-02-war-of-art-knowledge-tree.html) —— 普莱斯菲尔德给「不想干活」起了个名字叫阻力。18 个模块分三卷：先认敌（六张面具）、再转职（职业选手的六条纪律）、最后超越（缪斯、领地与真我）。文末附反阻力日常自检清单。
+- **2026-11-13** · [S26 的 39 家 Agent，能坐实的有几家](https://openmylife.xyz/articles/ai/miracleplus-s26-39-agents.html) —— 官方称 39 家做智能体，却没公布名单。逐条核对 51 个公开项目：13 家原文写明，10 家形态像，16 个标签落在口径差、未公开项目与交叉计数里。
 
 ## 我是谁
 
